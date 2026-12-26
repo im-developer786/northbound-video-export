@@ -1,0 +1,6 @@
+[{"name":"an1","src":"an2","start":3.2,"dur":3.0,"crop":[0.1,0.0,0.8,0.8],"desc":"open nose","cap":"An-124, same type, Ukrainian operator · NATO via DVIDS · May 2023, archive"},
+{"name":"an2","src":"an1","start":186.0,"dur":3.4,"crop":[0.2,0.18,0.7,0.7],"desc":"An-124 on runway far","cap":"An-124, same type, Ukrainian operator · NATO via DVIDS · May 2023, archive"},
+{"name":"an3","src":"an2","start":56.0,"dur":3.6,"crop":null,"desc":"cargo bay","cap":"Inside an An-124 cargo bay, same type · NATO via DVIDS · May 2023, archive"},
+{"name":"gf2","src":"o13_02","start":43.9,"dur":2.9,"crop":null,"desc":"","cap":"Sea ice, Gulf of Finland, Porkkalanniemi · Daan van den Broek · Feb 2026, archive"},
+{"name":"gf3","src":"o13_02","start":67.2,"dur":4.3,"crop":null,"desc":"","cap":"Sea ice, Gulf of Finland, Porkkalanniemi · Daan van den Broek · Feb 2026, archive"},
+{"name":"bg2","src":"o14_01","start":44.8,"dur":4.8,"crop":[0.01,0.01,0.97,0.97],"desc":"","cap":"Finnish Border Guard helicopter, Gulf of Finland · Finnish Border Guard · Jan 2026, archive"}]
