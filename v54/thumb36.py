@@ -3,7 +3,7 @@ from PIL import Image,ImageDraw,ImageFont,ImageOps
 A=cv2.cvtColor(np.array(ImageOps.exif_transpose(Image.open('/mnt/user-data/uploads/d5bcf7c4-image.jpg')).convert('RGB')),cv2.COLOR_RGB2BGR);h,w=A.shape[:2];print(w,h);k=w/2576
 # inner edge of the red frame
 g=A.astype(int);red=(g[...,2]>200)&(g[...,1]<60)&(g[...,0]<60)
-row=red[int(500*k)];xs=np.where(row)[0];x0=xs[xs<w/2].max()+3;x1=xs[xs>w/2].min()-3;col=red[:,int(1288*k)];ys=np.where(col)[0];y0=ys[ys<h*.4].max()+3;y1=ys[(ys>h*.5)&(ys<h*.75)].min()-3;print(x0,y0,x1,y1)
+row=red[int(500*k)];xs=np.where(row)[0];x0=xs[xs<w/2].max()-2;x1=xs[xs>w/2].min()+3;col=red[:,int(1288*k)];ys=np.where(col)[0];y0=ys[ys<h*.4].max()-2;y1=ys[(ys>h*.5)&(ys<h*.75)].min()+3;print(x0,y0,x1,y1)
 P=A[y0:y1,x0:x1];ph,pw=P.shape[:2]
 # shoulders in front of the picture: dark suit joined to the lower corners
 gr=cv2.cvtColor(P,cv2.COLOR_BGR2GRAY);d=(cv2.GaussianBlur(gr,(0,0),1.2)<105).astype(np.uint8);d[:int(ph*.70)]=0;d=cv2.morphologyEx(d,cv2.MORPH_OPEN,np.ones((5,5),np.uint8));n,L=cv2.connectedComponents(d);m=np.zeros((ph,pw),np.uint8)
