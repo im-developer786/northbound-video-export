@@ -1,0 +1,786 @@
+[
+ {
+  "name": "ho1",
+  "src": "o1a_01",
+  "start": 1.3,
+  "dur": 4.4,
+  "crop": [
+   0.12,
+   0.15,
+   0.78,
+   0.78
+  ],
+  "desc": "Hornet on take-off roll past snow banks and tower, grey day",
+  "cap": "Finnish F/A-18 Hornet, exercise Cold Response, Rovaniemi · NATO · Mar 2026, archive"
+ },
+ {
+  "name": "ho2",
+  "src": "o1a_01",
+  "start": 6.0,
+  "dur": 3.75,
+  "crop": [
+   0.15,
+   0.08,
+   0.8,
+   0.8
+  ],
+  "desc": "Hornet climbing away over snowy forest, vapour trails, grey sky",
+  "cap": "Finnish F/A-18 Hornet, exercise Cold Response, Rovaniemi · NATO · Mar 2026, archive"
+ },
+ {
+  "name": "ho3",
+  "src": "o1a_01",
+  "start": 10.1,
+  "dur": 3.8,
+  "crop": null,
+  "desc": "Hornet lifting off close, falling snow and haze",
+  "cap": "Finnish F/A-18 Hornet, exercise Cold Response, Rovaniemi · NATO · Mar 2026, archive"
+ },
+ {
+  "name": "ho4",
+  "src": "o1a_02",
+  "start": 0.63,
+  "dur": 2.0,
+  "crop": [
+   0,
+   0.1,
+   0.885,
+   0.885
+  ],
+  "desc": "Hornets taxiing on snow, forest behind",
+  "cap": "Finnish F/A-18 Hornet, exercise Hanki 24 · Finnish Defence Forces · Mar 2024, archive"
+ },
+ {
+  "name": "ho5",
+  "src": "o1a_02",
+  "start": 4.5,
+  "dur": 3.5,
+  "crop": [
+   0,
+   0.1,
+   0.885,
+   0.885
+  ],
+  "desc": "Hornet afterburner take-off roll on snow, dusk",
+  "cap": "Finnish F/A-18 Hornet, exercise Hanki 24 · Finnish Defence Forces · Mar 2024, archive"
+ },
+ {
+  "name": "ho6",
+  "src": "o1a_02",
+  "start": 8.37,
+  "dur": 3.45,
+  "crop": [
+   0,
+   0.1,
+   0.885,
+   0.885
+  ],
+  "desc": "Hornet climbing into grey sky, dusk",
+  "cap": "Finnish F/A-18 Hornet, exercise Hanki 24 · Finnish Defence Forces · Mar 2024, archive"
+ },
+ {
+  "name": "ho7",
+  "src": "o1a_03",
+  "start": 3.6,
+  "dur": 3.15,
+  "crop": [
+   0,
+   0.1,
+   0.885,
+   0.885
+  ],
+  "desc": "Hornet head-on take-off from snowy strip, passes over camera",
+  "cap": "Finnish F/A-18 Hornet, winter exercise Talvinorva 21 · Finnish Defence Forces · Feb 2021, archive"
+ },
+ {
+  "name": "ho8",
+  "src": "o1a_04",
+  "start": 5.8,
+  "dur": 3.15,
+  "crop": null,
+  "desc": "Hornet afterburner take-off from a snowy highway",
+  "cap": "Finnish F/A-18 Hornet, highway take-off, Joroinen · Joroisten Lehti · Dec 2014, archive"
+ },
+ {
+  "name": "ho9",
+  "src": "o1a_05",
+  "start": 0.82,
+  "dur": 2.3,
+  "crop": [
+   0,
+   0.345,
+   1,
+   0.3164
+  ],
+  "desc": "Two Hornets with landing lights on, overcast dusk",
+  "cap": "Finnish F/A-18 Hornets, NATO air policing, Iceland · Finnish Air Force · Feb 2025, archive"
+ },
+ {
+  "name": "ho10",
+  "src": "o1a_05",
+  "start": 4.4,
+  "dur": 3.2,
+  "crop": [
+   0,
+   0.465,
+   1,
+   0.3164
+  ],
+  "desc": "Hornet passing close with afterburner, dusk",
+  "cap": "Finnish F/A-18 Hornets, NATO air policing, Iceland · Finnish Air Force · Feb 2025, archive"
+ },
+ {
+  "name": "ho11",
+  "src": "o1_06",
+  "start": 3.5,
+  "dur": 4.0,
+  "crop": [
+   0,
+   0.215,
+   0.785,
+   0.785
+  ],
+  "desc": "Pilot facing camera, clear blue sky",
+  "cap": "Finnish F/A-18 Hornet, display flight · Finnish Defence Forces · 2018, archive"
+ },
+ {
+  "name": "ho12",
+  "src": "o1_07",
+  "start": 1.6,
+  "dur": 4.5,
+  "crop": [
+   0.1,
+   0.2,
+   0.785,
+   0.785
+  ],
+  "desc": "Pilot banked hard, thick cloud and vapour over the wing",
+  "cap": "Finnish F/A-18 Hornet, display flight · Finnish Defence Forces · 2019, archive"
+ },
+ {
+  "name": "ho13",
+  "src": "o1_07",
+  "start": 9.0,
+  "dur": 4.5,
+  "crop": [
+   0.25,
+   0.2,
+   0.62,
+   0.62
+  ],
+  "desc": "Closer on pilot, solid cloud behind",
+  "cap": "Finnish F/A-18 Hornet, display flight · Finnish Defence Forces · 2019, archive"
+ },
+ {
+  "name": "ho14",
+  "src": "o1_08",
+  "start": 0.2,
+  "dur": 3.2,
+  "crop": null,
+  "desc": "Pilot in silhouette, sun and broken cloud",
+  "cap": "Finnish F/A-18 Hornet, display flight · Finnish Defence Forces · 2020, archive"
+ },
+ {
+  "name": "ho15",
+  "src": "o1_08",
+  "start": 5.0,
+  "dur": 4.0,
+  "crop": null,
+  "desc": "Pilot in a hard turn, vapour over both wings, fields below",
+  "cap": "Finnish F/A-18 Hornet, display flight · Finnish Defence Forces · 2020, archive"
+ },
+ {
+  "name": "ho16",
+  "src": "o1_08",
+  "start": 12.3,
+  "dur": 2.6,
+  "crop": null,
+  "desc": "Pilot inverted above a cloud deck",
+  "cap": "Finnish F/A-18 Hornet, display flight · Finnish Defence Forces · 2020, archive"
+ },
+ {
+  "name": "ho17",
+  "src": "o1_09",
+  "start": 4.3,
+  "dur": 3.5,
+  "crop": null,
+  "desc": "Outside view of canopy, inverted, cloud and sea",
+  "cap": "Finnish F/A-18 Hornet, display flight · Finnish Defence Forces · 2021, archive"
+ },
+ {
+  "name": "ho18",
+  "src": "o1_09",
+  "start": 9.5,
+  "dur": 4.5,
+  "crop": null,
+  "desc": "Outside view of canopy rolling, evening cloud and sea",
+  "cap": "Finnish F/A-18 Hornet, display flight · Finnish Defence Forces · 2021, archive"
+ },
+ {
+  "name": "ho19",
+  "src": "o1_10",
+  "start": 1.8,
+  "dur": 4.7,
+  "crop": [
+   0,
+   0.05,
+   0.885,
+   0.885
+  ],
+  "desc": "Pilot with gold visor, heavy cloud behind",
+  "cap": "Finnish F/A-18 Hornet, display flight · Finnish Defence Forces · 2023, archive"
+ },
+ {
+  "name": "ho20",
+  "src": "o1_10",
+  "start": 8.0,
+  "dur": 4.5,
+  "crop": [
+   0,
+   0.1,
+   0.885,
+   0.885
+  ],
+  "desc": "Pilot with gold visor banking, land below",
+  "cap": "Finnish F/A-18 Hornet, display flight · Finnish Defence Forces · 2023, archive"
+ },
+ {
+  "name": "ho21",
+  "src": "o5_01",
+  "start": 108.0,
+  "dur": 2.6,
+  "crop": [
+   0.1,
+   0.21,
+   0.785,
+   0.785
+  ],
+  "desc": "From the cockpit: another Hornet ahead just above a white cloud layer",
+  "cap": "Finnish F/A-18 Hornet · Finnish Defence Forces · Jun 2017, archive"
+ },
+ {
+  "name": "ho22",
+  "src": "o5_01",
+  "start": 139.42,
+  "dur": 5.5,
+  "crop": [
+   0,
+   0.1,
+   0.885,
+   0.885
+  ],
+  "desc": "Pilot looks around, scattered cloud and haze",
+  "cap": "Finnish F/A-18 Hornet · Finnish Defence Forces · Jun 2017, archive"
+ },
+ {
+  "name": "ho23",
+  "src": "o5_01",
+  "start": 130.24,
+  "dur": 2.0,
+  "crop": [
+   0,
+   0.1,
+   0.885,
+   0.885
+  ],
+  "desc": "Pilot above a cloud layer, bright sun",
+  "cap": "Finnish F/A-18 Hornet · Finnish Defence Forces · Jun 2017, archive"
+ },
+ {
+  "name": "ho24",
+  "src": "o5_01",
+  "start": 42.19,
+  "dur": 2.55,
+  "crop": [
+   0,
+   0.1,
+   0.885,
+   0.885
+  ],
+  "desc": "Pilot in a steep climb from a snowy runway, low sun",
+  "cap": "Finnish F/A-18 Hornet · Finnish Defence Forces · Jun 2017, archive"
+ },
+ {
+  "name": "ho25",
+  "src": "o5_01",
+  "start": 119.76,
+  "dur": 2.75,
+  "crop": [
+   0.1,
+   0,
+   0.785,
+   0.785
+  ],
+  "desc": "Gloved hand on the stick, moving map display, dark cockpit",
+  "cap": "Finnish F/A-18 Hornet · Finnish Defence Forces · Jun 2017, archive"
+ },
+ {
+  "name": "ho26",
+  "src": "o5_01",
+  "start": 124.52,
+  "dur": 2.4,
+  "crop": [
+   0.0,
+   0.1,
+   0.885,
+   0.885
+  ],
+  "desc": "Cockpit display with symbols, dark cockpit",
+  "cap": "Finnish F/A-18 Hornet · Finnish Defence Forces · Jun 2017, archive"
+ },
+ {
+  "name": "ho27",
+  "src": "o5_01",
+  "start": 147.7,
+  "dur": 3.9,
+  "crop": [
+   0,
+   0.1,
+   0.885,
+   0.885
+  ],
+  "desc": "Hornet taxiing past at night, base lights",
+  "cap": "Finnish F/A-18 Hornet · Finnish Defence Forces · Jun 2017, archive"
+ },
+ {
+  "name": "ho28",
+  "src": "o5_01",
+  "start": 186.47,
+  "dur": 2.45,
+  "crop": [
+   0,
+   0.1,
+   0.885,
+   0.885
+  ],
+  "desc": "Crew silhouettes walking around a Hornet, low winter sun",
+  "cap": "Finnish F/A-18 Hornet · Finnish Defence Forces · Jun 2017, archive"
+ },
+ {
+  "name": "ho29",
+  "src": "o5_01",
+  "start": 189.2,
+  "dur": 4.6,
+  "crop": [
+   0,
+   0.1,
+   0.885,
+   0.885
+  ],
+  "desc": "Pilot with second Hornet alongside, snowy landscape, low sun",
+  "cap": "Finnish F/A-18 Hornet · Finnish Defence Forces · Jun 2017, archive"
+ },
+ {
+  "name": "ho30",
+  "src": "o5_02",
+  "start": 21.88,
+  "dur": 2.3,
+  "crop": [
+   0,
+   0.115,
+   0.885,
+   0.885
+  ],
+  "desc": "Hornet on wet apron with ground crew, snow behind",
+  "cap": "Finnish F/A-18 Hornet · Finnish Defence Forces · Jan 2016, archive"
+ },
+ {
+  "name": "am1",
+  "src": "o2_01",
+  "start": 18.7,
+  "dur": 3.3,
+  "crop": [
+   0,
+   0.22,
+   0.735,
+   0.735
+  ],
+  "desc": "Two AIM-120s on a cart in front of a Hornet",
+  "cap": "AIM-120 AMRAAM missiles, US Marine F/A-18 Hornet, Iwakuni · US Marine Corps · Nov 2025, archive"
+ },
+ {
+  "name": "am2",
+  "src": "o2_01",
+  "start": 18.7,
+  "dur": 3.3,
+  "crop": [
+   0.08,
+   0.42,
+   0.56,
+   0.56
+  ],
+  "desc": "Tighter view of the same two AIM-120s",
+  "cap": "AIM-120 AMRAAM missiles, US Marine F/A-18 Hornet, Iwakuni · US Marine Corps · Nov 2025, archive"
+ },
+ {
+  "name": "am3",
+  "src": "o2_01",
+  "start": 22.35,
+  "dur": 2.98,
+  "crop": [
+   0,
+   0.26,
+   0.735,
+   0.735
+  ],
+  "desc": "Crew lowering an AIM-120 onto its cradle, nose close up",
+  "cap": "AIM-120 AMRAAM missiles, US Marine F/A-18 Hornet, Iwakuni · US Marine Corps · Nov 2025, archive"
+ },
+ {
+  "name": "tu1",
+  "src": "o3_01",
+  "start": 0.15,
+  "dur": 3.75,
+  "crop": null,
+  "desc": "Tu-95MS taxiing towards camera, propellers turning, grey day",
+  "cap": "Tu-95MS bomber · Russian MoD · Sep 2017, archive"
+ },
+ {
+  "name": "tu2",
+  "src": "o3_01",
+  "start": 7.5,
+  "dur": 3.3,
+  "crop": null,
+  "desc": "Tu-95MS wing and engine passing close, missiles under the wing",
+  "cap": "Tu-95MS bomber · Russian MoD · Sep 2017, archive"
+ },
+ {
+  "name": "tu3",
+  "src": "o3_01",
+  "start": 11.12,
+  "dur": 4.9,
+  "crop": null,
+  "desc": "Tu-95MS take-off, passes over, dark cloud",
+  "cap": "Tu-95MS bomber · Russian MoD · Sep 2017, archive"
+ },
+ {
+  "name": "tu4",
+  "src": "o3_01",
+  "start": 62.9,
+  "dur": 3.15,
+  "crop": null,
+  "desc": "Tu-95MS in flight, side view, haze",
+  "cap": "Tu-95MS bomber · Russian MoD · Sep 2017, archive"
+ },
+ {
+  "name": "tu5",
+  "src": "o3_01",
+  "start": 69.97,
+  "dur": 2.95,
+  "crop": null,
+  "desc": "Tu-95MS head-on above a cloud layer",
+  "cap": "Tu-95MS bomber · Russian MoD · Sep 2017, archive"
+ },
+ {
+  "name": "tu6",
+  "src": "o3_01",
+  "start": 116.23,
+  "dur": 4.0,
+  "crop": null,
+  "desc": "Kh-101 drops from Tu-95MS and falls away",
+  "cap": "Tu-95MS launching a Kh-101 · Russian MoD · Sep 2017, archive"
+ },
+ {
+  "name": "tu7",
+  "src": "o3_01",
+  "start": 131.0,
+  "dur": 5.0,
+  "crop": [
+   0.15,
+   0.2,
+   0.7,
+   0.7
+  ],
+  "desc": "Kh-101 flying away, seen from above, small",
+  "cap": "Kh-101 cruise missile after launch · Russian MoD · Sep 2017, archive"
+ },
+ {
+  "name": "tu8",
+  "src": "o3_02",
+  "start": 26.35,
+  "dur": 2.9,
+  "crop": null,
+  "desc": "Tu-95MS releases a Kh-101, blue sky",
+  "cap": "Tu-95MS launching a Kh-101 · Russian MoD · 2016, archive"
+ },
+ {
+  "name": "tu9",
+  "src": "o3_03",
+  "start": 38.0,
+  "dur": 3.1,
+  "crop": [
+   0.01,
+   0.02,
+   0.97,
+   0.96
+  ],
+  "desc": "Tu-160 drops a cruise missile, close side view",
+  "cap": "Tu-160 launching a cruise missile · Russian MoD · Nov 2015, archive"
+ },
+ {
+  "name": "tu10",
+  "src": "o3_03",
+  "start": 41.72,
+  "dur": 2.45,
+  "crop": [
+   0.01,
+   0.02,
+   0.97,
+   0.96
+  ],
+  "desc": "Inside the Tu-160 bomb bay: missile falls out",
+  "cap": "Tu-160 launching a cruise missile · Russian MoD · Nov 2015, archive"
+ },
+ {
+  "name": "tu11",
+  "src": "o3_03",
+  "start": 0.2,
+  "dur": 5.2,
+  "crop": [
+   0.01,
+   0.02,
+   0.97,
+   0.96
+  ],
+  "desc": "Tu-160 take-off with lights on, grey dusk",
+  "cap": "Tu-160 bomber · Russian MoD · Nov 2015, archive"
+ },
+ {
+  "name": "tu12",
+  "src": "o3_04",
+  "start": 4.0,
+  "dur": 4.0,
+  "crop": [
+   0.05,
+   0,
+   0.85,
+   0.85
+  ],
+  "desc": "Tu-95MS with released missiles below, high above the horizon",
+  "cap": "Tu-95MS launching Kh-101s · Russian MoD · Jul 2017, archive"
+ },
+ {
+  "name": "tu13",
+  "src": "o3_04",
+  "start": 26.35,
+  "dur": 3.0,
+  "crop": [
+   0.12,
+   0,
+   0.88,
+   0.88
+  ],
+  "desc": "Tu-95MS drops a missile, high altitude",
+  "cap": "Tu-95MS launching Kh-101s · Russian MoD · Jul 2017, archive"
+ },
+ {
+  "name": "kh1",
+  "src": "o4_01",
+  "start": 7.1,
+  "dur": 2.35,
+  "crop": [
+   0,
+   0.145,
+   1,
+   0.69
+  ],
+  "desc": "Dark missile shape crossing a dusk sky, comes closer",
+  "cap": "Reported Kh-101, Poltava region, Ukraine · eyewitness video · Oct 2026, archive"
+ },
+ {
+  "name": "kh2",
+  "src": "o4_02",
+  "start": 9.2,
+  "dur": 4.0,
+  "crop": [
+   0.28,
+   0.115,
+   0.715,
+   0.715
+  ],
+  "desc": "Orange-lit smoke trail growing in the sky, evening",
+  "cap": "Ukrainian border guards fire at a Kh-101 · State Border Guard Service · Nov 2024, archive"
+ },
+ {
+  "name": "kh3",
+  "src": "o4_03",
+  "start": 9.0,
+  "dur": 4.6,
+  "crop": [
+   0,
+   0.17,
+   0.72,
+   0.72
+  ],
+  "desc": "Dashcam: missile hits a substation, fireball",
+  "cap": "Cruise missile strike, Lviv region, Ukraine · dashcam via RADAR ID · Oct 2022, archive"
+ },
+ {
+  "name": "ra1",
+  "src": "o5_02",
+  "start": 4.15,
+  "dur": 3.95,
+  "crop": [
+   0,
+   0,
+   0.885,
+   0.885
+  ],
+  "desc": "Radar antenna turning on a truck mast, summer",
+  "cap": "Finnish radar station · Finnish Defence Forces · Jan 2016, archive"
+ },
+ {
+  "name": "ra2",
+  "src": "o5_02",
+  "start": 13.83,
+  "dur": 2.26,
+  "crop": [
+   0,
+   0.05,
+   0.885,
+   0.885
+  ],
+  "desc": "Operator at a radar console, dark room",
+  "cap": "Finnish radar station · Finnish Defence Forces · Jan 2016, archive"
+ },
+ {
+  "name": "ra3",
+  "src": "o5_02",
+  "start": 16.39,
+  "dur": 2.26,
+  "crop": [
+   0,
+   0.115,
+   0.885,
+   0.885
+  ],
+  "desc": "Round radar scope with moving tracks",
+  "cap": "Finnish radar station · Finnish Defence Forces · Jan 2016, archive"
+ },
+ {
+  "name": "ra4",
+  "src": "o5_02",
+  "start": 18.95,
+  "dur": 2.6,
+  "crop": [
+   0,
+   0.115,
+   0.885,
+   0.885
+  ],
+  "desc": "Hands on trackball and keys of the console",
+  "cap": "Finnish radar station · Finnish Defence Forces · Jan 2016, archive"
+ },
+ {
+  "name": "ra5",
+  "src": "o5_01",
+  "start": 17.67,
+  "dur": 2.2,
+  "crop": [
+   0,
+   0.1,
+   0.885,
+   0.885
+  ],
+  "desc": "Camouflaged radar antenna rotating, white sky",
+  "cap": "Finnish air defence · Finnish Defence Forces · Jun 2017, archive"
+ },
+ {
+  "name": "ra6",
+  "src": "o5_01",
+  "start": 77.53,
+  "dur": 2.66,
+  "crop": [
+   0,
+   0.1,
+   0.885,
+   0.885
+  ],
+  "desc": "Operator with headset in front of a blurred radar screen, dark",
+  "cap": "Finnish air defence · Finnish Defence Forces · Jun 2017, archive"
+ },
+ {
+  "name": "ra7",
+  "src": "o5_01",
+  "start": 105.25,
+  "dur": 2.45,
+  "crop": [
+   0,
+   0.1,
+   0.885,
+   0.885
+  ],
+  "desc": "Air situation map: two tracks approach one track",
+  "cap": "Finnish air defence · Finnish Defence Forces · Jun 2017, archive"
+ },
+ {
+  "name": "ra8",
+  "src": "o5_01",
+  "start": 113.93,
+  "dur": 3.25,
+  "crop": [
+   0,
+   0.1,
+   0.885,
+   0.885
+  ],
+  "desc": "Over the shoulder: tracks on the air situation screen, dark",
+  "cap": "Finnish air defence · Finnish Defence Forces · Jun 2017, archive"
+ },
+ {
+  "name": "ra9",
+  "src": "o5_01",
+  "start": 111.66,
+  "dur": 2.0,
+  "crop": [
+   0,
+   0.1,
+   0.885,
+   0.885
+  ],
+  "desc": "Operator beside the air situation map, dark",
+  "cap": "Finnish air defence · Finnish Defence Forces · Jun 2017, archive"
+ },
+ {
+  "name": "ra10",
+  "src": "o5_03",
+  "start": 4.1,
+  "dur": 2.3,
+  "crop": [
+   0.08,
+   0.13,
+   0.74,
+   0.74
+  ],
+  "desc": "Officer leans over a screen in a dark control room (staged)",
+  "cap": "Finnish control centre, recruitment film · Finnish Defence Forces · Feb 2022, archive"
+ },
+ {
+  "name": "am4",
+  "src": "o2_01",
+  "start": 25.67,
+  "dur": 1.5,
+  "crop": [
+   0.05,
+   0.25,
+   0.6,
+   0.6
+  ],
+  "desc": "Four AIM-120s on a trailer towed across the apron (SLOWED x1.45 by own ffmpeg, do not re-cut with cut36)",
+  "cap": "AIM-120 AMRAAM missiles, Iwakuni · US Marine Corps · Nov 2025, archive"
+ },
+ {
+  "name": "am5",
+  "src": "o5_01",
+  "start": 182.46,
+  "dur": 1.14,
+  "crop": [
+   0,
+   0.2,
+   0.79,
+   0.79
+  ],
+  "desc": "Finnish ground crew lifting a white-nosed missile under a Hornet (SLOWED x1.85 by own ffmpeg, do not re-cut with cut36)",
+  "cap": "Finnish crew loading a missile on an F/A-18 Hornet · Finnish Defence Forces · Jun 2017, archive"
+ }
+]

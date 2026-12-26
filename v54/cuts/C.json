@@ -1,0 +1,749 @@
+[
+{
+"name": "gp1",
+"src": "o11_01",
+"start": 0.15,
+"dur": 4.2,
+"crop": [
+0,
+0.388,
+1,
+0.3164
+],
+"desc": "Gripen close, four-engine transport plane behind, high blue sky",
+"cap": "Swedish Gripens on NATO duty in Poland · Flygvapnet · Nov 2026"
+},
+{
+"name": "gp2",
+"src": "o11_01",
+"start": 16.4,
+"dur": 2.35,
+"crop": [
+0,
+0.335,
+1,
+0.3164
+],
+"desc": "Gripen taxis toward camera, wet base",
+"cap": "Swedish Gripens on NATO duty in Poland · Flygvapnet · Nov 2026"
+},
+{
+"name": "gp3",
+"src": "o11_01",
+"start": 20.68,
+"dur": 2.45,
+"crop": [
+0,
+0.33,
+1,
+0.3164
+],
+"desc": "Gripen on wet ramp, ground crew kneels at wheel",
+"cap": "Swedish Gripens on NATO duty in Poland · Flygvapnet · Nov 2026"
+},
+{
+"name": "gp4",
+"src": "o11_01",
+"start": 29.2,
+"dur": 2.25,
+"crop": [
+0,
+0.35,
+1,
+0.3164
+],
+"desc": "Gripen nose taxis past",
+"cap": "Swedish Gripens on NATO duty in Poland · Flygvapnet · Nov 2026"
+},
+{
+"name": "gp5",
+"src": "o11_01",
+"start": 31.75,
+"dur": 3.9,
+"crop": [
+0,
+0.22,
+1,
+0.3164
+],
+"desc": "Gripen flies across cloud",
+"cap": "Swedish Gripens on NATO duty in Poland · Flygvapnet · Nov 2026"
+},
+{
+"name": "gp6",
+"src": "o11_03",
+"start": 46.6,
+"dur": 2.6,
+"crop": [
+0.12,
+0.145,
+0.71,
+0.71
+],
+"desc": "Gripen silhouette from below",
+"cap": "Swedish Gripen over Poland · Royal Air Force · Apr 2025, archive"
+},
+{
+"name": "kr1",
+"src": "o12_01",
+"start": 34.1,
+"dur": 5.4,
+"crop": [
+0,
+0.455,
+1,
+0.3164
+],
+"desc": "Kremlin tower and snowy embankment, night",
+"cap": "Kremlin wall, Moscow · Russian Embassy in South Africa · Nov 2026"
+},
+{
+"name": "kr2",
+"src": "o12_01",
+"start": 39.9,
+"dur": 3.7,
+"crop": [
+0,
+0.375,
+1,
+0.3164
+],
+"desc": "Kremlin tower across river, night snow",
+"cap": "The Kremlin from the river, Moscow · Russian Embassy in South Africa · Nov 2026"
+},
+{
+"name": "kr3",
+"src": "o12_02",
+"start": 10,
+"dur": 6,
+"crop": [
+0,
+0.17,
+0.83,
+0.83
+],
+"desc": "Kremlin palace and wall from river, summer day",
+"cap": "The Kremlin, Moscow · Moscow Kremlin Museums · 2017, archive"
+},
+{
+"name": "kr4",
+"src": "o12_02",
+"start": 29,
+"dur": 6,
+"crop": [
+0,
+0.17,
+0.83,
+0.83
+],
+"desc": "inside Kremlin, Spasskaya tower, summer",
+"cap": "Inside the Kremlin, Moscow · Moscow Kremlin Museums · 2017, archive"
+},
+{
+"name": "sb1",
+"src": "o12_04",
+"start": 50.2,
+"dur": 5.8,
+"crop": null,
+"desc": "Stubb speaking at table, Finnish flag",
+"cap": "President Alexander Stubb, Helsinki · Office of the President of Finland · Mar 2026, archive"
+},
+{
+"name": "sb2",
+"src": "o12_04",
+"start": 72,
+"dur": 5.5,
+"crop": [
+0.22,
+0.06,
+0.6,
+0.6
+],
+"desc": "Stubb close, speaking",
+"cap": "President Alexander Stubb, Helsinki · Office of the President of Finland · Mar 2026, archive"
+},
+{
+"name": "sb3",
+"src": "o12_04",
+"start": 12.3,
+"dur": 3.2,
+"crop": null,
+"desc": "Stubb comes in and offers seat (Keir Starmer left)",
+"cap": "President Alexander Stubb, Helsinki · Office of the President of Finland · Mar 2026, archive"
+},
+{
+"name": "sb4",
+"src": "o12_04",
+"start": 24,
+"dur": 6,
+"crop": null,
+"desc": "summit room, press backs",
+"cap": "Leaders meeting in Helsinki · Office of the President of Finland · Mar 2026, archive"
+},
+{
+"name": "sb5",
+"src": "r6_02",
+"start": 28,
+"dur": 5,
+"crop": [
+0.2,
+0,
+0.6,
+0.6
+],
+"desc": "Stubb close at podium, wood wall",
+"cap": "President Alexander Stubb, press conference · Yle · 25 Dec 2026"
+},
+{
+"name": "sb6",
+"src": "r6_02",
+"start": 69.5,
+"dur": 5.5,
+"crop": [
+0.2,
+0,
+0.6,
+0.6
+],
+"desc": "Stubb close speaking up to room",
+"cap": "President Alexander Stubb, press conference · Yle · 25 Dec 2026"
+},
+{
+"name": "st1",
+"src": "o12_06",
+"start": 22.5,
+"dur": 5.5,
+"crop": null,
+"desc": "Store speaks with hands, flags",
+"cap": "Norwegian PM Jonas Gahr Støre, Helsinki · Office of the President of Finland · Mar 2026, archive"
+},
+{
+"name": "st2",
+"src": "o12_06",
+"start": 192.5,
+"dur": 5.5,
+"crop": null,
+"desc": "hall, press backs, Store far at flags",
+"cap": "Norwegian PM Jonas Gahr Støre, Helsinki · Office of the President of Finland · Mar 2026, archive"
+},
+{
+"name": "st3",
+"src": "o12_06",
+"start": 262,
+"dur": 5,
+"crop": [
+0.18,
+0.04,
+0.62,
+0.62
+],
+"desc": "Store closer",
+"cap": "Norwegian PM Jonas Gahr Støre, Helsinki · Office of the President of Finland · Mar 2026, archive"
+},
+{
+"name": "pu1",
+"src": "o12_07",
+"start": 10.3,
+"dur": 5.2,
+"crop": null,
+"desc": "Putin reads at table",
+"cap": "Vladimir Putin, Saint Petersburg · Kremlin · 22 Dec 2026"
+},
+{
+"name": "pu2",
+"src": "o12_07",
+"start": 42,
+"dur": 5,
+"crop": [
+0.25,
+0.02,
+0.6,
+0.6
+],
+"desc": "Putin close",
+"cap": "Vladimir Putin, Saint Petersburg · Kremlin · 22 Dec 2026"
+},
+{
+"name": "pu3",
+"src": "o12_08",
+"start": 23,
+"dur": 5.5,
+"crop": null,
+"desc": "Putin seated, Russian flag",
+"cap": "Vladimir Putin, Saint Petersburg · Kremlin · 22 Dec 2026"
+},
+{
+"name": "pu4",
+"src": "o12_08",
+"start": 12,
+"dur": 5,
+"crop": [
+0.12,
+0.0,
+0.8,
+0.8
+],
+"desc": "Putin and Tokayev seated",
+"cap": "Vladimir Putin and Kassym-Jomart Tokayev · Kremlin · 22 Dec 2026"
+},
+{
+"name": "pu5",
+"src": "o12_07",
+"start": 0.5,
+"dur": 6.5,
+"crop": null,
+"desc": "summit hall wide",
+"cap": "Eurasian Economic Council, Saint Petersburg · Kremlin · 22 Dec 2026"
+},
+{
+"name": "bg1",
+"src": "o14_01",
+"start": 0.1,
+"dur": 2.8,
+"crop": [
+0.01,
+0.01,
+0.97,
+0.97
+],
+"desc": "crew wait before helicopter on snow-dusted field",
+"cap": "Finnish Border Guard helicopter · Finnish Border Guard · Jan 2026, archive"
+},
+{
+"name": "bg2",
+"src": "o14_01",
+"start": 44.8,
+"dur": 4.8,
+"crop": [
+0.01,
+0.01,
+0.97,
+0.97
+],
+"desc": "helicopter over patrol ship",
+"cap": "Finnish Border Guard helicopter, Gulf of Finland · Finnish Border Guard · Jan 2026, archive"
+},
+{
+"name": "bg3",
+"src": "o14_01",
+"start": 30.2,
+"dur": 4.6,
+"crop": [
+0.01,
+0.01,
+0.97,
+0.97
+],
+"desc": "helicopter low by cargo ship, spray",
+"cap": "Finnish Border Guard helicopter, Gulf of Finland · Finnish Border Guard · Jan 2026, archive"
+},
+{
+"name": "bg4",
+"src": "o14_01",
+"start": 15.5,
+"dur": 6,
+"crop": [
+0.14,
+0.12,
+0.62,
+0.62
+],
+"desc": "helicopter hovers over deck, rope descent",
+"cap": "Finnish Border Guard helicopter, Gulf of Finland · Finnish Border Guard · Jan 2026, archive"
+},
+{
+"name": "na1",
+"src": "o15_01",
+"start": 0.1,
+"dur": 4.3,
+"crop": null,
+"desc": "flags ring and glass building",
+"cap": "NATO headquarters, Brussels · NATO · Apr 2023, archive"
+},
+{
+"name": "na2",
+"src": "o15_01",
+"start": 4.75,
+"dur": 6,
+"crop": null,
+"desc": "NATO flag, zoom out",
+"cap": "NATO headquarters, Brussels · NATO · Apr 2023, archive"
+},
+{
+"name": "na3",
+"src": "o15_01",
+"start": 46,
+"dur": 5.5,
+"crop": null,
+"desc": "Finnish flag among others",
+"cap": "NATO headquarters, Brussels · NATO · Apr 2023, archive"
+},
+{
+"name": "na4",
+"src": "o15_01",
+"start": 54.15,
+"dur": 5.5,
+"crop": null,
+"desc": "Finnish flag, building, NATO flag",
+"cap": "NATO headquarters, Brussels · NATO · Apr 2023, archive"
+},
+{
+"name": "na5",
+"src": "o15_01",
+"start": 16.45,
+"dur": 5.5,
+"crop": null,
+"desc": "zoom in on flags",
+"cap": "NATO headquarters, Brussels · NATO · Apr 2023, archive"
+},
+{
+"name": "pc1",
+"src": "r6_01",
+"start": 59.5,
+"dur": 5.5,
+"crop": [
+0.115,
+0,
+0.745,
+0.745
+],
+"desc": "Orpo and Stubb at podiums",
+"cap": "President Stubb and PM Petteri Orpo · Yle · 25 Dec 2026"
+},
+{
+"name": "pc2",
+"src": "r6_03",
+"start": 39,
+"dur": 5,
+"crop": [
+0.2,
+0,
+0.6,
+0.6
+],
+"desc": "Orpo close",
+"cap": "Finnish PM Petteri Orpo · Yle · 25 Dec 2026"
+},
+{
+"name": "pc3",
+"src": "r6_04",
+"start": 0.3,
+"dur": 4.6,
+"crop": [
+0,
+0.243,
+1,
+0.3164
+],
+"desc": "Herranen by video link, tight face",
+"cap": "Major General Timo Herranen, Finnish Air Force · Ilta-Sanomat · 25 Dec 2026"
+},
+{
+"name": "pc4",
+"src": "r6_04",
+"start": 18,
+"dur": 5.5,
+"crop": [
+0.21,
+0.1,
+0.79,
+0.25
+],
+"desc": "Hassinen speaking",
+"cap": "Markku Hassinen, head of the Finnish Border Guard · Ilta-Sanomat · 25 Dec 2026"
+},
+{
+"name": "le1",
+"src": "r7_02",
+"start": 5.4,
+"dur": 2.1,
+"crop": [
+0,
+0.3,
+1,
+0.5625
+],
+"desc": "window view on roofs",
+"cap": "Sirens in the Leningrad region, Russia · via severozapadlive · 23 Dec 2026"
+},
+{
+"name": "le2",
+"src": "r7_02",
+"start": 10,
+"dur": 5.5,
+"crop": [
+0,
+0.4,
+1,
+0.5625
+],
+"desc": "street out of focus, brake lights",
+"cap": "Sirens in the Leningrad region, Russia · via severozapadlive · 23 Dec 2026"
+},
+{
+"name": "lo1",
+"src": "r8_01",
+"start": 18.2,
+"dur": 2.2,
+"crop": [
+0,
+0.55,
+1,
+0.3164
+],
+"desc": "graveyard candles, night",
+"cap": "Jets heard over Loimaa, Finland · Jarmo Roksa · 25 Dec 2026"
+},
+{
+"name": "lo2",
+"src": "r8_01",
+"start": 23.2,
+"dur": 2.0,
+"crop": [
+0,
+0.52,
+1,
+0.3164
+],
+"desc": "path with candles, night",
+"cap": "Jets heard over Loimaa, Finland · Jarmo Roksa · 25 Dec 2026"
+},
+{
+"name": "pl1",
+"src": "r10_02",
+"start": 0.6,
+"dur": 5.0,
+"crop": [
+0,
+0.33,
+1,
+0.3164
+],
+"desc": "truck with blue light on forest road",
+"cap": "Emergency crews at Rudnik nad Sanem, Poland · Echo Dnia · Nov 2026"
+},
+{
+"name": "pl2",
+"src": "r10_02",
+"start": 6.1,
+"dur": 5.5,
+"crop": [
+0,
+0.45,
+1,
+0.3164
+],
+"desc": "police at road block, forest",
+"cap": "Emergency crews at Rudnik nad Sanem, Poland · Echo Dnia · Nov 2026"
+},
+{
+"name": "pl3",
+"src": "r10_02",
+"start": 22.2,
+"dur": 2.0,
+"crop": [
+0,
+0.33,
+1,
+0.3164
+],
+"desc": "red fire pickup passes",
+"cap": "Emergency crews at Rudnik nad Sanem, Poland · Echo Dnia · Nov 2026"
+},
+{
+"name": "pl4",
+"src": "r10_02",
+"start": 32.35,
+"dur": 3.0,
+"crop": [
+0,
+0.2,
+1,
+0.3164
+],
+"desc": "fire engine approaches",
+"cap": "Emergency crews at Rudnik nad Sanem, Poland · Echo Dnia · Nov 2026"
+},
+{
+"name": "pl5",
+"src": "r10_01",
+"start": 0.15,
+"dur": 2.7,
+"crop": [
+0,
+0.26,
+1,
+0.3164
+],
+"desc": "Mi-24 helicopter, grey sky",
+"cap": "Military helicopter, Nowy Lipowiec, Poland · PAP · Nov 2026"
+},
+{
+"name": "pl6",
+"src": "r10_01",
+"start": 21.9,
+"dur": 2.5,
+"crop": [
+0,
+0.14,
+1,
+0.3164
+],
+"desc": "field from air, police cars",
+"cap": "Nowy Lipowiec, Poland · PAP · Nov 2026"
+},
+{
+"name": "pl7",
+"src": "r10_01",
+"start": 32.5,
+"dur": 2.9,
+"crop": [
+0,
+0.25,
+1,
+0.3164
+],
+"desc": "police car, blue lights, birches",
+"cap": "Police car, Poland · PAP · Nov 2026"
+},
+{
+"name": "pl8",
+"src": "r10_01",
+"start": 7.5,
+"dur": 3.2,
+"crop": [
+0,
+0.4,
+1,
+0.3164
+],
+"desc": "churned soil with dark hole, from above",
+"cap": "Nowy Lipowiec, Poland · PAP · Nov 2026"
+},
+{
+"name": "pl9",
+"src": "r10_03",
+"start": 12.0,
+"dur": 3.2,
+"crop": [
+0,
+0.16,
+1,
+0.3164
+],
+"desc": "helicopter and Polish flag",
+"cap": "Military helicopter, Nowy Lipowiec, Poland · Facebook video · Nov 2026"
+},
+{
+"name": "pe1",
+"src": "CLIP3",
+"start": 17.2,
+"dur": 4.9,
+"crop": [
+0,
+0,
+0.74,
+0.74
+],
+"desc": "Peskov speaking",
+"cap": "Kremlin spokesman Dmitry Peskov · Kremlin briefing · 24 Dec 2026"
+},
+{
+"name": "si1",
+"src": "r4_01",
+"start": 10.6,
+"dur": 3.2,
+"crop": [
+0.04,
+0.15,
+0.85,
+0.85
+],
+"desc": "army vehicle passes police van",
+"cap": "Finnish police and army vehicles at a cordon · Pulse TV · Dec 2026"
+},
+{
+"name": "si2",
+"src": "r4_01",
+"start": 105.5,
+"dur": 3.8,
+"crop": [
+0,
+0.11,
+0.89,
+0.89
+],
+"desc": "army vehicle and ambulance",
+"cap": "Finnish police and army vehicles at a cordon · Pulse TV · Dec 2026"
+},
+{
+"name": "si3",
+"src": "r4_01",
+"start": 111,
+"dur": 3.4,
+"crop": [
+0,
+0.11,
+0.89,
+0.89
+],
+"desc": "army vehicle close, passes",
+"cap": "Finnish police and army vehicles at a cordon · Pulse TV · Dec 2026"
+},
+{
+"name": "si4",
+"src": "r4_01",
+"start": 131.2,
+"dur": 5.5,
+"crop": [
+0,
+0.11,
+0.89,
+0.89
+],
+"desc": "ambulance behind police tape",
+"cap": "Finnish police and army vehicles at a cordon · Pulse TV · Dec 2026"
+},
+{
+"name": "si5",
+"src": "r4_01",
+"start": 150.3,
+"dur": 3.2,
+"crop": [
+0,
+0.11,
+0.89,
+0.89
+],
+"desc": "army truck on snow road",
+"cap": "Finnish police and army vehicles at a cordon · Pulse TV · Dec 2026"
+},
+{
+"name": "si6",
+"src": "r4_01",
+"start": 78.1,
+"dur": 2.6,
+"crop": [
+0,
+0.22,
+0.55,
+0.55
+],
+"desc": "police tape across snowy forest road",
+"cap": "Finnish police and army vehicles at a cordon · Pulse TV · Dec 2026"
+},
+{
+"name": "si7",
+"src": "r4_01",
+"start": 165.5,
+"dur": 3.9,
+"crop": [
+0,
+0.11,
+0.89,
+0.89
+],
+"desc": "army truck on snowy forest road",
+"cap": "Finnish police and army vehicles at a cordon · Pulse TV · Dec 2026"
+}
+]

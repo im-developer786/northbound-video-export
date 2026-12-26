@@ -1,0 +1,542 @@
+[
+ {
+  "name": "pk1",
+  "src": "o6_01",
+  "start": 494.0,
+  "dur": 4.3,
+  "crop": null,
+  "desc": "control tower, apron, daylight, clouds",
+  "cap": "Pulkovo Airport control tower, St Petersburg · Rustalya · Aug 2022, archive"
+ },
+ {
+  "name": "pk2",
+  "src": "o6_01",
+  "start": 494.6,
+  "dur": 3.6,
+  "crop": [
+   0.12,
+   0.06,
+   0.55,
+   0.55
+  ],
+  "desc": "tight on control tower, clouds",
+  "cap": "Pulkovo Airport control tower, St Petersburg · Rustalya · Aug 2022, archive"
+ },
+ {
+  "name": "pk3",
+  "src": "o6_02",
+  "start": 52.85,
+  "dur": 3.2,
+  "crop": [
+   0.085,
+   0.165,
+   0.835,
+   0.835
+  ],
+  "desc": "terminal with English sign, night",
+  "cap": "Pulkovo Airport, St Petersburg · Muhammad tj · Aug 2020, archive"
+ },
+ {
+  "name": "pk4",
+  "src": "o6_01",
+  "start": 555.0,
+  "dur": 5.0,
+  "crop": null,
+  "desc": "terminal with Russian sign, cars, night",
+  "cap": "Pulkovo Airport, St Petersburg · Rustalya · Aug 2022, archive"
+ },
+ {
+  "name": "pk5",
+  "src": "o6_01",
+  "start": 521.0,
+  "dur": 5.8,
+  "crop": null,
+  "desc": "parked airliner through window, clouds",
+  "cap": "Pulkovo Airport, St Petersburg · Rustalya · Aug 2022, archive"
+ },
+ {
+  "name": "pk6",
+  "src": "o6_01",
+  "start": 547.0,
+  "dur": 5.0,
+  "crop": null,
+  "desc": "terminal and car park, night",
+  "cap": "Pulkovo Airport, St Petersburg · Rustalya · Aug 2022, archive"
+ },
+ {
+  "name": "ld1",
+  "src": "o7_01",
+  "start": 11.0,
+  "dur": 7.0,
+  "crop": null,
+  "desc": "snowy forest, lake horizon, grey sky",
+  "cap": "Lake Ladoga near Priozersk, Russia · Karelia Air · Feb 2022, archive"
+ },
+ {
+  "name": "ld2",
+  "src": "o7_01",
+  "start": 19.1,
+  "dur": 4.0,
+  "crop": null,
+  "desc": "lake shore and forest, grey",
+  "cap": "Lake Ladoga near Priozersk, Russia · Karelia Air · Feb 2022, archive"
+ },
+ {
+  "name": "ld3",
+  "src": "o7_01",
+  "start": 35.4,
+  "dur": 6.0,
+  "crop": null,
+  "desc": "dark water and snowy beach",
+  "cap": "Lake Ladoga near Priozersk, Russia · Karelia Air · Feb 2022, archive"
+ },
+ {
+  "name": "ld4",
+  "src": "o7_01",
+  "start": 51.8,
+  "dur": 6.5,
+  "crop": null,
+  "desc": "coastline from the air",
+  "cap": "Lake Ladoga near Priozersk, Russia · Karelia Air · Feb 2022, archive"
+ },
+ {
+  "name": "ld5",
+  "src": "o7_01",
+  "start": 43.0,
+  "dur": 6.0,
+  "crop": null,
+  "desc": "forest near the lake from above, grey",
+  "cap": "Snowy forest near Lake Ladoga, Russia · Karelia Air · Feb 2022, archive"
+ },
+ {
+  "name": "ld6",
+  "src": "o7_02",
+  "start": 80.8,
+  "dur": 4.4,
+  "crop": [
+   0.03,
+   0.08,
+   0.91,
+   0.91
+  ],
+  "desc": "ice and black water top-down",
+  "cap": "Ice on Lake Ladoga, Russia · Anton Nazarov · Apr 2023, archive"
+ },
+ {
+  "name": "pa1",
+  "src": "o8_01",
+  "start": 33.0,
+  "dur": 5.8,
+  "crop": null,
+  "desc": "snowy road, blue sky",
+  "cap": "Winter road, Parikkala, Finland · LuontotutuksiFI · Jan 2019, archive"
+ },
+ {
+  "name": "pa2",
+  "src": "o8_01",
+  "start": 89.0,
+  "dur": 5.5,
+  "crop": null,
+  "desc": "spruce road, blue shade",
+  "cap": "Winter road, Parikkala, Finland · LuontotutuksiFI · Jan 2019, archive"
+ },
+ {
+  "name": "pa3",
+  "src": "o8_01",
+  "start": 12.5,
+  "dur": 5.5,
+  "crop": null,
+  "desc": "road bend, sun",
+  "cap": "Winter road, Parikkala, Finland · LuontotutuksiFI · Jan 2019, archive"
+ },
+ {
+  "name": "pa4",
+  "src": "o8_02",
+  "start": 409.0,
+  "dur": 5.0,
+  "crop": null,
+  "desc": "pine forest, tracks, grey",
+  "cap": "Winter forest, Parikkala, Finland · Susan Venhovaara · Feb 2020, archive"
+ },
+ {
+  "name": "pa5",
+  "src": "o8_03",
+  "start": 86.4,
+  "dur": 3.6,
+  "crop": [
+   0.3,
+   0.2,
+   0.55,
+   0.55
+  ],
+  "desc": "Finnish and Russian border posts",
+  "cap": "Finland-Russia border posts, Parikkala · Aviadrone · Mar 2015, archive"
+ },
+ {
+  "name": "pa6",
+  "src": "o8_03",
+  "start": 75.2,
+  "dur": 4.3,
+  "crop": null,
+  "desc": "border posts, field, trees",
+  "cap": "Finland-Russia border posts, Parikkala · Aviadrone · Mar 2015, archive"
+ },
+ {
+  "name": "pa7",
+  "src": "o8_03",
+  "start": 64.0,
+  "dur": 5.0,
+  "crop": null,
+  "desc": "field with barn",
+  "cap": "Snowy field near the border, Parikkala, Finland · Aviadrone · Mar 2015, archive"
+ },
+ {
+  "name": "hj1",
+  "src": "o9_01",
+  "start": 32.9,
+  "dur": 2.6,
+  "crop": [
+   0.08,
+   0,
+   0.84,
+   0.84
+  ],
+  "desc": "lake shore from above",
+  "cap": "Lake shore, Haapajärvi, Finland · Visit Haapajärvi · Oct 2021, archive"
+ },
+ {
+  "name": "fo1",
+  "src": "o10_05",
+  "start": 160.0,
+  "dur": 6.5,
+  "crop": [
+   0.05,
+   0,
+   0.9,
+   0.9
+  ],
+  "desc": "wide forest to horizon, grey-cream cloud",
+  "cap": "Winter forest, Punkaharju, Finland · 1HarryH · Feb 2021, archive"
+ },
+ {
+  "name": "fo2",
+  "src": "o10_05",
+  "start": 172.0,
+  "dur": 6.5,
+  "crop": [
+   0.05,
+   0,
+   0.9,
+   0.9
+  ],
+  "desc": "forest and straight track, slow descent, overcast",
+  "cap": "Winter forest, Punkaharju, Finland · 1HarryH · Feb 2021, archive"
+ },
+ {
+  "name": "fo3",
+  "src": "o10_05",
+  "start": 107.0,
+  "dur": 6.0,
+  "crop": [
+   0.05,
+   0,
+   0.9,
+   0.9
+  ],
+  "desc": "dense snowy spruces, no sky, flat light",
+  "cap": "Winter forest, Punkaharju, Finland · 1HarryH · Feb 2021, archive"
+ },
+ {
+  "name": "fo4",
+  "src": "o10_05",
+  "start": 206.0,
+  "dur": 6.0,
+  "crop": [
+   0.05,
+   0,
+   0.9,
+   0.9
+  ],
+  "desc": "snowy track between tall spruces, white sky",
+  "cap": "Winter forest, Punkaharju, Finland · 1HarryH · Feb 2021, archive"
+ },
+ {
+  "name": "fo5",
+  "src": "o10_05",
+  "start": 254.0,
+  "dur": 6.0,
+  "crop": [
+   0.05,
+   0,
+   0.9,
+   0.9
+  ],
+  "desc": "treetops under heavy cloud, dim",
+  "cap": "Winter forest, Punkaharju, Finland · 1HarryH · Feb 2021, archive"
+ },
+ {
+  "name": "fo6",
+  "src": "o10_02",
+  "start": 47.0,
+  "dur": 6.5,
+  "crop": null,
+  "desc": "wide forest under low white cloud",
+  "cap": "Winter forest, Saariselkä, Finland · Drone Summits · Jan 2022, archive"
+ },
+ {
+  "name": "fo7",
+  "src": "o10_02",
+  "start": 68.0,
+  "dur": 6.0,
+  "crop": null,
+  "desc": "forested hill, overcast",
+  "cap": "Winter forest, Saariselkä, Finland · Drone Summits · Jan 2022, archive"
+ },
+ {
+  "name": "fo8",
+  "src": "o10_02",
+  "start": 126.6,
+  "dur": 3.3,
+  "crop": null,
+  "desc": "top-down trees and snow, flat light",
+  "cap": "Winter forest, Saariselkä, Finland · Drone Summits · Jan 2022, archive"
+ },
+ {
+  "name": "fo9",
+  "src": "o10_03",
+  "start": 25.6,
+  "dur": 2.9,
+  "crop": null,
+  "desc": "dark forest, road cut, white sky",
+  "cap": "Winter forest, Pello, Finland · JoulupukkiTV · Aug 2018, archive"
+ },
+ {
+  "name": "fo10",
+  "src": "o10_04",
+  "start": 131.7,
+  "dur": 4.2,
+  "crop": [
+   0.02,
+   0.02,
+   0.96,
+   0.96
+  ],
+  "desc": "blue dusk forest",
+  "cap": "Winter forest at dusk, Salla, Finland · Adventures with Dani · Nov 2025, archive"
+ },
+ {
+  "name": "fo11",
+  "src": "o10_05",
+  "start": 147.0,
+  "dur": 5.0,
+  "crop": [
+   0.05,
+   0,
+   0.9,
+   0.9
+  ],
+  "desc": "top-down forest clearing, tiny figure",
+  "cap": "Winter forest, Punkaharju, Finland · 1HarryH · Feb 2021, archive"
+ },
+ {
+  "name": "vi1",
+  "src": "o10_02",
+  "start": 21.0,
+  "dur": 6.5,
+  "crop": null,
+  "desc": "village in forest, overcast",
+  "cap": "Saariselkä village, Finland · Drone Summits · Jan 2022, archive"
+ },
+ {
+  "name": "vi2",
+  "src": "o10_02",
+  "start": 119.6,
+  "dur": 5.0,
+  "crop": null,
+  "desc": "houses at forest edge, overcast",
+  "cap": "Saariselkä village, Finland · Drone Summits · Jan 2022, archive"
+ },
+ {
+  "name": "vi3",
+  "src": "o10_03",
+  "start": 84.35,
+  "dur": 2.6,
+  "crop": null,
+  "desc": "church and chimney smoke, low sun",
+  "cap": "Pello, Finland · JoulupukkiTV · Aug 2018, archive"
+ },
+ {
+  "name": "vi4",
+  "src": "o10_03",
+  "start": 77.5,
+  "dur": 2.4,
+  "crop": null,
+  "desc": "houses by frozen river, low sun",
+  "cap": "Pello, Finland · JoulupukkiTV · Aug 2018, archive"
+ },
+ {
+  "name": "vi5",
+  "src": "o10_04",
+  "start": 15.3,
+  "dur": 3.0,
+  "crop": [
+   0.02,
+   0.02,
+   0.96,
+   0.96
+  ],
+  "desc": "snowy town, sun on horizon",
+  "cap": "Salla, Finland · Adventures with Dani · Nov 2025, archive"
+ },
+ {
+  "name": "vi6",
+  "src": "o10_04",
+  "start": 155.7,
+  "dur": 4.1,
+  "crop": [
+   0.02,
+   0.02,
+   0.96,
+   0.96
+  ],
+  "desc": "town lights, night",
+  "cap": "Salla at night, Finland · Adventures with Dani · Nov 2025, archive"
+ },
+ {
+  "name": "vi7",
+  "src": "o10_01",
+  "start": 142.0,
+  "dur": 6.0,
+  "crop": [
+   0.05,
+   0,
+   0.9,
+   0.9
+  ],
+  "desc": "lit main street, night",
+  "cap": "Savonlinna at night, Finland · 1HarryH · Jan 2021, archive"
+ },
+ {
+  "name": "vi8",
+  "src": "o10_01",
+  "start": 264.0,
+  "dur": 6.0,
+  "crop": [
+   0.05,
+   0,
+   0.9,
+   0.9
+  ],
+  "desc": "lit waterfront, night",
+  "cap": "Savonlinna at night, Finland · 1HarryH · Jan 2021, archive"
+ },
+ {
+  "name": "vi9",
+  "src": "o10_01",
+  "start": 58.0,
+  "dur": 6.0,
+  "crop": [
+   0.05,
+   0,
+   0.9,
+   0.9
+  ],
+  "desc": "town lights and roundabout, night",
+  "cap": "Savonlinna at night, Finland · 1HarryH · Jan 2021, archive"
+ },
+ {
+  "name": "vi10",
+  "src": "o10_04",
+  "start": 47.8,
+  "dur": 4.1,
+  "crop": [
+   0.02,
+   0.02,
+   0.96,
+   0.96
+  ],
+  "desc": "car on road through snowy forest, pale light",
+  "cap": "Winter road, Salla, Finland · Adventures with Dani · Nov 2025, archive"
+ },
+ {
+  "name": "vi11",
+  "src": "o10_02",
+  "start": 150.0,
+  "dur": 6.0,
+  "crop": null,
+  "desc": "forest, track, houses far off, overcast dusk",
+  "cap": "Saariselkä, Finland · Drone Summits · Jan 2022, archive"
+ },
+ {
+  "name": "po1",
+  "src": "o13_01",
+  "start": 96.0,
+  "dur": 5.0,
+  "crop": null,
+  "desc": "river and town, low sun",
+  "cap": "Porvoo, Finland · World is the limit · Jan 2025, archive"
+ },
+ {
+  "name": "po2",
+  "src": "o13_01",
+  "start": 188.3,
+  "dur": 5.0,
+  "crop": null,
+  "desc": "blue shade over town and river",
+  "cap": "Porvoo, Finland · World is the limit · Jan 2025, archive"
+ },
+ {
+  "name": "po3",
+  "src": "o13_01",
+  "start": 160.5,
+  "dur": 6.0,
+  "crop": null,
+  "desc": "cathedral and river, blue shade",
+  "cap": "Porvoo, Finland · World is the limit · Jan 2025, archive"
+ },
+ {
+  "name": "po4",
+  "src": "o13_01",
+  "start": 148.0,
+  "dur": 4.2,
+  "crop": null,
+  "desc": "old town and cathedral, blue shade",
+  "cap": "Porvoo, Finland · World is the limit · Jan 2025, archive"
+ },
+ {
+  "name": "gf1",
+  "src": "o13_02",
+  "start": 60.0,
+  "dur": 6.0,
+  "crop": null,
+  "desc": "flat sea ice to horizon, pale",
+  "cap": "Sea ice, Gulf of Finland, Porkkalanniemi · Daan van den Broek · Feb 2026, archive"
+ },
+ {
+  "name": "gf2",
+  "src": "o13_02",
+  "start": 43.9,
+  "dur": 2.9,
+  "crop": null,
+  "desc": "snow blowing over sea ice",
+  "cap": "Sea ice, Gulf of Finland, Porkkalanniemi · Daan van den Broek · Feb 2026, archive"
+ },
+ {
+  "name": "gf3",
+  "src": "o13_02",
+  "start": 67.2,
+  "dur": 4.3,
+  "crop": null,
+  "desc": "blowing snow, wooded shore",
+  "cap": "Sea ice, Gulf of Finland, Porkkalanniemi · Daan van den Broek · Feb 2026, archive"
+ },
+ {
+  "name": "gf4",
+  "src": "o13_02",
+  "start": 140.0,
+  "dur": 5.5,
+  "crop": null,
+  "desc": "low sun over sea ice",
+  "cap": "Sea ice, Gulf of Finland, Porkkalanniemi · Daan van den Broek · Feb 2026, archive"
+ }
+]
