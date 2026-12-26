@@ -1,0 +1,65 @@
+TERRAFILE 15 - UPLOAD TEXT
+
+TITLE (pick one)
+(1) MY JUDGMENT:  Russia Threatened Lithuania… 3 Escape Routes Are Already Drawn
+    Thumbnail text: LEAVE BEFORE IT STARTS
+(2) DATA / LESSONS:  Russia Warned Lithuania… Its Capital Could Need 10 Days To Escape
+    Thumbnail text: TAKE ONE BAG
+Do not put "NOW" or "EVACUATING" on the thumbnail. Nobody has ordered an evacuation.
+
+"Altered or synthetic content" = YES (the cars, train, ferry, backpack and jets on the maps and dark graphics are AI-made illustrations)
+
+DESCRIPTION
+On Christmas Eve, Russia warned Lithuania: touch the transit road to Kaliningrad, and the answer will be "resolute and comprehensive".
+
+Lithuania's capital already has a plan for the worst day: three ways out of the city. And in the last town before the Russian fence, a librarian is learning to fly a drone.
+
+This is the story of one road, one train and one small town between Russia and NATO.
+
+Please note: the new transit rules are still a draft. When we checked on December 27, 2026, we found no report that they had been signed. Nobody has ordered an evacuation, and Lithuania's foreign minister says he sees no sign that Russia is preparing a direct attack. The routes on our maps are approximate. The "16 hours" is our own rough sum: about 160 km at 10 km/h. Quotes in Russian and Lithuanian are our translations.
+
+Chapters
+0:00 The warning
+0:52 The map
+2:05 The road to Kaliningrad
+4:42 The day the phones rang
+6:13 The town that learned to fly
+8:45 The jump
+11:36 The other side of the fence
+13:03 Is it real?
+15:33 What to watch next
+
+Sources
+Russia’s warning: https://www.aa.com.tr/en/europe/russia-warns-lithuania-of-decisive-response-to-any-restrictions-on-transit-to-kaliningrad/4170531
+Two routes, violations: https://babel.ua/en/amp/news/132305-lithuania-plans-to-introduce-two-mandatory-routes-for-russians-traveling-in-transit-to-kaliningrad
+Foreign Minister Budrys: https://unn.ua/en/news/russias-main-forces-from-kaliningrad-have-been-transferred-to-ukraine-where-the-ukrainian-armed-forces-are-successfully-destroying-them-lithuanias-foreign-minister
+Evacuation, 8 to 10 days: https://vilniaus.diena.lt/naujienos/lietuva/salies-pulsas/diena-x-kaip-lietuva-evakuotu-gyventojus-1776677
+Evacuation plan, 2025: https://www.lrt.lt/en/news-in-english/19/2545105/vilnius-unveils-emergency-evacuation-plan-in-case-of-military-or-nuclear-threat
+May 20 alert: https://novayagazeta.eu/articles/2026/05/20/lithuania-tells-vilnius-residents-to-seek-shelter-after-drone-spotted-near-border-en-news
+September 15 drone: https://www.kyivpost.com/post/84679
+Eglė’s story, LRT: https://www.lrt.lt/naujienos/lietuvoje/2/3151154/vilnieciai-labiau-nerimauja-kybartu-gyventojai-ruosia-dronus-mokosi-gyventi-itampoje
+Drone class: https://kybartai.lt/lt_lt/mokesi-dronu-pilotavimo-paslapciu/
+Rimkus family: https://chicago.suntimes.com/nation-world/2026/07/23/lithuania-defense-strategy-suwalki-gap-russia-nato
+Daniil, interview: https://www.rferl.org/a/russiia-fleeing-army-war-ukraine-train/33581198.html
+Sovetsk, 7x7: https://semnasem.org/amp/articles/2026/10/08/a-quiet-place-a-story-from-kaliningrad-oblast-where-europe-is-still-visible-from-the-other-shore-and-the-war-seems-far-away-until-you-start-talking-to-people
+Fake transcript: https://www.lrt.lt/en/news-in-english/19/3134260/lithuania-calms-fears-as-russia-accuses-europe-of-plotting-kaliningrad-blockade
+Troop numbers: https://www.lrt.lt/en/news-in-english/19/3145217/lithuanian-military-says-russian-troop-buildup-in-kaliningrad-unlikely-soon
+Danish intelligence: https://united24media.com/world/danish-intelligence-warns-the-baltic-sea-faces-the-highest-risk-of-a-russian-clash-with-nato-25304
+Supplies by sea: https://www.themoscowtimes.com/2026/12/08/in-kaliningrad-moscow-s-claims-of-a-european-blockade-stir-unease-but-little-a812477
+Flag in Vištytis: https://lrt.lt/en/news-in-english/19/3148389/it-s-making-us-laugh-russians-raise-soviet-flag-on-lithuania-s-border-with-kaliningrad
+
+Footage
+Russian Foreign Ministry; LRT; Current Time. Baltics; TV3.lt; TV Rain; Kremlin; Kybartai City Library; Santaka / kybartai.lt; Delfi; zelka; VoBlagoTur; Ivan i Lyuba; Vagabond; 15min; Albert F. Gávai; Kaliningrad naiznanku; AP; Kyiv Independent; NATO / Aeronautica Militare; Reuters; APT; Lietuvos rytas; FM99; TVP Wilno; Euronews; Lithuanian Ministries of Defence and Interior; Xinhua; Dronesque Moments; Deimantė Sabaliauskienė; Andrius Narbutas; Lida TV; DW Belarus; LietuvosKeliai; Skyd34th; Rosmorport; route.upload; vOSTok; drozdzuo; Russian Ministry of Defence; eldar_novgorodskij; maximovaekt; Mihajlo Travels; Council of Europe; Tamarin.
+Archive pictures are marked "archive" on screen.
+Maps: Natural Earth; Sentinel-2 cloudless 2016 by EOX (contains modified Copernicus Sentinel data).
+
+#Lithuania #Kaliningrad #Documentary
+
+TAGS
+kaliningrad, lithuania, russia lithuania, kaliningrad transit, vilnius evacuation, suwalki gap, kybartai, russia nato, baltic states, zakharova, sovetsk, russian deserter, moscow kaliningrad train, lithuania documentary, terrafile
+
+PINNED COMMENT
+Your phone tells you to leave tonight. What is the one thing you would take that is not on any official list?
+
+FILES
+TF15_Part1.mp4 (8:41) + TF15_Part2.mp4 (8:48) = 17:29. Join them in this order; the cut is at a shot change.
