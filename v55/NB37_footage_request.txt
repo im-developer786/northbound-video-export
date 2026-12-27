@@ -1,0 +1,85 @@
+NB37 - FOOTAGE FILE
+Script: Belarus moves internal troops to every border after Russian missiles crossed its sky (23-26 December 2026)
+Video length: ~10-11 min
+Drive folder name: NB37 (keep it "Anyone with the link")
+
+RULES
+- REAL FOOTAGE FIRST. The first 4 minutes need a new real clip about every 20 seconds.
+- There may be no video of the missiles over Gomel. If you find one, check that it is really 22-23 December 2026. Do NOT send an old missile video as "Gomel".
+- Internal troops wear the badge of the Interior Ministry (MVD). Army soldiers are NOT internal troops: mark which one it is.
+- No logos, burned-in subtitles, ads or watermarks if a clean version exists. Find the original uploader.
+- DIFFERENT shots please, not many cuts of the same place.
+- No AI maps, no AI satellite images, no AI video. AI is ONLY for the PNG list and the thumbnail.
+- Nothing from the TerraFile folders (TF15 used Lithuania, Kaliningrad and the Belarus border queue: do not reuse those clips).
+- Add a small txt: file name -> post link + date. Mark ARCHIVE clips.
+
+----------------------------------------
+ORIGINAL-AUDIO CLIPS (the person speaks)
+Clean clip WITH original sound, 1-2 s extra before and after. I add the English subtitle.
+----------------------------------------
+CLIP1  Ivan Kubrakov, 26 Dec 2026, after the report to Lukashenko - "We fear nothing, but we must be prepared for anything" / internal troops on the whole border (Belarus Interior Ministry Telegram or BelTA). MOST IMPORTANT
+CLIP2  Alexander Lukashenko, 17 Dec 2026, address to parliament - he would press the Oreshnik button himself, NATO would be responsible (BelTA / president.gov.by)
+CLIP3  Volodymyr Zelensky, 19-20 June 2026 - one week to switch off the relay stations in Belarus, "or we will" (president.gov.ua)
+CLIP4  Jared Kushner, 16 Dec 2026, Novaya Guta crossing - "very grateful to our hosts, here in Belarus"
+CLIP5  Yurii Ihnat, 24 Dec 2026 - Russian missiles used Belarus's airspace over the Gomel region (only if he says it on video)
+
+----------------------------------------
+REAL EXACT-MOMENT FOOTAGE (most important)
+----------------------------------------
+r1  Gomel, 22-23 Dec 2026: phone video with the sound of the missile, sky over houses - as many as you can. THIS OPENS THE VIDEO.
+r2  Belarus internal troops in the border area, Dec 2026 (MVD Belarus Telegram) - 4-5 clips
+r3  Kubrakov reporting to Lukashenko, 26 Dec 2026 - 2 clips
+r4  Internal troops exercise on mass unrest, 24-27 Nov 2026 (MVD Belarus) - 4 clips
+r5  Attack on Kyiv, 23 Dec 2026: explosions, damage, rescue teams - 4 clips
+r6  Witkoff and Kushner landing at Gomel airport, 16 Dec 2026 - 2-3 clips
+r7  Prisoner exchange at Novaya Guta, 15-16 Dec 2026: buses, flags (no close-ups of prisoners' faces) - 3 clips
+r8  Lukashenko's hall and audience, 17 Dec 2026 - 2-3 different shots
+r9  Militia check near Lithuania, 28 Nov 2026 - 2 clips
+r10 Relay station / communication tower in Belarus, 2026 - 1-2 clips or photos
+r11 Drone shot down over Lithuania that came from Belarus, September 2026: wreckage or search - 2 clips
+
+----------------------------------------
+OTHER B-ROLL (mark ARCHIVE + year)
+----------------------------------------
+o1  Gomel: streets, river, houses, winter, drone view - 5 clips
+o2  Minsk: New Year lights, tree, police on patrol, hotels - 4 clips
+o3  Belarus-Ukraine border: forest, swamp, fence, Ukrainian trenches and guards, 2026 - 5 clips
+o4  Belarus-Poland border fence and patrols, 2026 - 3 clips
+o5  Belarus-Latvia border, patrols, 2026 - 3 clips
+o6  Russian cruise missile in flight filmed from the ground in Ukraine, 2026 - 3 clips
+o7  Russian columns in Belarus / on the road to Kyiv, February 2022 - 3 clips
+o8  Oreshnik launcher in Belarus (Belarus defence ministry) - 2-3 clips
+o9  Minsk protests, August 2020: crowds and lines of internal troops (wide shots, no violence close-up) - 3 clips
+o10 Grain trains or grain terminal, Belarus or Ukraine - 2 clips
+o11 Ukrainian radar station / air defence crew at night - 3 clips
+o12 Lukashenko with Putin, 2026 - 2 clips
+o13 Freight train and railway in Belarus, winter - 2 clips
+o14 Suwalki Gap road, Polish or Lithuanian soldiers, 2026 - 2 clips
+o15 Kremlin exterior; Minsk Independence Palace exterior - 1 clip each
+
+----------------------------------------
+AI PNG LIST (for the maps - I do the animation). Folder: NB37/PNG
+----------------------------------------
+BASE PROMPT (change only the part in brackets)
+"Photorealistic [OBJECT], seen exactly from directly above (top-down orthographic view), front pointing up, whole object visible and centred, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no logos, no watermark, ultra sharp, 4:5 portrait, at least 2000 px high."
+
+p1  p1_truck    [military transport truck, dark green, canvas cover]
+p2  p2_plane    [small white government jet, twin engine]
+p3  p3_train    [one grain hopper wagon, light grey]
+p4  p4_drone    [Shahed-type delta-wing drone, dark grey]
+
+Side view, eye level, same light and background:
+p5  p5_soldier  [interior ministry soldier in dark uniform, helmet and shield, seen from behind, no face, no flag, no letters]
+p6  p6_tower    [tall steel communication tower with antennas]
+(The cruise missile from NB36 stays in use, no new one needed.)
+
+----------------------------------------
+THUMBNAIL (AI background, no text inside the image, no real person's face)
+----------------------------------------
+1) Line of soldiers in dark uniforms seen from behind, facing a snowy forest border fence at dusk, one bright streak across the sky above them. No explosion.
+2) Snowy border road with a red and green barrier post, military trucks parked along it, a faint missile trail high in the winter sky. No explosion.
+
+UPLOAD: "Altered or synthetic content" = Yes.
+Description line: "Vehicles, soldiers and missiles on the maps are AI-made illustrations. Routes are approximate."
+
+NOT FOUND list: write which CLIP and r-numbers had little or no real footage.

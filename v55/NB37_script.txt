@@ -1,0 +1,191 @@
+NORTHBOUND 37 - BELARUS: TROOPS ON EVERY BORDER
+Facts checked on 27 December 2026. RECHECK before recording and before upload (any Minsk reply about the missiles, any Ukrainian strike in Belarus, a new massive attack).
+
+TITLE (chosen by the owner)
+Russian Missiles Crossed Belarus — Now Lukashenko Moves Troops To Every Border
+
+THUMBNAIL TEXT (two options)
+(1) My judgment:   WHAT IS HE AFRAID OF?
+(2) Data file:     EVERY BORDER
+Do not write "INVASION" or "WAR" on the thumbnail: these are interior ministry troops and nobody has shown an attack force.
+
+HOW THIS SCRIPT HOLDS PEOPLE
+- Same method as NB36: one mystery, tested step by step. Three answers (holiday, war, fear).
+- The title is answered in the first 30 seconds (rule 14).
+- At about 3:40, right after the biggest reveal (the exercise against unrest): the promise to name a viewer, one short subscribe line, then the question WAR or FEAR (rule 13). It comes back at the end.
+- New reveals after that: riot police, not army (0:45); the "press the button" speech (4:30); the seven-day ultimatum (5:40); Trump's envoys in the same city (6:40); "ask Putin" (7:30); the border he did not mention (9:00).
+
+VIEWER NAMED IN THIS VIDEO (promised in NB36)
+Julie Simmonds (@JulieSimmonds-z2j), the most liked comment I could see: "Aimed at a Finnish arms depot. An accident.... yeah, right."
+Reserve: Martlin Chambers (@MartlinChambers): "Definately one of Putin's ignorant tests!"
+
+PRONUNCIATION (test these in ElevenLabs first; the script keeps the real spelling)
+Gomel = GOH-mel
+Lukashenko = Loo-kah-SHEN-koh
+Kushner = KOOSH-ner
+Witkoff = WIT-koff
+Serhii Beskrestnov = SAIR-hee Bess-KREST-nov
+Pavel Latushko = PAH-vel Lah-TOOSH-koh
+Oreshnik = Oh-RESH-nik
+Suwalki = Soo-VOW-kee (VOW as in "now")
+Kaliningrad = Kah-LEE-nin-grad
+Zelensky = Zeh-LEN-skee
+Minsk, Kyiv = as usual (KEE-eev)
+
+SPEAKER CLIPS: record the whole voice-over as it is. I place the clips and cut the line that repeats.
+
+WHAT IS NOT CONFIRMED (the script says so, do not make it stronger)
+- The missiles over Belarus: said by Ukraine's foreign minister and air force, plus residents of Gomel. Minsk and Moscow have not confirmed it. Monitoring channels did not log an entry at the time the residents reported.
+- No proven link between the missiles and the troops. The script never says one caused the other.
+- The troops belong to the interior ministry. No numbers were published.
+- The destroyed relay station inside Belarus: a claim by Pavel Latushko only.
+- The militia rifles near Lithuania: media reports.
+- "A man locking every door" is our reading, and the script says it is a reading.
+
+SOURCES
+Nasha Niva 26 Dec (Kubrakov) and 23 Dec (Gomel residents); Charter 97 26 Dec and 20 Nov; RBC-Ukraine 26 Dec (Ihnat, Kubrakov); Glavred 26 Dec; TASS 24 Nov (exercise on mass unrest); dev.ua 24 Dec (Beskrestnov, attack numbers); Ukrainska Pravda and LB.ua 24 Dec (Sybiha); The Boston Report 25 Dec (Lukashenko's speech, no Minsk reply found); Yahoo / Fox News 18 Dec and Kyiv Independent 16 Dec (Kushner, Witkoff); Political.org 17 Dec (grain, sanctions, envoys left without a meeting); Washington Post 7 July and Reuters 25 June (ultimatum, Kremlin denial); Reform.news 12 Sept (relay stations working again); Molfar Institute (Latushko); Euronews 15 Sept (drone over Lithuania) and 27 Dec (Zelensky's warning, next truce); Brussels Signal and PIQ 23 Dec (border numbers); Al Jazeera 29 June (border length); ua.news 28 Nov (militia); my.ua 26 Dec (no strike force seen).
+
+------------------------------ SCRIPT ------------------------------
+Around noon, two days before Christmas, someone in the city of Gomel hears a whistle right above the house. It's low. It's fast. And it's loud enough to make them think it's coming down on the roof.
+
+Ukraine says it was a Russian cruise missile, on its way to Kyiv. But Gomel isn't in Ukraine. It isn't in Russia either. It's in Belarus, the country of Vladimir Putin's closest ally.
+
+The next day, Belarus put its security forces on alert. And by December twenty-sixth, Alexander Lukashenko had troops posted on every border.
+
+[CLIP1 KUBRAKOV, 26 Dec: "we fear nothing, but we must be prepared for anything"]
+His interior minister said, "We fear nothing, but we must be prepared for anything."
+
+Prepared for what? He didn't say.
+
+But look at who he sent. These are not army brigades. They have no tank divisions. They're called internal troops, and they answer to the police ministry. Their main job is to control people inside Belarus.
+
+So why put them on the edge of the country?
+
+There are three possible answers. A holiday. A war. Or fear. Let's test them, one by one.
+
+Start with the official one, because it's the simplest.
+
+Minsk says this is about New Year. More tourists. Full hotels. Big street parties. The ministry even says officers are checking on people known to drink too much.
+
+Part of that is easy to believe. Police work harder at New Year everywhere.
+
+But parties happen in city squares. They don't happen in the forest on the Ukrainian border. And the minister gave a second reason himself. He said the troops are there to react to any change in the situation.
+
+The minister named no threat. He gave no numbers. And his own ministry says there's no reason to expect any change at all.
+
+So the holiday explains the police in Minsk. It doesn't explain the border.
+
+Now go back to those missiles.
+
+On December twenty-third, Russia hit Ukraine with one of its biggest attacks of the winter. President Zelensky counted seventy-six missiles and more than two hundred forty drones.
+
+Ukraine's air force says some of those missiles took a shortcut. They cut across the corner of Belarus, over the Gomel region. None were launched from there. They only passed through.
+
+One resident of Gomel was out working. Another was walking the dog. Both described something very fast, passing over their heads.
+
+To be fair, a local power plant had also warned about loud steam tests that day. But people who heard it say this was something moving across the sky.
+
+Here's why that shortcut matters. A Ukrainian defense adviser, Serhii Beskrestnov, says Ukraine's radars mostly watch Russia. They're not built around watching a neighbor that says it isn't fighting. And from the Belarusian border, Kyiv is only about sixty miles away.
+
+So did Lukashenko agree to this? Or did nobody ask him?
+
+Ukraine's foreign minister gave a brutal answer. He said Russia respects Belarus so little that its missiles don't even bother to fly around it.
+
+I looked for a public reply from Minsk about those missiles. I couldn't find one.
+
+And here's the detail that changes the picture. One month before this, in late November, the same interior minister led a four-day exercise. The same internal troops took part. And the enemy in that exercise wasn't Ukraine. It wasn't NATO.
+
+It was their own people. The theme was suppressing mass unrest, under a state of emergency.
+
+At the end of the next video, I'll read out one viewer's name and comment. Subscribe, so you hear it if it's yours. Now the question. What is Lukashenko really getting ready for? Write WAR, or write FEAR.
+
+Now let's test the second answer. War.
+
+It isn't a crazy idea. In February twenty twenty-two, Russian columns drove at Kyiv straight out of Belarus. Ukraine has never forgotten that road. The border there is almost seven hundred miles long, and Ukraine is still digging in along it.
+
+And Lukashenko has been talking like a man ready to fight.
+
+On December seventeenth, he stood in front of his parliament and talked about the Oreshnik. That's a Russian ballistic missile he says is already based in Belarus.
+
+[CLIP2 LUKASHENKO, 17 Dec: he would press the button himself, and NATO would be responsible]
+If NATO attacks Belarus or Russia, he said, he'll press the button himself. And NATO will be to blame.
+
+He said his army has a hundred thousand people, and that he could call up seven hundred thousand. A few weeks earlier, he'd ordered a check of local militia units near Lithuania. Reports say they were handed assault rifles.
+
+That sounds like war.
+
+But look for the thing an invasion actually needs. A strike force. Armor, fuel, bridges, field hospitals, all in one place. Ukraine's border guard says it sees nothing like that on the other side right now. And you don't invade a country with troops trained to hold back a crowd.
+
+There's one more thing. In that same speech, Lukashenko said Belarus is tired of this war, and ready to do everything it can to end it.
+
+So the threat was real. But the plan is missing.
+
+That leaves the third answer. And to understand it, you need to know what happened to him this summer.
+
+In June, President Zelensky gave Lukashenko one week. He said four relay stations inside Belarus were helping Russian drones find Ukrainian cities.
+
+[CLIP3 ZELENSKY, June: switch them off, or we will]
+Switch them off, he said, or we will.
+
+Within days, they went quiet. Minsk never admitted it.
+
+But by September, Ukraine's military intelligence chief said some of them were working again. And an exiled Belarusian opposition figure, Pavel Latushko, says Ukraine has already destroyed one with a drone. Inside Belarus. Kyiv's threat may not be just a threat anymore.
+
+Now put yourself in Lukashenko's chair.
+
+Leave the stations on, and Ukraine may hit them. Turn them off, and you have to explain it to Putin. In the summer, American reports said Moscow was pushing Belarus deeper into the war. The Kremlin denied it.
+
+And it isn't only Kyiv and Moscow pulling at him.
+
+On December sixteenth, a plane landed at Gomel airport. On board were Donald Trump's envoys, Steve Witkoff and Jared Kushner. They came to watch a huge prisoner exchange on the border. They left without meeting Lukashenko.
+
+[CLIP4 KUSHNER, 16 Dec: "very grateful to our hosts"]
+Kushner still said Washington was very grateful to its hosts.
+
+Think about that. For more than a year, Lukashenko has been trading political prisoners for relief from American sanctions. He wants to be the man in the middle. The host. The one everybody needs.
+
+And one week after Trump's envoys landed in Gomel, Ukraine says, Russian missiles crossed the same region.
+
+Nobody has shown that Moscow meant it as a message. But Minsk can't have missed it.
+
+Then there's the grain. The Americans asked Lukashenko to let Ukrainian grain travel through Belarus. His answer tells you almost everything. He said they should ask Putin.
+
+It's his country. They're his railways. And he sent them to Moscow for permission.
+
+So is he afraid of Ukraine? Of Russia? Or of his own people?
+
+Remember twenty twenty. After an election that the West refused to recognize, huge crowds filled the streets of Minsk. Internal troops helped to crush those protests. He knows what those troops are for. He's used them before.
+
+And that's why this matters to NATO.
+
+Three NATO countries share a border with Belarus. Poland, Lithuania and Latvia. For five years, they've accused Minsk of pushing migrants across it as a weapon. Minsk denies it.
+
+This year, the pressure moved. Poland counted fewer than five hundred attempts, down from almost thirty thousand a year ago. But Latvia has stopped more than thirteen thousand.
+
+And it isn't only people. In September, a drone that flew in from Belarus was shot down over Lithuania.
+
+And between Poland and Lithuania is the narrow strip that NATO planners worry about most. The Suwalki Gap. On one side is Russia's Kaliningrad. On the other side is Belarus.
+
+So when troops move on that border, even police troops, three NATO capitals have to work out what it means. If a shot is fired there, nobody will stop to ask which ministry the soldier belongs to.
+
+Now, one strange thing about that word, every.
+
+The minister spoke of the whole border. He named Ukraine. Then he said, other countries. But the longest border Belarus has isn't with Ukraine, or with Poland.
+
+It's with Russia. He didn't mention that one.
+
+So here's where the evidence points. The holiday is real, but it's too small. War is possible, but the army for it isn't there. What we can see is a man who practiced for a revolt at home in November, threatened NATO in December, and then, as far as I can find, said nothing in public when his ally's missiles crossed his sky.
+
+That looks less like an attack. It looks more like a man locking every door, because he isn't sure which one will open.
+
+But that's a reading, not a fact. So watch three things.
+
+First, New Year's Eve. The next truce between Russia and Ukraine is due to start then, and Zelensky warns that a massive attack could come before it. If it does, watch whether missiles cross Belarus again.
+
+Second, the relay stations. If Ukraine openly strikes one, the war is inside Belarus. And Lukashenko will have to choose.
+
+And third, January. When the holidays are over, do those troops go home? If they do, Minsk told the truth. If they stay, it was never about the holiday.
+
+Last time, I asked about the missile over Finland. Accident, or test? Most of the one-word answers I read said test. And Julie Simmonds put it best. Aimed at a Finnish arms depot, she wrote. An accident? Yeah, right.
+
+Now it's your turn. WAR, or FEAR? Tell me which moment decided it for you. One of you will be named at the end of the next video. This is Northbound.
