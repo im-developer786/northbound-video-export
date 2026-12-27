@@ -1,0 +1,89 @@
+TF16 - TITLES, THUMBNAIL, PRONUNCIATION, SOURCES
+(Terrafile only)
+
+TITLE (pick one)
+(1) MY JUDGMENT:  Poland Told Them To Take Shelter… Only 4% Have One
+    Thumbnail text: 3 MINUTES
+(2) DATA / LESSONS ("Russia warned X… Y" turn, plus a number):  Russia Warned Poland… Only 4% Of Its People Have A Bomb Shelter
+    Thumbnail text: NOWHERE TO HIDE
+Picture idea: a village at night with Christmas lights, an orange flash behind the houses, a hand holding a phone with a red alert. No real person's face.
+Not on the thumbnail: "ATTACK ON POLAND". The minister says the drone was probably pushed off course.
+
+LENGTH: about 2,790 words, about 17 minutes
+
+ORDER
+0:00 Marta, the alert, the 4%   |  1:55 the Kremlin's warning   |  2:40 the map that doesn't work   |  about 3:20 subscribe line
+about 4:20 question right after the 3.8%   |  about 4:45 Tomasz   |  about 7:00 Malbork   |  about 8:40 the sum   |  about 9:50 Przewodów
+about 11:00 Piotr   |  about 12:55 Belgorod   |  about 14:00 alarms people stop hearing   |  about 15:00 will Russia attack   |  what to watch
+END: viewer comment by @Artemis33362 as a real screenshot (tf16/png/comment_artemis.png), then the question again.
+
+PRONUNCIATION (the script itself has the real spellings)
+Marta Małyszek          MAR-ta mah-WIH-shek
+Mircze                  MEER-cheh
+Miętkie-Kolonia         MYENT-kyeh koh-LOH-nya
+Kuta                    KOO-tah
+Dmitry Peskov           PYES-kov
+Szczecin                SHCHEH-cheen
+Rzeszów                 ZHEH-shoof
+Tomasz / Alicja Wesołowski   TOH-mahsh / ah-LEE-tsya veh-soh-WOF-skee
+Wyryki-Wola             vih-RIH-kee VOH-la
+Malbork                 MAHL-bork
+Marcin Kierwiński       MAR-cheen kyer-VEEN-skee
+Jan Wilk                yahn VEELK
+zloty                   ZWOH-tih
+Przewodów               psheh-VOH-doof
+Bogusław Wos            boh-GOO-swahf VOSS
+Bogdan Ciupek           BOG-dahn CHOO-pek
+Franciszek Wołoch       frahn-CHEE-shek VOH-wokh
+Piotr                   PYOH-tr
+Geran-5                 geh-RAHN five
+Belgorod                BYEL-goh-rod
+
+SOURCES
+Drone: sirens 19:23, 517 sirens later, Kuta family      https://www.outono.net/elentir/2026/12/27/a-russian-drone-fell-on-polish-territory-damaging-buildings-in-mietkie-kolonia
+Drone: 2 min 30 s, 20 km, jamming                       https://english.news.cn/20261227/07d26f6f292c4e11a1b903b78b43aecb/c.html   https://www.usnews.com/news/world/articles/2026-12-27/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says
+Marta: at the table, about 1 km away                    https://www.wprost.pl/kraj/12542959/dron-spadl-pod-hrubieszowem-mieszkancy-mowia-o-wybitych-szybach.html
+Marta: "we don't have shelters", 200-300 m, two walls   https://wydarzenia.interia.pl/lubelskie/news-wojt-gminy-mircze-dla-interii-te-swieta-zapamietamy-na-dlugo,nId,23593178
+Marta: under five minutes, "three minutes to react"     https://wiadomosci.wp.pl/dron-spadl-na-lubelszczyznie-wojt-gminy-slyszala-huk-co-my-mozemy-zrobic-7365908070197664a
+Marta: two sheets of metal, tent, hot drinks            https://wiadomosci.wp.pl/rosyjski-dron-spadl-na-pole-myslelismy-ze-swieta-beda-spokojne-7366055571724768a
+Geran-5, warhead, three farms                           https://tvn24.pl/lublin/mietkie-kolonia-rosyjski-dron-spadl-w-polsce-nowe-informacje-z-prokuratury-st9407108
+Man with Christmas lights, 6 km away                    https://www.polsatnews.pl/wiadomosc/2026-12-27/mieszka-niedaleko-upadku-drona-slyszal-glosny-huk-okropny-strach/
+Peskov, 3 Dec 2026                                      https://united24media.com/world/kremlin-threatens-symmetrical-response-if-poland-shoots-down-russian-missiles-over-ukraine-24938
+NATO has no agreement                                   https://en.h.ua/2026/12/03/russia-threatens-symmetric-measures-poland-missile-interception
+App: 88,000 places, 23.7 m; auditors 1.4 m, 3.8%, 68%   https://samorzad.infor.pl/7697637,piwnica-czy-kontener-gdzie-sie-ukryc-gdy-zawyja-syreny.html
+Szczecin bunker                                         https://gs24.pl/schronienie-tylko-na-mapie-w-razie-alarmu-mieszkancy-mogliby-pocalowac-klamke/ar/c1p2-29453527
+Rzeszów check (Nowiny24)                                https://wpolsce24.tv/polska/bareja-dziennikarze-sprawdzili-aplikacje-kierwinskiego,61662
+Auditors: no definition of a shelter, six of 32         https://infosecurity24.pl/bezpieczenstwo-wewnetrzne/nik-w-polsce-obrona-cywilna-nie-istnieje-a-na-schronienie-moze-liczyc-niecale-4-proc-polakow   https://expressilustrowany.pl/w-polskich-schronach-nie-znajdziesz-schronienia-druzgocace-wnioski-plyna-z-raportu-najwyzszej-izby-kontroli/ar/c1-18384265
+Tomasz: breakfast, plane, chandelier, keys              https://www.fakt.pl/wydarzenia/polska/lublin/koszmar-w-wyrykach-po-roku-alicja-i-tomasz-wesolowscy-znow-na-swoim/0yd4z7g
+Tomasz: F-35, tree, sirens, feeling of safety           https://www.polsatnews.pl/wiadomosc/2026-12-18/rakieta-uszkodzila-ich-dom-teraz-odebrali-klucze-czuje-sie-w-koncu-na-swoim/
+Malbork: 180 and 195, nursery and school                https://82-200.pl/10556,Dwa-nowe-schrony-oficjalnie-otwarte-w-Malborku.html
+Malbork: 11.3 m zloty                                   https://inzynierbudownictwa.pl/dwa-schrony-z-programu-olioc-oficjalnie-oddane-do-uzytku/
+Malbork: five days, three to four months                https://www.se.pl/trojmiasto/tak-wygladaja-nowe-schrony-szef-mswia-zapowiada-kolejne-inwestycje-w-calej-polsce-aa-7wRF-CikL-GCky.html
+Malbork: Wilk, sirens, classes, City Hall, 60,000       https://www.newsbeep.com/860745/
+17 bn zloty, Wołoch, 4%                                 https://www.yahoo.com/news/articles/poland-plans-bomb-shelter-construction-121921879.html
+New blocks since January                                https://ilezametr.pl/miejsca-doraznego-schronienia-2026-czy-kupujacy-pytaja-o-schrony/
+Przewodów, 2022                                         https://en.wikipedia.org/wiki/2022_missile_explosion_in_Poland   https://news.yahoo.com/funeral-held-first-2-poles-135548838.html
+Piotr, builder, Preppers Poland                         https://www.newsweek.pl/polska/spoleczenstwo/ile-kosztuje-budowa-prywatnego-schronu-piotr-robi-go-samodzielnie-wydal-juz-70-tys/hxh8nwe
+Belgorod: 30 Dec 2023                                   https://en.wikipedia.org/wiki/30_December_2023_Belgorod_shelling
+Belgorod: 803 and 1,300 (local Communist leader)        https://kprf.ru/dep/reg/245434.html
+Belgorod: basements, August 2026                        https://www.mk-belgorod.ru/social/2026/08/13/v-ukrytiyakh-na-ulice-kostyukova-v-belgorode-nashli-sereznye-narusheniya.html
+Belgorod: shelters in the dark, February 2026           https://www.go31.ru/news/obshchestvo/v-blizhayshee-vremya-ukrytiya-v-belgorode-stanut-bolee-zametnymi/
+Children in Hrubieszów, 20 Nov                          https://tygodnikzamojski.pl/artykul/alarm-w-hrubieszowie-n2582876
+Drone 7 km away, 4 Dec                                  https://www.polsatnews.pl/wiadomosc/2026-12-04/rosja-atakuje-ukraine-polska-uruchamia-niezbedne-srodki/
+Siren test, 21 Dec                                      https://www.lublin112.pl/w-powiecie-hrubieszowskim-zawyja-syreny-rcb-rozeslalo-alert/
+Two more alerts, 27 Dec                                 https://www.lublin112.pl/kolejny-alert-rcb-w-lubelskiem-ostrzezenie-o-zagrozeniu-atakiem-z-powietrza/
+Putin on Europe, 27 Dec                                 https://www.nation.com.pk/27-Dec-2026/putin-expresses-hope-ukraine-peace-says-russia-open-restoring-european-ties
+
+NOTES
+- "4%" and "3.8%" count shelters AND simpler hiding places that were built to protect people. Fully sealed shelters alone are about 1%.
+- The Kremlin's warning is about shooting down missiles over Ukraine. It is not about shelters, and the video does not link them as cause and effect.
+- The thirty thousand zlotys for one place, the half a million people and the "little more than five percent" are our own sum: 11.3 m / 375 = 30,100; 17 bn / 30,100 = 565,000; 565,000 of 38 m = 1.5%. The script says it is ours.
+- Marta says her district has no shelters or hiding places. An older list on lublin24.pl shows hiding places in Mircze (council office 30, school 400). The script quotes her words about shelters only.
+- Distance from buildings: the minister wrote "far", the mayor said 200-300 m. The script gives both.
+- F-35 or F-16: newer Polish reports say F-35, some older ones F-16. The script says "according to Polish media".
+- Quotes from Polish and Russian are our translations.
+- NB has covered the 20 November missiles and Poland's mines. TF16 shares no footage, map or script with NB.
+
+CHECK AGAIN ON UPLOAD DAY
+- Laboratory results on the drone. Any Russian answer. Any new alert or crash in Hrubieszów county.
+- Has NATO or Poland changed anything on shooting down missiles over Ukraine?

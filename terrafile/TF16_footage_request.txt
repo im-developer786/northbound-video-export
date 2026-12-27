@@ -1,0 +1,70 @@
+TF16 FOOTAGE REQUEST (Terrafile only) - "Russia Warned Poland… Only 4% Of Its People Have A Bomb Shelter"
+
+FOR MUSE
+- Upload to the Drive parent folder in a new subfolder "TF16". Pictures go in "TF16_PNG". Add 00_SOURCES.txt: file name, link, channel, date.
+- Best quality available (1080p or higher). Whole videos are fine; we cut them here.
+- Do not use any clip from Northbound folders.
+- No clips with a big news logo or burned-in subtitles in the middle. Small corner logos are fine, we crop them.
+- No clips from other explainer channels (maps, AI voices). Only real footage.
+
+*** ORIGINAL SPEAKERS (the person speaks, our voice stops) - 1 to 2 s extra before and after ***
+CLIP1  Marta Małyszek, mayor of Mircze, 26-27 Dec 2026: "we don't have shelters", "three minutes to react", or how she heard the bang. MOST IMPORTANT
+       Look in: https://www.youtube.com/watch?v=m0SSrS6Dc3U (WP, 6:14)   https://www.youtube.com/watch?v=4u2ma3dDpJw (TVN24, 3:28)   TVP Info and TVN24 interviews of 26-27 Dec
+CLIP2  Resident with the Christmas lights: "What will these signals give us?"   https://www.youtube.com/watch?v=0MsQfIYOh2U (Polsat, 4:34)
+CLIP3  Dmitry Peskov, 3 Dec 2026, on Poland, "symmetrical actions" (Russian original)   to find the moment: https://www.youtube.com/watch?v=W4f3dUq-Ar4
+CLIP4  Tomasz Wesołowski, 17-18 Dec 2026, new house   https://www.youtube.com/watch?v=QKXxxgU_opg (Fakt, 5:58)   https://www.youtube.com/shorts/iOZX1W2Wm9s
+CLIP5  Marcin Kierwiński or Jan Wilk in Malbork, 15 Dec 2026   https://www.youtube.com/watch?v=qyAqvcZqxLc (Radio Gdańsk, 17:24)
+
+*** MUST HAVE - THE REAL PEOPLE AND PLACES ***
+1  Miętkie-Kolonia: the moment of the explosion   https://www.youtube.com/watch?v=uwNwo4n5I_I (Republika, 57:31; only the explosion shots)
+2  Miętkie-Kolonia next day: field, crater, broken windows, military police (WP, Polsat, TVN24 links above, Radio Lublin)
+3  Mircze: council office, village roads, winter fields
+4  Hrubieszów: sirens, 27 Dec 2026 (TVN24) and 20 Nov 2026
+5  Malbork shelter, inside: door, beds, filters, generator   https://www.youtube.com/watch?v=XoA8Q9XGq6w (1:08:40)   https://www.youtube.com/watch?v=rHU2vS146aM
+   Also the city's own film: https://urzad.malbork.pl/aktualnosci/inwestycje-miasta-z-programu-ochrony-ludnosci-i-obrony-cywilnej-film.html
+6  Malbork shelter being built: concrete parts, crane (Pekabex, city of Malbork)
+7  Malbork castle from the air, winter if possible
+8  Wyryki-Wola: the damaged house, September 2025, and the new house, December 2026
+9  Szczecin, Reja 21: the closed bunker entrance (photos in gs24.pl); locked cellar doors in Rzeszów (nowiny24.pl)
+10 The app "Gdzie się ukryć PL": screen recording, map zoomed on several cities
+11 Przewodów, November 2022: the grain yard, police, village (wide shots)
+12 Belgorod: concrete shelters at bus stops   https://www.youtube.com/watch?v=aCUJBRI8N54 (2:21)   and 2026 footage of people using them
+13 Belgorod: basement shelters, inspection 2026 (MK Belgorod, Belgorod media)
+
+GOOD TO HAVE - 2 or 3 short clips each
+14 Phone with a real RCB alert on the screen (Dec 2026)
+15 Children walking to a safe room in a school drill in Poland, wide shots only
+16 Private shelter being built or shown inside, Poland   https://www.youtube.com/watch?v=lY2lIciz6qw (we never say that this is Piotr's shelter)
+17 New blocks of flats under construction, underground car park, Poland 2026
+18 Finland: a public shelter used as a swimming pool or sports hall (Helsinki)
+19 Polish F-16 or Dutch F-35 taking off, Poland (NATO)
+20 Geran-5 wreck in Ukraine, November 2026 (Ukrainian police)
+21 Putin, interview with Pavel Zarubin, 27 Dec 2026, on Europe
+22 Polish-Ukrainian border by the Bug river, winter, drone view
+23 NIK (Supreme Audit Office) building and old Polish shelters inside, dirty or flooded
+
+RULES
+- No close-ups of children's faces. Do not look for private addresses of anyone in the story.
+- Do not look for who Piotr is or where his shelter is.
+- No dead bodies. Przewodów: no faces of the families.
+
+*** PNG PICTURES (AI, copy and paste, one prompt = one image) - folder "TF16_PNG" ***
+Check every image: right shape, nothing cut off, no text, no logo. End of every prompt:
+"photorealistic, whole object visible and centred, soft even daylight, plain light grey background, no text, no logo, no shadow on the background, high resolution"
+
+p01_geran5      "Jet-powered delta-wing attack drone, dark grey, small jet engine on top at the rear, seen from the side," + end
+p02_geran5_top  "The same jet-powered attack drone seen exactly from above, nose pointing up," + end
+p03_shelter_cut "Cutaway model of an underground concrete civil shelter: thick walls, heavy steel door, bunk beds, water tanks, air filter machine, stairs going up, warehouse building above ground, seen from the front at a slight angle," + end
+p04_blast_door  "Heavy grey steel blast door of a civil shelter, half open, two locking handles, front view," + end
+p05_filter      "Air filtration machine of a civil shelter, grey metal, round filter drums and pipes," + end
+p06_generator   "Diesel emergency generator, medium size, side view," + end
+p07_bunk        "Metal three-level bunk bed with grey blankets, side view," + end
+p08_siren       "Modern electronic air raid siren with several horn speakers on a short mast," + end
+p09_flats_cut   "Cutaway model of a new five-floor block of flats with an underground car park with thick columns, front view," + end
+p10_house_cut   "Cutaway model of a simple one-floor village house, roof lifted, thick inner walls visible, small room in the middle without windows, seen from above at an angle," + end
+p11_hatch       "Round steel hatch in a wooden shed floor, open, ladder going down," + end
+p12_bus_shelter "Concrete box street shelter with an open entrance on the side, like the ones at bus stops, three-quarter view," + end
+p13_padlock     "Old wooden cellar door with a rusty padlock, front view," + end
+p14_backpack    "Packed emergency backpack with water bottle, torch, first aid kit and radio next to it," + end
+p15_castle      "Large medieval red brick castle with towers beside a river, model seen from above at an angle," + end
+YouTube: AI pictures are used, so "Altered or synthetic content" = Yes.
