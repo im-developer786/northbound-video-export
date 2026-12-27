@@ -1,0 +1,1094 @@
+[
+{
+"name": "ga2",
+"src": "o1_05",
+"start": 55,
+"dur": 5,
+"crop": [
+0.06,
+0,
+0.92,
+0.92
+],
+"cap": "Gomel · archive 2021 · The Last Traveller"
+},
+{
+"name": "gb1",
+"src": "o1_05",
+"start": 30,
+"dur": 5,
+"crop": [
+0.06,
+0,
+0.92,
+0.92
+],
+"cap": "Gomel · archive 2021 · The Last Traveller"
+},
+{
+"name": "hq1",
+"src": "r2_01",
+"start": 24.02,
+"dur": 2.5,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · 26 Dec 2026"
+},
+{
+"name": "hq8",
+"src": "r2_01",
+"start": 29.4,
+"dur": 3.1,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · 26 Dec 2026"
+},
+{
+"name": "kb1",
+"src": "r2_01",
+"start": 10.35,
+"dur": 4.6,
+"crop": [
+0.13,
+0.02,
+0.74,
+0.74
+],
+"cap": "Belarus interior ministry · 26 Dec 2026"
+},
+{
+"name": "hq2",
+"src": "r2_01",
+"start": 37.95,
+"dur": 2.75,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · 26 Dec 2026"
+},
+{
+"name": "ry1",
+"src": "r2_03",
+"start": 3.75,
+"dur": 2.1,
+"crop": null,
+"cap": "Internal troops, Rys unit · Belarus interior ministry · Dec 2026"
+},
+{
+"name": "ry2",
+"src": "r2_03",
+"start": 5.95,
+"dur": 2.65,
+"crop": null,
+"cap": "Internal troops, Rys unit · Belarus interior ministry · Dec 2026"
+},
+{
+"name": "ry3",
+"src": "r2_03",
+"start": 9.2,
+"dur": 3.25,
+"crop": null,
+"cap": "Internal troops, Rys unit · Belarus interior ministry · Dec 2026"
+},
+{
+"name": "ry4",
+"src": "r2_03",
+"start": 14.3,
+"dur": 2.05,
+"crop": null,
+"cap": "Internal troops, Rys unit · Belarus interior ministry · Dec 2026"
+},
+{
+"name": "rz1",
+"src": "r2_04",
+"start": 60.0,
+"dur": 2.7,
+"crop": null,
+"cap": "Internal troops, Rys unit · Belarus interior ministry · Dec 2026"
+},
+{
+"name": "ea",
+"src": "r4_02",
+"start": 38.95,
+"dur": 2.55,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · mass-unrest exercise, 25 Nov 2026"
+},
+{
+"name": "eb",
+"src": "r4_01",
+"start": 191.05,
+"dur": 2.1,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · mass-unrest exercise, 25 Nov 2026"
+},
+{
+"name": "mi1",
+"src": "o2_02",
+"start": 4,
+"dur": 5,
+"crop": null,
+"cap": "Minsk · archive 2025"
+},
+{
+"name": "mi2",
+"src": "o2_02",
+"start": 15.4,
+"dur": 5.4,
+"crop": null,
+"cap": "Minsk · archive 2025"
+},
+{
+"name": "mi3",
+"src": "o2_02",
+"start": 106.8,
+"dur": 4.5,
+"crop": null,
+"cap": "Minsk · archive 2025"
+},
+{
+"name": "mi4",
+"src": "o2_04",
+"start": 28.15,
+"dur": 4.4,
+"crop": null,
+"cap": "Minsk · Belarus interior ministry · archive 2022"
+},
+{
+"name": "po1",
+"src": "r2_01",
+"start": 93.75,
+"dur": 1.8,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · 26 Dec 2026"
+},
+{
+"name": "po2",
+"src": "r2_01",
+"start": 95.75,
+"dur": 1.75,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · 26 Dec 2026"
+},
+{
+"name": "po8",
+"src": "r2_01",
+"start": 97.65,
+"dur": 1.45,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · 26 Dec 2026"
+},
+{
+"name": "po4",
+"src": "o2_04",
+"start": 20.7,
+"dur": 3.7,
+"crop": null,
+"cap": "Minsk · Belarus interior ministry · archive 2022"
+},
+{
+"name": "po3",
+"src": "r2_01",
+"start": 70.28,
+"dur": 2.2,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · 26 Dec 2026"
+},
+{
+"name": "po5",
+"src": "r2_01",
+"start": 133.3,
+"dur": 2.8,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · 26 Dec 2026"
+},
+{
+"name": "fb1",
+"src": "o3_03",
+"start": 46.1,
+"dur": 3.3,
+"crop": [
+0.04,
+0,
+0.9,
+0.9
+],
+"cap": "Belarus border guard · archive 2020"
+},
+{
+"name": "kb2",
+"src": "r2_01",
+"start": 101.5,
+"dur": 6.6,
+"crop": [
+0.13,
+0.02,
+0.74,
+0.74
+],
+"cap": "Belarus interior ministry · 26 Dec 2026"
+},
+{
+"name": "hq3",
+"src": "r2_01",
+"start": 117.15,
+"dur": 3.5,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · 26 Dec 2026"
+},
+{
+"name": "hq5",
+"src": "r2_01",
+"start": 15.35,
+"dur": 3.1,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · 26 Dec 2026"
+},
+{
+"name": "kb3",
+"src": "r2_01",
+"start": 120.9,
+"dur": 8,
+"crop": [
+0.13,
+0.02,
+0.74,
+0.74
+],
+"cap": "Belarus interior ministry · 26 Dec 2026"
+},
+{
+"name": "hq4",
+"src": "r2_01",
+"start": 150.35,
+"dur": 2.6,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · 26 Dec 2026"
+},
+{
+"name": "hq7",
+"src": "r2_01",
+"start": 153.15,
+"dur": 2.4,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · 26 Dec 2026"
+},
+{
+"name": "ky1",
+"src": "r5_04",
+"start": 8,
+"dur": 6,
+"crop": null,
+"cap": "Kyiv, 23 Dec 2026 · kievinfo"
+},
+{
+"name": "ky2",
+"src": "r5_02",
+"start": 0,
+"dur": 4,
+"crop": [
+0,
+0.21,
+0.79,
+0.79
+],
+"cap": "Kyiv, 23 Dec 2026 · State Emergency Service of Ukraine"
+},
+{
+"name": "ky3",
+"src": "r5_02",
+"start": 11.5,
+"dur": 6,
+"crop": [
+0,
+0.21,
+0.79,
+0.79
+],
+"cap": "Kyiv, 23 Dec 2026 · State Emergency Service of Ukraine"
+},
+{
+"name": "ga3",
+"src": "o1_05",
+"start": 100,
+"dur": 5,
+"crop": [
+0.06,
+0,
+0.92,
+0.92
+],
+"cap": "Gomel · archive 2021 · The Last Traveller"
+},
+{
+"name": "ga4",
+"src": "o1_02",
+"start": 28,
+"dur": 5,
+"crop": null,
+"cap": "Gomel · archive 2024"
+},
+{
+"name": "mx1",
+"src": "o6_01",
+"start": 1.25,
+"dur": 2.6,
+"crop": [
+0,
+0.56,
+1,
+0.3164
+],
+"cap": "Russian cruise missile over Poltava region, Ukraine · 7 Oct 2026 · Reality Index"
+},
+{
+"name": "ga5",
+"src": "o1_01",
+"start": 44,
+"dur": 7,
+"crop": null,
+"cap": "Gomel · archive 2016 · FlyPhotograph"
+},
+{
+"name": "ga6",
+"src": "o1_01",
+"start": 120,
+"dur": 7,
+"crop": null,
+"cap": "Gomel · archive 2016 · FlyPhotograph"
+},
+{
+"name": "ga7",
+"src": "o1_03",
+"start": 29.5,
+"dur": 2.65,
+"crop": null,
+"cap": "Gomel · archive 2018"
+},
+{
+"name": "ga8",
+"src": "o1_03",
+"start": 60.85,
+"dur": 2.55,
+"crop": null,
+"cap": "Gomel · archive 2018"
+},
+{
+"name": "ad1",
+"src": "o11_01",
+"start": 30,
+"dur": 5,
+"crop": [
+0,
+0.25,
+1,
+0.5625
+],
+"cap": "Air defence, Ukraine, Aug 2026 · Air Command West"
+},
+{
+"name": "lk1",
+"src": "o12_02",
+"start": 100.85,
+"dur": 9.4,
+"crop": null,
+"cap": "Lukashenko in Moscow region, 10 Nov 2026 · AKIpress"
+},
+{
+"name": "lk2",
+"src": "o12_02",
+"start": 10,
+"dur": 6,
+"crop": null,
+"cap": "Lukashenko and Putin, 10 Nov 2026 · AKIpress"
+},
+{
+"name": "pa1",
+"src": "o15_02",
+"start": 22,
+"dur": 6,
+"crop": null,
+"cap": "Independence Palace, Minsk · archive 2024"
+},
+{
+"name": "pa3",
+"src": "o15_02",
+"start": 31,
+"dur": 6,
+"crop": null,
+"cap": "Independence Palace, Minsk · archive 2024"
+},
+{
+"name": "ec",
+"src": "r4_02",
+"start": 69.5,
+"dur": 3,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · mass-unrest exercise, 25 Nov 2026"
+},
+{
+"name": "kb4",
+"src": "r4_05",
+"start": 8.95,
+"dur": 6.1,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · 24 Nov 2026"
+},
+{
+"name": "hq6",
+"src": "r4_07",
+"start": 53.75,
+"dur": 2.7,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · 24 Nov 2026"
+},
+{
+"name": "ed",
+"src": "r4_02",
+"start": 67.2,
+"dur": 2.15,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · mass-unrest exercise, 25 Nov 2026"
+},
+{
+"name": "ee",
+"src": "r4_01",
+"start": 35.5,
+"dur": 3.55,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · mass-unrest exercise, 25 Nov 2026"
+},
+{
+"name": "ef",
+"src": "r4_02",
+"start": 62.5,
+"dur": 3.55,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · mass-unrest exercise, 25 Nov 2026"
+},
+{
+"name": "eg",
+"src": "r4_01",
+"start": 154.5,
+"dur": 4.5,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · mass-unrest exercise, 25 Nov 2026"
+},
+{
+"name": "eh",
+"src": "r4_01",
+"start": 146.85,
+"dur": 2.35,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · mass-unrest exercise, 25 Nov 2026"
+},
+{
+"name": "lk3",
+"src": "o12_02",
+"start": 207.05,
+"dur": 8,
+"crop": null,
+"cap": "Lukashenko in Moscow region, 10 Nov 2026 · AKIpress"
+},
+{
+"name": "ry8",
+"src": "r2_04",
+"start": 184.98,
+"dur": 3.9,
+"crop": [
+0.14,
+0.14,
+0.72,
+0.72
+],
+"cap": "Internal troops, Rys unit · Belarus interior ministry · Dec 2026"
+},
+{
+"name": "ta1",
+"src": "o7_02",
+"start": 5,
+"dur": 6,
+"crop": null,
+"cap": "Russian column heading for Kyiv · archive, March 2022"
+},
+{
+"name": "ta2",
+"src": "o7_01",
+"start": 2,
+"dur": 6,
+"crop": [
+0,
+0.14,
+1,
+0.716
+],
+"cap": "Russian armour entering Ukraine from Belarus · archive, Feb 2022"
+},
+{
+"name": "ha1",
+"src": "r8_01",
+"start": 0.6,
+"dur": 6,
+"crop": null,
+"cap": "Minsk, 17 Dec 2026 · Belarus president press service"
+},
+{
+"name": "ha2",
+"src": "r8_02",
+"start": 0.6,
+"dur": 6,
+"crop": null,
+"cap": "Minsk, 17 Dec 2026 · Belarus president press service"
+},
+{
+"name": "ha3",
+"src": "r8_03",
+"start": 4,
+"dur": 5,
+"crop": null,
+"cap": "Minsk, 17 Dec 2026 · Belarus president press service"
+},
+{
+"name": "or1",
+"src": "o8_02",
+"start": 19.7,
+"dur": 2.6,
+"crop": [
+0.18,
+0.15,
+0.64,
+0.63
+],
+"cap": "Oreshnik unit in Belarus, support vehicles · Russian MoD · archive, Dec 2025"
+},
+{
+"name": "or2",
+"src": "o8_02",
+"start": 48.4,
+"dur": 4.7,
+"crop": [
+0.18,
+0.15,
+0.64,
+0.63
+],
+"cap": "Oreshnik unit in Belarus, support vehicles · Russian MoD · archive, Dec 2025"
+},
+{
+"name": "lq1",
+"src": "CLIP2b",
+"start": 2.5,
+"dur": 6,
+"crop": null,
+"cap": "Minsk, 17 Dec 2026 · Belarus president press service"
+},
+{
+"name": "ha4",
+"src": "r8_03",
+"start": 0.6,
+"dur": 3,
+"crop": null,
+"cap": "Minsk, 17 Dec 2026 · Belarus president press service"
+},
+{
+"name": "ml1",
+"src": "r9_01",
+"start": 21.1,
+"dur": 2.4,
+"crop": [
+0,
+0.5,
+1,
+0.316
+],
+"cap": "Voranava, near Lithuania, 27 Nov 2026 · vorannews"
+},
+{
+"name": "ei",
+"src": "r4_01",
+"start": 197.85,
+"dur": 1.9,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · mass-unrest exercise, 25 Nov 2026"
+},
+{
+"name": "ej",
+"src": "r4_01",
+"start": 188.7,
+"dur": 2.3,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · mass-unrest exercise, 25 Nov 2026"
+},
+{
+"name": "ha5",
+"src": "r8_01",
+"start": 8,
+"dur": 6,
+"crop": null,
+"cap": "Minsk, 17 Dec 2026 · Belarus president press service"
+},
+{
+"name": "lq2",
+"src": "CLIP2b",
+"start": 8.6,
+"dur": 3.8,
+"crop": null,
+"cap": "Minsk, 17 Dec 2026 · Belarus president press service"
+},
+{
+"name": "ta3",
+"src": "o7_02",
+"start": 31,
+"dur": 6,
+"crop": null,
+"cap": "Russian column heading for Kyiv · archive, March 2022"
+},
+{
+"name": "lk5",
+"src": "o12_02",
+"start": 124.75,
+"dur": 5.5,
+"crop": null,
+"cap": "Lukashenko in Moscow region, 10 Nov 2026 · AKIpress"
+},
+{
+"name": "pn1",
+"src": "o15_02",
+"start": 45.85,
+"dur": 5.2,
+"crop": null,
+"cap": "Independence Palace, Minsk · archive 2024"
+},
+{
+"name": "tw2",
+"src": "o3_04",
+"start": 296.55,
+"dur": 6.2,
+"crop": [
+0.0,
+0.14,
+0.86,
+0.86
+],
+"cap": "Belarus border post, archive 2024. Not a relay site"
+},
+{
+"name": "lk6",
+"src": "o12_02",
+"start": 130.5,
+"dur": 5.8,
+"crop": null,
+"cap": "Lukashenko in Moscow region, 10 Nov 2026 · AKIpress"
+},
+{
+"name": "pl1",
+"src": "r6_01",
+"start": 10.8,
+"dur": 5,
+"crop": [
+0,
+0.2,
+0.8,
+0.8
+],
+"cap": "Gomel airport, 16 Dec 2026 · footage BelTA"
+},
+{
+"name": "pl2",
+"src": "r6_03",
+"start": 1,
+"dur": 7,
+"crop": [
+0.15,
+0,
+0.72,
+0.72
+],
+"cap": "Gomel airport, 16 Dec 2026 · ANBO"
+},
+{
+"name": "ks1",
+"src": "r6_02",
+"start": 2,
+"dur": 6,
+"crop": [
+0,
+0,
+0.82,
+0.82
+],
+"cap": "Gomel airport, 16 Dec 2026 · footage BelTA"
+},
+{
+"name": "pl3",
+"src": "r6_01",
+"start": 21,
+"dur": 7,
+"crop": [
+0,
+0.2,
+0.8,
+0.8
+],
+"cap": "Gomel airport, 16 Dec 2026 · footage BelTA"
+},
+{
+"name": "ks2",
+"src": "r6_02",
+"start": 15,
+"dur": 5,
+"crop": [
+0,
+0,
+0.82,
+0.82
+],
+"cap": "Gomel airport, 16 Dec 2026 · footage BelTA"
+},
+{
+"name": "lk8",
+"src": "o12_02",
+"start": 158.3,
+"dur": 8.5,
+"crop": null,
+"cap": "Lukashenko in Moscow region, 10 Nov 2026 · AKIpress"
+},
+{
+"name": "sp1",
+"src": "o12_01",
+"start": 55.5,
+"dur": 3.75,
+"crop": [
+0.1,
+0,
+0.74,
+0.74
+],
+"cap": "Lukashenko in St Petersburg, 21 Dec 2026 · footage BelTA"
+},
+{
+"name": "hs1",
+"src": "o12_01",
+"start": 16.3,
+"dur": 2.7,
+"crop": null,
+"cap": "Putin and Lukashenko, St Petersburg, 21 Dec 2026 · footage BelTA"
+},
+{
+"name": "lk9",
+"src": "o12_02",
+"start": 146,
+"dur": 7,
+"crop": null,
+"cap": "Lukashenko and Putin, 10 Nov 2026 · AKIpress"
+},
+{
+"name": "gr1",
+"src": "o10_02",
+"start": 14,
+"dur": 5,
+"crop": null,
+"cap": "Grain wagons · archive 2020"
+},
+{
+"name": "mp1",
+"src": "o9_02",
+"start": 1,
+"dur": 8,
+"crop": null,
+"cap": "Minsk, 30 Aug 2020 · archive · Basta"
+},
+{
+"name": "mp2",
+"src": "o9_01",
+"start": 1,
+"dur": 8,
+"crop": null,
+"cap": "Minsk, 23 Aug 2020 · archive"
+},
+{
+"name": "mp3",
+"src": "o9_03",
+"start": 11.5,
+"dur": 6,
+"crop": [
+0.1,
+0.12,
+0.88,
+0.88
+],
+"cap": "Security cordon, Minsk, 23 Aug 2020 · archive · TUT.BY"
+},
+{
+"name": "lj2",
+"src": "o12_02",
+"start": 182.6,
+"dur": 8,
+"crop": null,
+"cap": "Lukashenko in Moscow region, 10 Nov 2026 · AKIpress"
+},
+{
+"name": "na1",
+"src": "o14_02",
+"start": 103.6,
+"dur": 4.7,
+"crop": null,
+"cap": "Exercise Brave Griffin, Lithuania and Poland, May 2026 · Lithuanian army"
+},
+{
+"name": "fe1",
+"src": "o4_03",
+"start": 15.5,
+"dur": 6,
+"crop": [
+0.15,
+0.15,
+0.85,
+0.85
+],
+"cap": "Polish border fence with Belarus, Sept 2026 · Polish Border Guard"
+},
+{
+"name": "fe6",
+"src": "o4_02",
+"start": 26.08,
+"dur": 3.05,
+"crop": null,
+"cap": "Polish border with Belarus, Sept 2026 · Polish Border Guard"
+},
+{
+"name": "fe3",
+"src": "o5_01",
+"start": 10.3,
+"dur": 6,
+"crop": [
+0.115,
+0.1,
+0.77,
+0.77
+],
+"cap": "Latvian border with Belarus, March 2026 · State Border Guard"
+},
+{
+"name": "fe4",
+"src": "o4_02",
+"start": 14.6,
+"dur": 2.6,
+"crop": null,
+"cap": "Polish border with Belarus, Sept 2026 · Polish Border Guard"
+},
+{
+"name": "ry9",
+"src": "r2_03",
+"start": 18.1,
+"dur": 2.8,
+"crop": null,
+"cap": "Internal troops, Rys unit · Belarus interior ministry · Dec 2026"
+},
+{
+"name": "lj3",
+"src": "o12_02",
+"start": 199,
+"dur": 6,
+"crop": null,
+"cap": "Lukashenko in Moscow region, 10 Nov 2026 · AKIpress"
+},
+{
+"name": "mi5",
+"src": "o2_01",
+"start": 148,
+"dur": 6,
+"crop": null,
+"cap": "Minsk · archive 2024 · Walking Rabbit"
+},
+{
+"name": "ta4",
+"src": "o7_02",
+"start": 49,
+"dur": 6,
+"crop": null,
+"cap": "Russian column heading for Kyiv · archive, March 2022"
+},
+{
+"name": "ek",
+"src": "r4_02",
+"start": 55.25,
+"dur": 3.7,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Belarus interior ministry · mass-unrest exercise, 25 Nov 2026"
+},
+{
+"name": "ga9",
+"src": "o1_01",
+"start": 6.6,
+"dur": 3.6,
+"crop": null,
+"cap": "Gomel · archive 2016 · FlyPhotograph"
+},
+{
+"name": "lj5",
+"src": "o12_02",
+"start": 222,
+"dur": 6,
+"crop": null,
+"cap": "Lukashenko and Putin, 10 Nov 2026 · AKIpress"
+},
+{
+"name": "ga1",
+"src": "o1_01",
+"start": 97,
+"dur": 5,
+"crop": null,
+"cap": "Gomel · archive 2016 · FlyPhotograph"
+},
+{
+"name": "ad2",
+"src": "o11_03",
+"start": 262,
+"dur": 6,
+"crop": [
+0.12,
+0.1,
+0.88,
+0.88
+],
+"cap": "Air defence, Ukraine, Sept 2026 · Ukrainian Air Force"
+},
+{
+"name": "kr1",
+"src": "o15_01",
+"start": 3,
+"dur": 5,
+"crop": null,
+"cap": "Kremlin, Moscow · archive 2019"
+},
+{
+"name": "lj6",
+"src": "o12_02",
+"start": 171,
+"dur": 5,
+"crop": null,
+"cap": "Lukashenko and Putin, 10 Nov 2026 · AKIpress"
+}
+]

@@ -1,30 +1,28 @@
 import sys,json,subprocess,os
 import cv2,numpy as np
-from scenes36 import *
-import scenes36 as SC
+from scenes37 import *
+import scenes37 as SC
 cv2.setNumThreads(1)
 VM=json.load(open(os.path.dirname(os.path.abspath(__file__))+'/voice_map.json'))
 def o(r):  # raw voice second -> output second
     for a,b,s in VM['seg'][::-1]:
         if r>=a-1e-6:return s+(r-a)
     return r
-END=o(588.3)+1.6
+END=o(662.0)+1.6
 FT='/dev/shm/n/c/'
 U={k:tuple(v) for k,v in json.load(open(os.path.dirname(os.path.abspath(__file__))+'/dur.json')).items()}
-CP={'peskov':'Dmitry Peskov, conference call · 24 Dec 2026','ph1':'Taken by a pilot · Finnish Air Force · 23 Dec 2026','ph2':'Crash site from the air · Finnish Border Guard · 24 Dec 2026'}
-JS={}
+PH='Taken by a pilot, Finland · Finnish Air Force · 23 Dec 2026';CP={}
+JS={};U['ek']=(0,3.67);U['mx1']=(0,2.05)
 for f_ in 'ABC':
     p_='/dev/shm/n/cuts/'+f_+'.json'
     if os.path.exists(p_):
         for e_ in json.load(open(p_)):CP[e_['name']]=e_['cap'];JS[e_['name']]=e_
-for x in 'ho28:.1-2.45 tu7:.5-5 '.split():
-    k,v=x.split(':');U[k]=tuple(map(float,v.split('-')))
 import re
 def grp(k):
     if k in CP:return k
     return k[:2]
 ARCH=lambda k:'archive' in CP[grp(k)]
-from tl36 import TXT
+from tl37 import TXT
 SCN={k[2:]:getattr(SC,k) for k in dir(SC) if k[:2] in('m_','i_')};
 SH=[]
 its=[x.strip() for x in TXT.replace('\n','|').split('|') if x.strip()];used={};err=[]
@@ -63,8 +61,8 @@ def subT(g,s_,t):
     SC.T0(c,s_,W/2,H-143,40,'Inter',(1,1,1),a,'c',0,True,.4)
 def who(k,name,line,a=.2):
     c=VM['clips'][k];return (c[0]-.18,c[1]+.18,lambda g,t,d:(bot(g,name,t-a,None,H-242),subT(g,line,t-a)))
-from tl36 import SEC,LAB
-OV=[secT(a,s_) for a,s_ in SEC]+[P_(a,b,s_) for a,b,s_ in LAB if a!=452.7]+[(o(a),o(b),lambda g,t,d,s_=s_:bot(g,s_,t,None,H-84)) for a,b,s_ in LAB if a==452.7]+[who('peskov','DMITRY PESKOV, 24 DEC 2026','"...this unidentified drone. It could have come from anywhere."'),(o(586.6),END,lambda g,t,d:bot(g,'SUBSCRIBE TO NORTHBOUND',t))]
+from tl37 import SEC,LAB
+OV=[secT(a,s_) for a,s_ in SEC]+[P_(a,b,s_) for a,b,s_ in LAB]+[who('kub','IVAN KUBRAKOV, INTERIOR MINISTER, 26 DEC','"We fear nothing, but we must be ready for anything."'),who('luk','LUKASHENKO SPEAKING, 17 DEC','"Whoever presses the button is responsible. I will press it."'),who('zel','VOLODYMYR ZELENSKY, JUNE','"Let him switch off this equipment. I think a week is enough."'),who('zel2','VOLODYMYR ZELENSKY, JUNE','"If he doesn\'t do it, we will."'),who('kush','JARED KUSHNER, 16 DEC','"We\'re very, very grateful to our hosts, here in Belarus."'),(o(643.6),o(651.2),lambda g,t,d:(bot(g,'JULIE SIMMONDS, VIEWER',t,None,H-242),subT(g,'"Aimed at a Finnish arms depot... An accident? Yeah, right."',t))),(o(660.7),END,lambda g,t,d:bot(g,'SUBSCRIBE TO NORTHBOUND',t))]
 # ------------ locked clip look (same as v51 pre/post parts) -------------
 _yy,_xx=np.mgrid[0:H,0:W].astype(np.float32);_r=np.hypot(_xx-W/2,_yy-H/2)
 _v=1-.72*np.clip((_r-H*.38)/(H*1.05-H*.38),0,1);_sc=np.ones((H,1),np.float32);_sc[::4]=.94
@@ -118,8 +116,9 @@ def fr(path,t,snap=False):
 FRS=lambda k,t,snap=False:fr(FT+k+'.mp4',t,snap)
 NIGHT=np.clip((np.arange(256)/255.)**.70*255,0,255).astype(np.uint8)
 VP='/home/claude/work/n34/v/'
-STL={'ph1':('r1_01.jpg',(0,.08,1.),CP['ph1']),'ph1b':('r1_01.jpg',(.26,.36,.42),CP['ph1']),'ph2':('r2_01.jpg',(0,.12,1.),CP['ph2']),'ph2b':('r2_01.jpg',(.26,.38,.62),CP['ph2'])};IMG={}
-XC={'peskov':('peskov.mp4',25.,(.04,.03,.72),CP['peskov'])}
+STL={'ph1':('r1_01.jpg',(0,.08,1.),PH),'ph1b':('r1_01.jpg',(.26,.36,.42),PH)};IMG={}
+D17='Minsk, 17 Dec 2026 · Belarus president press service'
+XC={'kub':('kubf.mp4',25.,(.13,.02,.74),'Belarus interior ministry · 26 Dec 2026',155.7),'luk':('luk.mp4',30.,(0,0,1.),D17,0),'zel':('zel.mp4',25.,(.22,.13,.68),'Kyiv, 19 June 2026 · Ukrinform',0),'zel2':('zel.mp4',25.,(.3,.18,.56),'Kyiv, 19 June 2026 · Ukrinform',0),'kush':('kush.mp4',30.,(.2,0,.8),'Novaya Guta, Belarus, 16 Dec 2026 · News Central',0)}
 def shot(n,T):
     s=SH[n];t=T-s[0];d=s[1]-s[0];k=s[2]
     if k=='C':
@@ -128,10 +127,10 @@ def shot(n,T):
     if k in 'MIS':return G(SCN[s[3]](t,d))
     if k=='P':
         f,(x,y,w_),cap_=STL[s[3]]
-        if f not in IMG:IMG[f]=cv2.imread(SC.SRC+f)
+        if f not in IMG:IMG[f]=cv2.imread('/dev/shm/n/src/'+f)
         I=IMG[f];h,w=I.shape[:2];cw=w*w_;z=W/cw*(1+.06*t/d);cx,cy=w*x+cw/2,h*y+cw*9/32;im=cv2.warpAffine(I,np.float64([[z,0,W/2-cx*z],[0,z,H/2-cy*z]]),(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT);g=G(look(im,T,t,s[0]));hud(g,T,False);capP(g,cap_);return g
     if k=='X':
-        f,fp,cr,cap_=XC[s[3]];c=CAPS.get(f) or CAPS.setdefault(f,cv2.VideoCapture(SC.SRC+f));a=VM['clips'][s[3]][3];c.set(1,int(max(a+t-.18,0)*fp+.01));ok,im=c.read();h,w=im.shape[:2]
+        f,fp,cr,cap_,mn=XC[s[3]];c=CAPS.get(f) or CAPS.setdefault(f,cv2.VideoCapture('/dev/shm/n/src/'+f));a=VM['clips'][s[3]][3];c.set(1,int(max(a+t-.18,mn)*fp+.01));ok,im=c.read();h,w=im.shape[:2]
         if cr=='v':
             y=int(h*.315);im=im[y:y+int(w*9/16)];im=cv2.resize(im,(W,H),interpolation=cv2.INTER_CUBIC)
         else:

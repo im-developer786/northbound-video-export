@@ -1,10 +1,10 @@
 import subprocess,json,re,os
 W='/dev/shm/n/vo/';V='/dev/shm/n/src/'
-K=[(0,436.15),(V+'peskov.mp4',2.95,9.8,'peskov'),(441.85,455.4),(457.72,476.5),(481.62,588.72)]
+K=[(0,37.9),(V+'kubf.mp4',155.75,158.8,'kub'),(42.47,272.55),(V+'luk.mp4',1.15,6.8,'luk'),(272.8,348.5),(V+'zel.mp4',3.05,8.95,'zel'),(V+'zel.mp4',21.75,23.65,'zel2'),(351.92,414.31),(V+'kush.mp4',2.06,5.68,'kush'),(417.42,662.3)]
 def lufs(fn,a,d):
     o=subprocess.run(['ffmpeg','-nostdin','-ss',str(a),'-t',str(d),'-i',fn,'-vn','-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr
     return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',o)[-1])
-base=lufs(W+'voice_raw.mp3',0,588);parts=[];out=0;seg=[];clips={}
+base=lufs(W+'voice_raw.mp3',0,660);parts=[];out=0;seg=[];clips={}
 os.makedirs('/dev/shm/n/vo/t',exist_ok=True)
 for n,k in enumerate(K):
     w=f'/dev/shm/n/vo/t/v_{n}.wav'
