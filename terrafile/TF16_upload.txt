@@ -1,0 +1,65 @@
+TERRAFILE 16 - UPLOAD TEXT
+
+TITLE (pick one)
+(1) MY JUDGMENT:  Poland Told Them To Take Shelter… Only 4% Have One
+    Thumbnail text: 3 MINUTES
+(2) DATA / LESSONS:  Russia Warned Poland… Only 4% Of Its People Have A Bomb Shelter
+    Thumbnail text: NOWHERE TO HIDE
+Do not put "ATTACK ON POLAND" on the thumbnail. The minister says the drone was probably pushed off course.
+
+"Altered or synthetic content" = YES (the drone path, houses, shelter, hatch, filter and flats on the maps and dark graphics are AI-made illustrations)
+
+DESCRIPTION
+On the second day of Christmas, a Polish mayor called Marta was at the table when her phone told her to find a safe place. Minutes later, a drone with a warhead exploded in a field about a kilometre away.
+
+"We don't have shelters," she says. In the whole country, there is room for about four people out of every hundred.
+
+This is the story of a mayor, a family whose roof was hit, and a man who dug a hole in his garden and told the neighbours nothing.
+
+Please note: "about 4%" counts shelters and simpler hiding places that were built to protect people. It comes from a 2022 inventory used by the state auditors (3.8%). Fully sealed shelters alone are under 1%. The cost sum is our own: 11.3 million zlotys for 375 places, applied to 17 billion. Poland says the drone was most likely Russian and was probably pushed off course by Ukrainian jamming. Laboratory results were not out when we checked on December 28, 2026. Routes on our maps are approximate. Quotes in Polish and Russian are our translations. The private shelter on screen is not Piotr's.
+
+Chapters
+0:00 The phone rings at Christmas
+0:39 Three minutes
+2:12 The warning
+2:57 The map
+5:08 The hole in the roof
+7:01 Two shelters
+10:28 Why only now
+11:45 The hole in the garden
+13:24 The other side
+14:40 When people stop listening
+16:11 What to watch
+
+Sources
+Drone, engine, warhead: https://tvn24.pl/lublin/mietkie-kolonia-rosyjski-dron-spadl-w-polsce-nowe-informacje-z-prokuratury-st9407108
+Minister, 2 min 30 s: https://www.usnews.com/news/world/articles/2026-12-27/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says
+Marta, no shelters: https://wydarzenia.interia.pl/lubelskie/news-wojt-gminy-mircze-dla-interii-te-swieta-zapamietamy-na-dlugo,nId,23593178
+Marta, three minutes: https://wiadomosci.wp.pl/dron-spadl-na-lubelszczyznie-wojt-gminy-slyszala-huk-co-my-mozemy-zrobic-7365908070197664a
+Peskov: https://united24media.com/world/kremlin-threatens-symmetrical-response-if-poland-shoots-down-russian-missiles-over-ukraine-24938
+App and 3.8%: https://samorzad.infor.pl/7697637,piwnica-czy-kontener-gdzie-sie-ukryc-gdy-zawyja-syreny.html
+Auditors (NIK): https://www.nik.gov.pl/aktualnosci/budowle-ochronne-miejsca-ukrycia.html
+Szczecin: https://gs24.pl/schronienie-tylko-na-mapie-w-razie-alarmu-mieszkancy-mogliby-pocalowac-klamke/ar/c1p2-29453527
+Rzeszów: https://wpolsce24.tv/polska/bareja-dziennikarze-sprawdzili-aplikacje-kierwinskiego,61662
+Tomasz: https://www.fakt.pl/wydarzenia/polska/lublin/koszmar-w-wyrykach-po-roku-alicja-i-tomasz-wesolowscy-znow-na-swoim/0yd4z7g
+Malbork: https://inzynierbudownictwa.pl/dwa-schrony-z-programu-olioc-oficjalnie-oddane-do-uzytku/
+17 billion, Finland: https://www.yahoo.com/news/articles/poland-plans-bomb-shelter-construction-121921879.html
+Piotr: https://www.newsweek.pl/polska/spoleczenstwo/ile-kosztuje-budowa-prywatnego-schronu-piotr-robi-go-samodzielnie-wydal-juz-70-tys/hxh8nwe
+Belgorod: https://www.mk-belgorod.ru/social/2026/08/13/v-ukrytiyakh-na-ulice-kostyukova-v-belgorode-nashli-sereznye-narusheniya.html
+Man with the lights: https://www.polsatnews.pl/wiadomosc/2026-12-27/mieszka-niedaleko-upadku-drona-slyszal-glosny-huk-okropny-strach/
+
+Footage
+Wirtualna Polska / PAP; Polsat News; Telewizja Republika; Grzegorz Kurtz / Polski Radar Wojskowy; Radio Lublin (Marta Lackorzyńska); Andrzej Bondyra; Rzeszów Info; Fakt; Wydarzenia / Interia; Kanał Zero; Nowiny24; KP; AFP; DW; TV Malbork; City of Malbork; Pekabex; Kadr Tu i Tam; wojtek k; Okiem Gregora; Fort Polska; Paweł P.; Hrubieszów County; Paweł Hulajnoga; Dominik Stecki; Belgorod Media; el_energ_; Polish Interior Ministry; Polish State Fire Service; Polish Border Guard; Finnish Interior Ministry; Dutch Ministry of Defence; DVIDS; National Police of Ukraine and HUR; Wikimedia Commons.
+Archive pictures are marked "archive" on screen.
+Maps: Natural Earth; Sentinel-2 cloudless 2016 by EOX (contains modified Copernicus Sentinel data).
+
+#Poland #Shelter #Documentary
+
+TAGS
+poland, poland drone, poland bomb shelter, poland shelters, russia poland, malbork, miętkie-kolonia, hrubieszów, geran-5, rcb alert, nato, belgorod, wyryki, poland documentary, terrafile
+
+PINNED COMMENT
+Your phone says: find a safe place. You have three minutes. Where do you go?
+
+FILES
+TF16_Part1.mp4 (10:28) + TF16_Part2.mp4 (7:25) = 17:53. Join them in this order; the cut is at a shot change.
