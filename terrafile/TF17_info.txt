@@ -1,0 +1,61 @@
+TF17 - TITLES, THUMBNAIL, PRONUNCIATION, SOURCES
+(Terrafile only)
+
+TITLE (pick one)
+(1) MY JUDGMENT:  Russian Soldier Paid $60,000 To Stay Alive… Then The Money Ran Out
+    Thumbnail text: PAY OR DIE
+(2) DATA / LESSONS (human story + number):  Russian Soldiers Are Buying Their Lives… One Paid $60,000
+    Thumbnail text: HE KEPT THE RECEIPTS
+
+LENGTH: about 2,750 words, about 17 to 18 minutes with the original speakers
+
+HOW IT KEEPS PEOPLE WATCHING (for the edit)
+- A running total stays on screen (small, bottom right) from about 0:50. It starts at $0 and jumps with every receipt. It is the thread of the whole video.
+  0 -> 2,500 (fifteen men together, shown separately) -> +1,000 -> +8,600 -> +8,300 -> +4,000 = ~22,000 -> jump to ~60,000 -> last +6,000 at the escape
+- Every part ends on an open question that the next part answers:
+  code words on the slips -> humanitarian aid -> what a thousand dollars buys -> the price list -> "zero me out" -> the boy with the video -> the market -> who still has money -> Sergey (paid off later) -> who gets punished -> the man who said no -> what Sergey got -> the car -> the gloves -> the last six thousand
+- Four people carry it: Mika (whole video), Said (4:30), Sergey (9:00 and 12:30), Bykov (11:45). Never more than about 2.5 minutes away from Mika's total.
+
+ORDER (estimate)
+0:00 the $60,000 and the receipts   |  0:55 Ishim, the contract   |  1:50 the first payment   |  2:30 the price list   |  3:50 the message to a mother, question, subscribe line
+4:25 Said   |  6:45 the market   |  7:25 the big payments, total   |  8:25 the bonus, Sergey   |  9:55 The Executioner, 21 years   |  11:15 the Toyota   |  12:00 what Sergey got
+12:50 the pick-up, the car   |  13:40 Get Lost, the gloves   |  14:50 is the army falling apart   |  15:40 what to watch   |  16:20 the total again, question
+
+PRONUNCIATION (the script itself has the real spellings)
+Mika                    MEE-kah
+Ishim                   ee-SHEEM
+Verstka                 VYORST-kah
+Said Murtazaliev        sah-EED moor-tah-ZAH-lee-yev
+Dagestan                dah-geh-STAHN
+Leyla                   LAY-lah
+Dozhd                   DOSHT
+Mayak                   mah-YAHK
+Konstantin Frolov       kon-stahn-TEEN frah-LOFF
+Andrei Bykov            ahn-DRAY BIH-koff
+Tatyana                 taht-YAH-nah
+Pokrovsk                pah-KROFSK
+Grigory Sverdlin        gree-GOR-ee SVERD-leen
+
+SAY IT THIS WAY (safe and true)
+- Mika's story is his own account. The Independent saw receipts, transfers, slips and videos. It did not name his commanders.
+- "They wanted to kill me" is his claim. Said's accusations are his own and his mother's. Bykov's killing is told by his mother and by soldiers; on paper he is missing.
+- We do not name the lieutenant behind "Altai", and his face is not shown.
+- Total: 1,000 + 8,600 + 8,300 + about 4,000 = about 22,000. The generator, the car and the monthly 10,000 roubles have no total in the source. "About 60,000" is Mika's figure for the whole year.
+- Frolov denies the charges and his lawyer calls the sentence illegal.
+- "The only part that he would pay again" is our guess, and the script says so.
+
+SOURCES
+Mika: https://uk.news.yahoo.com/deserted-russian-army-paying-60-133840783.html (The Independent, 26 Dec 2026)
+Get Lost, gloves, 4,000 and 150 a day: https://newswav.com/article/inside-the-underground-network-helping-thousands-of-russian-soldiers-desert-A2612_q9lNN3 (The Independent)
+Recruiting, 327,000, minus 12%: https://euromaidanpress.com/2026/12/26/get-lost-underground-network-run-by-russian-dissident-helps-4000-russian-soldiers-desert-now-150-people-per-day-ask-it-for-way-out/
+Price list, Ilya, Sergey, the message to a mother: https://verstka.media/kak-komandiry-rossijskoj-armii-vymogayut-dengi-u-soldat (16 March 2026, with Die Welt); full text https://news.zerkalo.io/world/122979.html
+More than 20 soldiers and relatives, receipts checked: https://www.dagens.com/war/you-pay-and-you-might-stay-alive-russian-soldiers-expose-frontline-bribery-system
+Said: https://oc-media.org/daghestani-teen-forced-to-fight-in-ukraine-and-executed-by-superiors-mother-claims/  and  https://www.svoboda.org/amp/shkolnik-iz-dagestana-pod-pytkami-podpisal-kontrakt-i-propal-na-voyne/33491908.html
+Said's words "a day or two" and the men sent anyway: https://www.dialog.ua/war/316889_1752503503
+Bykov, prosecutor's office, 12,000 complaints: https://verstka.media/inside-the-execution-practices-of-the-russian-army  and  https://meduza.io/en/feature/2025/10/29/zeroed-out
+Frolov: https://zona.media/news/2026/10/27/palach  and  https://www.kommersant.ru/doc/9062053 ; lawyer: https://www.fontanka.ru/2026/10/27/76728031/ ; 3 million per wound: https://newsroom24.ru/spb/news/zhizn/2026/news_369257 ; evidence against his commander: https://novayagazeta.ru/articles/2026/10/27/podpolkovniku-s-pozyvnym-palach-dali-21-god-strogogo-rezhima-za-organizatsiiu-samostrelov-na-fronte-radi-nagrad-i-vyplat-news
+Russia's answer to the BBC: https://theenglishchronicle.com/News/13940/
+
+CHECK AGAIN BEFORE THE RENDER
+- Any news on Said's case since 2025, Frolov's appeal, and whether The Independent corrected anything.
+- TF16 comments: if there is a good one by then, show a real screenshot before the last question.

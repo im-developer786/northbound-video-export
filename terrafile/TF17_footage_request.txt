@@ -1,0 +1,66 @@
+TF17 FOOTAGE REQUEST (Terrafile only) - "Russian Soldier Paid $60,000 To Stay Alive… Then The Money Ran Out"
+
+FOR MUSE
+- Upload to the Drive parent folder in a new subfolder "TF17". Pictures go in "TF17_PNG". Add 00_SOURCES.txt: file name, link, channel, date.
+- Best quality available (1080p or higher). Whole videos are fine; we cut them here.
+- Do not use any clip from Northbound folders.
+- No big news logo or burned-in subtitles in the middle. Small corner logos are fine, we crop them.
+- No clips from other explainer channels (maps, AI voices). Only real footage.
+- No dead bodies, no killings, no torture. Nothing graphic.
+
+*** ORIGINAL SPEAKERS (the person speaks, our voice stops) - 1 to 2 s extra before and after ***
+CLIP1  Mika (face hidden), about the money running out / "they wanted to kill me". MOST IMPORTANT
+       https://www.youtube.com/watch?v=UxCCFSi1IS8  (The Independent, 7:22)  look near 0:03, 0:35, 2:05; receipts near 3:45
+CLIP2  Mika: "the biggest mistake of my life" (same video)
+CLIP3  Said Murtazaliev's video to his mother, 7 March 2025: the money, or "if I don't get in touch". Find it in this film:
+       https://www.youtube.com/watch?v=Kkbnm5P2waQ  (Dozhd, 1:06:33)
+CLIP4  Leyla, Said's mother (same Dozhd film)
+CLIP5  Grigory Sverdlin: "I don't think that the Russian army will collapse"
+       https://www.youtube.com/watch?v=jce5yWeNsrE  (The Independent, 9:50)
+CLIP6  Konstantin Frolov in court, or the judge reading 21 years
+       https://www.youtube.com/watch?v=tyMSxzjebP0  (Kommersant, 1:38)
+
+*** MUST HAVE - REAL PEOPLE AND PLACES ***
+1  Mika's receipts and bank transfers, as shown in the Independent film (close shots)
+2  Ishim, Siberia: streets, houses, winter   https://www.youtube.com/watch?v=BCwJ90YbgIc   (newer if you can find it)
+3  Oil drilling crew at work, western Siberia, winter
+4  Recruiting: posters with the bonus, recruiting office, men signing   official ads 2026: https://www.youtube.com/watch?v=Sl89tGbP-I4
+5  Donetsk, Mayak market: stalls, electronics   https://www.youtube.com/watch?v=w1oAlFU6E-4   https://www.youtube.com/watch?v=Naz3RUsvHz4
+6  Said: photos with his mother, the police station in Shatura (outside), Makhachkala streets   (Dozhd film above; kavkazr.com; svoboda.org)
+7  Tatyana Bykova, mother of Andrei Bykov, or his photo   (verstka.media/inside-the-execution-practices-of-the-russian-army)
+8  Verstka's own film about the price list: dugouts with a TV, soldiers talking   https://www.youtube.com/watch?v=HXTePWJc2yA   short: https://www.youtube.com/watch?v=aBs8joaR64k
+9  Frolov: medals, court cage, Saint Petersburg garrison court   https://www.youtube.com/watch?v=W2NWOGjZCTU
+10 Main Military Prosecutor's Office, Moscow (building from outside)
+11 Get Lost office or volunteers at computers, Sverdlin at work   (Independent film; https://www.youtube.com/watch?v=yQS2I37OScQ)
+12 Pokrovsk area 2026: destroyed road, anti-drone nets, pick-up trucks driving fast (not graphic)
+
+GOOD TO HAVE - 2 or 3 short clips each
+13 Russian soldiers in trenches or dugouts, on phones, faces not needed (2025-2026)
+14 Russian soldiers with Mavic and FPV drones (Russian Defence Ministry or TASS)
+15 Metal living containers and a diesel generator at a military camp
+16 Russian soldiers going on leave: railway station, bus, train window in winter
+17 Banking app or cash machine in Russia, hands with rouble notes
+18 Used-car market in Russia; a Toyota Camry on a road
+19 Russian police checking papers at a station
+20 A Russian factory making drones
+21 Moscow, Kremlin and Defence Ministry, December 2026
+22 Small Russian flat, kitchen, an older woman's hands with a phone (no face needed)
+
+*** PNG LIST (AI-made, plain light grey background, whole object visible, no text, no logo, at least 2000 px) ***
+Base prompt: "Photorealistic [object], centred, whole object visible, soft even daylight, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp."
+p1_mavic.png       small grey folding quadcopter drone, seen from directly above
+p2_fpv.png         small black FPV racing drone with four propellers and a battery strapped on top, seen from directly above (no explosive)
+p3_container.png   grey metal living container with one door and one window, three-quarter view
+p4_generator.png   yellow diesel generator on a metal frame, three-quarter view
+p5_car.png         older silver Russian family car, no badge, side view
+p6_sedan.png       modern dark grey Japanese-style sedan, no badge, side view
+p7_pickup.png      dusty olive pick-up truck, no markings, side view
+p8_gloves.png      pair of black tactical gloves lying flat, seen from above
+p9_phone.png       plain black smartphone, blank dark screen, seen from above
+p10_roubles.png    stack of Russian 5,000-rouble notes with a paper band, seen from above
+p11_table.png      empty dark wooden table seen from directly above, one lamp, 16:9 landscape (background for the receipts)
+
+THUMBNAIL (two pictures, please)
+A  A Russian soldier seen from behind or with his face in shadow, holding a phone in one hand and rouble notes in the other, dark trench behind him.
+B  Split picture: left, a hand giving rouble notes to an officer's hand; right, an empty wallet on mud.
+No real person's face.
