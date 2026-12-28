@@ -1,0 +1,83 @@
+NB38 - FOOTAGE FILE
+Script: Dugin's "You take Cuba, we take the Baltic states", the US strike on Havana, and what Russia and NATO really have in the Baltics (26-28 December 2026)
+Video length: ~10-11 min
+Drive folder name: NB38 (keep it "Anyone with the link")
+
+RULES
+- REAL FOOTAGE FIRST. The first 4 minutes need a new real clip about every 20 seconds.
+- Havana: ONLY video that is really from 28 December 2026. Many old explosion videos will be shared as "Havana". Check the date and the first uploader. If you are not sure, write NOT SURE next to it.
+- No logos, burned-in subtitles, ads or watermarks if a clean version exists. Find the original uploader.
+- DIFFERENT shots please, not many cuts of the same place.
+- No AI maps, no AI satellite images, no AI video. AI is ONLY for the PNG list and the thumbnail.
+- Nothing from the TerraFile folders. TF15 used Lithuania, Kaliningrad and the Belarus border queue: do not reuse those clips. Also no repeats from NB37.
+- Add a small txt: file name -> post link + date. Mark ARCHIVE clips with the year.
+
+----------------------------------------
+ORIGINAL-AUDIO CLIPS (the person speaks)
+Clean clip WITH original sound, 1-2 s extra before and after. I add the English subtitle.
+----------------------------------------
+CLIP1  Yuri Ushakov, 28 Dec 2026 - "It's an act of unprovoked aggression" / we condemn it. (Russian state TV or a journalist's phone video)
+CLIP2  Vladimir Putin, 10 Dec 2026, year-end press conference - Russia will deploy weapons in Kaliningrad so nobody even thinks about annexing it (kremlin.ru)
+CLIP3  Gitanas Nauseda, 25 to 28 Dec 2026 - Kaliningrad: this looks like defence, not a large operation against NATO (TV3 Lithuania / Delfi / president's office)
+CLIP4  Donald Trump, 2 Dec 2026, The People's House, Washington - reporter asks about Article 5, he says "They know what has to happen" (White House / C-SPAN). MOST IMPORTANT, with the reporter's question
+CLIP5  Pete Hegseth or Marco Rubio on camera, 28 Dec 2026, about the Havana strike (only if there is a real video, not a post)
+
+----------------------------------------
+REAL EXACT-MOMENT FOOTAGE (most important)
+----------------------------------------
+r1  Havana, 28 Dec 2026, about 2 a.m.: explosions or flashes over the bay, phone video with sound - as many as you can. THIS OPENS THE VIDEO.
+r2  Havana port the morning after: smoke, burned warehouses, port, streets - 5 clips or photos
+r3  Pictures and video of the target published by Trump, the Pentagon or US Southern Command, 28 Dec 2026 (drones, warehouses, before the strike) - all of them
+r4  US F-35s and tanker planes in Florida or the Caribbean, December 2026 (DVIDS, SOUTHCOM) - 4 clips
+r5  Screenshot of Dugin's post on X, 26 Dec 2026, the full post with date, clean and large
+r6  Russian heavy transport planes landing in Kaliningrad, December 2026 - 2-3 clips
+r7  US Abrams tanks and soldiers arriving at Pabrade, Lithuania, November 2026 (DVIDS, Lithuanian armed forces) - 4-5 clips
+r8  Closed Estonian border crossing, Narva or Luhamaa, December 2026 - 3 clips
+r9  Latvia and Lithuania evacuation exercise, November 2026 - 3 clips
+r10 Stray Ukrainian drone found in Estonia or Latvia, 2026: wreckage or search - 2-3 clips
+
+----------------------------------------
+OTHER B-ROLL (mark ARCHIVE + year)
+----------------------------------------
+o1  Alexander Dugin: speaking or walking, 2024-2026 - 3 different clips
+o2  Havana by day and by night: Malecon, old cars, bay, harbour, drone view - 5 clips
+o3  Sergei Ryabkov in Havana, April 2026 - 1-2 clips
+o4  Cuban foreign minister Rodriguez with Putin or Lavrov, February 2026 - 1-2 clips
+o5  Shahed or Geran drones: factory, launch or in flight, 2026 - 3 clips
+o6  Riga, Tallinn, Vilnius in winter: old town, streets, people from behind - 2 clips each
+o7  Kaliningrad: port, streets, military vehicles, winter - 3 clips (new ones)
+o8  British soldiers at Tapa, Estonia, 2026 (UK MOD, NATO) - 3 clips
+o9  Canadian soldiers at Adazi, Latvia, 2026 (Canadian Armed Forces, NATO) - 3 clips
+o10 German brigade in Lithuania, Rudninkai, 2026 (Bundeswehr) - 3 clips
+o11 Suwalki Gap: road and railway between Poland and Lithuania - 2 clips
+o12 Ust-Luga or Primorsk port after a Ukrainian drone attack, 2026 - 2 clips
+o13 Pentagon exterior, Kremlin exterior, NATO headquarters flags - 1 clip each
+o14 Kyiv in late December 2026: streets, people, damage - 3 clips
+o15 Lithuanian soldiers on the Kaliningrad border, December 2026 - 2 clips
+
+----------------------------------------
+AI PNG LIST (for the maps - I do the animation). Folder: NB38/PNG
+----------------------------------------
+BASE PROMPT (change only the part in brackets)
+"Photorealistic [OBJECT], seen exactly from directly above (top-down orthographic view), front pointing up, whole object visible and centred, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no logos, no watermark, ultra sharp, 4:5 portrait, at least 2000 px high."
+
+p1  p1_f35      [F-35A stealth fighter jet, grey]
+p2  p2_il76     [Ilyushin Il-76 heavy transport plane, four engines, white and grey]
+p3  p3_abrams   [M1A2 Abrams main battle tank, sand colour]
+p4  p4_train    [short military train with tanks on flat wagons]
+p5  p5_drone    [Shahed-type delta-wing drone, dark grey]
+
+Side view, eye level, same light and background:
+p6  p6_bill     [blank white paper bill on a dark wooden table, a pen next to it, no text]
+p7  p7_soldiers [four soldiers standing side by side seen from behind, no faces, no flags, no letters]
+
+----------------------------------------
+THUMBNAIL (AI background, no text inside the image, no real person's face)
+----------------------------------------
+1) Split picture: on the left a tropical harbour at night with smoke rising behind warehouses, on the right a snowy Baltic border road with a barrier and military trucks. No people's faces, no flags with letters.
+2) A dark table with an old map of the Baltic Sea, one hand in a black sleeve pushing a chess piece across it, smoke in the background. No face.
+
+UPLOAD: "Altered or synthetic content" = Yes.
+Description line: "Aircraft, tanks, drones and soldiers on the maps are AI-made illustrations. Routes are approximate."
+
+NOT FOUND list: write which CLIP and r-numbers had little or no real footage.
