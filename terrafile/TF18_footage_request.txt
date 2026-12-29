@@ -40,6 +40,12 @@ CLIP5  A villager from Plauru or Ceatalchioi, or Mayor Tudor Cernega (October 20
 15 Defence Minister Radu Miruta speaking about the drone (May-June 2026)
 16 Zelensky and Nicusor Dan together, or Zelensky, 29 December 2026
 
+16a Elena Rotaru, the walnut tree, the drone beside the dog kennel, Ciuslea, 24 August (Stirile ProTV)   https://stirileprotv.ro/stiri/actualitate/cinci-ore-cu-drona-prabusita-la-cativa-metri-de-casa-proprietara-a-descoperit-o-cand-a-iesit-sa-hraneasca-cainele.html
+16b General Gheorghe Maxim, press conference, 29 May 2026: "four minutes" (Digi24, TVR Info)
+16c Cockpit or radar video of the two drones shot down over the sea, 17 October 2026 (MApN)   https://adevarul.ro/stiri-interne/evenimente/miruta-despre-interventia-avioanelor-f-16-e-2564800.html
+16d The sea drone near the gas platform and the F-16 firing its cannon, 20 August 2026 (MApN)   https://www.youtube.com/watch?v=ZVfyO8HH034
+16e Gepard air-defence guns in Romania (MApN)
+
 GOOD TO HAVE - 2 or 3 short clips each
 17 Italian or Spanish jets of the NATO mission in Romania
 18 The Russian consulate in Constanta being closed; the Russian embassy in Bucharest
@@ -63,6 +69,9 @@ p8_block.png       ten-storey Romanian apartment block from the 1980s, flat roof
 p9_door.png        plain white inner door of a flat, closed, front view
 p10_satellite.png  early-warning satellite with two solar panels, three-quarter view
 p11_phone.png      plain black smartphone, blank dark screen, seen from above
+p13_seadrone.png  small dark grey uncrewed attack boat, low in the water, no markings, seen from directly above
+p14_tree.png       large old walnut tree with green leaves, side view
+p15_gepard.png     green tracked anti-aircraft gun vehicle with two cannons, no markings, seen from directly above
 p12_list.png       blank sheet of white paper on a dark wooden table with a black pen, seen from directly above, 16:9 landscape (for the list)
 
 THUMBNAIL (two pictures, please)
