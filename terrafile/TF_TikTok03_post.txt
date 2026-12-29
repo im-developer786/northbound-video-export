@@ -1,0 +1,13 @@
+TERRAFILE TIKTOK 03
+
+CAPTION
+A radar near your home sees the missile earlier, but it makes you a target. Yes or no?
+
+HASHTAGS
+#romania #russia #nato #truestory #documentary
+
+AI LABEL
+Turn ON "AI-generated content" (the door, building, radar and drones are illustrations)
+
+SOURCES (first comment)
+Sources: Observator, BBC News, Agerpres, Notes from Poland, Defence24. Footage: BBC News, Observator, Agerpres, Euronews Romania, Romanian Defence Ministry, Romanian Government.
