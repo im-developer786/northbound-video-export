@@ -1,0 +1,86 @@
+NB39 - FOOTAGE FILE
+Script: Putin admits the missile over Finland was Russian and says sorry, and the 28-minute alert that does not fit his reason (23-29 December 2026)
+Video length: ~11 min
+Drive folder name: NB39 (keep it "Anyone with the link")
+
+RULES
+- REAL FOOTAGE FIRST. The first 4 minutes need a new real clip about every 20 seconds.
+- No logos, burned-in subtitles, ads or watermarks if a clean version exists. Find the original uploader.
+- DIFFERENT shots please, not many cuts of the same place.
+- No AI maps, no AI satellite images, no AI video. AI is ONLY for the PNG list and the thumbnail.
+- Nothing from the TerraFile folders (TF16 used the Polish drone and the Polish border: find other clips). No repeats from NB36, NB37 or NB38.
+- Smolensk and Karachev: ONLY video really from 27-28 December 2026. If you are not sure, write NOT SURE.
+- Add a small txt: file name -> post link + date. Mark ARCHIVE clips with the year.
+
+----------------------------------------
+ORIGINAL-AUDIO CLIPS (the person speaks)
+Clean clip WITH original sound, 1-2 s extra before and after. I add the English subtitle.
+----------------------------------------
+CLIP1  Vladimir Putin, 28 Dec 2026, to reporters after the call - order to shoot it down was given, "our military simply did not have time", the missile reached Finland instantly (kremlin.ru or Pavel Zarubin's channel). MOST IMPORTANT, it opens the video
+CLIP2  Alexander Stubb, press conference in Helsinki, 28 Dec 2026 - "the Russians themselves tried to shoot it down over Lake Ladoga, but failed" and "he apologised to Finland"
+CLIP3  Putin with Ilham Aliyev, Dushanbe, 9 Oct 2025 - two missiles exploded about 10 meters from the plane (kremlin.ru)
+CLIP4  Putin, 28 Dec 2026 - Poland: the drone could not have entered, "This is not true" (same source as CLIP1)
+CLIP5  Petteri Orpo, 28 Dec 2026, Yle interview - Russia alone is responsible (only a clean version)
+
+----------------------------------------
+REAL EXACT-MOMENT FOOTAGE (most important)
+----------------------------------------
+r1  Stubb at the 28 Dec press conference and at his desk or on the phone, photos and video from the president's office - 4 shots
+r2  Screenshots of Governor Drozdenko's Telegram posts, 23 Dec 2026: missile danger declared (11:50 Moscow time) and called off (12:18). Large and clean, with time visible. VERY IMPORTANT
+r3  Saint Petersburg Pulkovo airport, 23 Dec 2026: waiting passengers, departure board, parked planes - 3 clips
+r4  Missile wreckage in the forest near Pyhajarvi and police or border guard at work, 23-27 Dec 2026 - 4 clips or photos (different from NB36)
+r5  Smolensk, night of 27-28 Dec 2026: explosions, fire at the plant, phone video with sound - as many as you can
+r6  Karachev, 27 Dec 2026: strike or smoke; and the launch video of the Ukrainian missiles (Fire Point / Zelensky) - 3 clips
+r7  Drone crash place near Hrubieszow (Mietkie-Kolonia), Poland, 26-27 Dec 2026 - 2-3 clips
+r8  Russian ambassador arriving at or leaving the Finnish foreign ministry, December 2026 - 1-2 clips
+r9  Finnish-Russian border guard talks, 29 Dec 2026, or the closed border station - 2 clips
+
+----------------------------------------
+OTHER B-ROLL (mark ARCHIVE + year)
+----------------------------------------
+o1  Putin at his desk, on the phone, walking in the Kremlin, 2025-2026 - 4 different clips
+o2  Tikhvin town and Lake Ladoga in winter, drone view - 2 clips each
+o3  Saint Petersburg in December: streets, skyline - 3 clips
+o4  Russian S-400 or Pantsir: launch, radar turning - 4 clips
+o5  Kh-101 missile: in flight, under a Tu-95 or Tu-160 bomber - 4 clips
+o6  Air traffic control room or radar screen - 2 clips
+o7  Peskov speaking, December 2026 - 1-2 clips (no TV logo)
+o8  Azerbaijan Airlines crash near Aktau, 25 Dec 2024: plane, crash site, holes in the tail - 3 clips, NO victims
+o9  Putin and Aliyev together, October 2025 - 2 clips
+o10 Smolensk Aviation Plant: outside or production, archive - 2 clips
+o11 Geran-5 jet drone - 1-2 clips
+o12 Antonov An-124: landing, taking off, in the air - 3 clips
+o13 NATO AWACS radar plane (NATO, DVIDS) - 3 clips
+o14 Finnish F-18 Hornets, air force base, winter 2026 - 3 clips
+o15 Helsinki in December: presidential palace, parliament, people from behind - 3 clips
+o16 Kyiv in late December 2026: blackout, streets - 3 clips
+o17 Sikorski speaking, 27-28 Dec 2026 - 1 clip
+
+----------------------------------------
+AI PNG LIST (for the maps - I do the animation). Folder: NB39/PNG
+----------------------------------------
+BASE PROMPT (change only the part in brackets)
+"Photorealistic [OBJECT], seen exactly from directly above (top-down orthographic view), front pointing up, whole object visible and centred, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no logos, no watermark, ultra sharp, 4:5 portrait, at least 2000 px high."
+
+p1  p1_kh101    [Kh-101 cruise missile, grey, wings open]
+p2  p2_s400     [S-400 air defense launcher truck, tubes raised]
+p3  p3_f18      [F/A-18 Hornet fighter jet, grey]
+p4  p4_an124    [Antonov An-124 giant transport plane, four engines, white and grey]
+p5  p5_awacs    [E-3 AWACS radar plane with a round radar dome on top]
+p6  p6_geran    [Geran-5 type jet-powered drone, dark grey]
+
+Side view, eye level, same light and background:
+p7  p7_phone    [old black desk telephone on a dark wooden table, receiver off the hook, no text]
+p8  p8_clock    [plain round wall clock, white face, black hands at ten to eleven, no brand, no text]
+p9  p9_parts    [burnt missile electronics, circuit board and cables on a metal table, no text]
+
+----------------------------------------
+THUMBNAIL (AI background, no text inside the image, no real person's face)
+----------------------------------------
+1) A cruise missile flying low over a frozen lake at dawn, a red warning light glowing on the shore in the foreground. No people, no flags with letters.
+2) A black telephone with the receiver off the hook on a dark desk, behind the window a missile trail over a snowy forest. No face.
+
+UPLOAD: "Altered or synthetic content" = Yes.
+Description line: "Missiles, aircraft and objects on the maps are AI-made illustrations. Routes are approximate."
+
+NOT FOUND list: write which CLIP and r-numbers had little or no real footage.
