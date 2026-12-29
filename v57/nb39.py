@@ -52,7 +52,8 @@ def secT(a,s_):
         c=g.c;c.new_path()
         for k,w in((.10,14),(.18,10),(1,6)):c.rectangle(74-(w-6)/2,90-(w-6)/2,w,46+(w-6));c.set_source_rgba(1,.706,.122,k*q);c.fill()
         c.save();c.new_path();c.rectangle(86,60,1600*p,120);c.clip();SC.T0(c,s_,96,127,40,'OswaldHL700',(1,1,1),q,'l',3);c.restore()
-    return (o(a),o(a)+4.8,f)
+    e=min([x[0] for x in SH if x[0]>o(a) and x[2] in 'MIX']+[9e9]);e=min(e,o(a)+4.8);L=e-o(a)   # never over a map
+    return (o(a),e,lambda g,t,d:f(g,t+max(0,4.8-L)*cl((t-(L-.9))/.4),d))
 def P_(a,b,s_):return (o(a),o(b),lambda g,t,d:bot(g,s_,t,t-d+.25 if t>d-.25 else None))
 def subT(g,s_,t):
     a=cl(t/.3);c=g.c;c.new_path();x,y,w,h,r_=W/2-760,H-205,1520,96,12

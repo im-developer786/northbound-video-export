@@ -776,10 +776,10 @@
 "start": 30.4,
 "dur": 2.8,
 "crop": [
-0.36,
-0.115,
-0.55,
-0.55
+0.4247,
+0.179,
+0.4836,
+0.4838
 ],
 "cap": "Counter-drone radar, 2026 · Robin Radar Systems"
 },

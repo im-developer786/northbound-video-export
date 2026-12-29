@@ -287,6 +287,7 @@ def i_parts(t,d):
     return g.out()
 SMO=(32.04,54.78);KRC=(34.98,53.12)
 def m_smol(t,d):
+    t=t-1.05
     region('b');c=Cam(*lerp((33.6,54.9,6.5),(32.2,54.75,8.0),eo(t/2.4)*.85+.15*t/d));im=ground(c);im=country(im,c,'BY',1,.35);x,y=c.pt(*SMO)
     for j,(dx,dy) in enumerate(((0,0),(26,-14),(-22,10),(12,22))):im=boom(im,x+dx,y+dy,t-2.3-.35*j,1.3)
     im=name(im,c,'SMOLENSK',32.04,54.50,72,eo((t-4.7)/.35));g=fin(im);t>2.3 and ring(g,x,y,t-2.3,RUC,24);return g.out()
