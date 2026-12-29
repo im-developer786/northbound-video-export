@@ -10,4 +10,4 @@ AI LABEL
 Turn ON "AI-generated content" (the door, building, radar and drones are illustrations)
 
 SOURCES (first comment)
-Sources: Observator, BBC News, Agerpres, Notes from Poland, Defence24. Footage: BBC News, Observator, Agerpres, Euronews Romania, Romanian Defence Ministry, Romanian Government.
+Sources: Observator, BBC News, Agerpres, Notes from Poland, Defence24. Footage: Euronews Romania, Isac Mihai, BBC News, Agerpres, Reuters, ISU Galati, Ionut Pucheanu, Observatorul Militar, Hensoldt, Romanian Government, Russian Historical Society, Viktoriia Lozovska. Maps: Sentinel-2 cloudless 2016 by EOX (contains modified Copernicus data), Natural Earth.
