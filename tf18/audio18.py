@@ -11,8 +11,7 @@ ev=[];o=N.o
 for s in N.SH:
     t,k,nm=s[0],s[2],s[3]
     if k=='H':ev+=[('hit',t+.75,-25),('marker',t+.87,-28)]
-    if k=='M' and nm in('radars','galati','four','river','deep','sea','plauru','anchor','crimea','none','launch','plat','leave'):ev.append(('whoosh_short',t+.1,-33))
-    if k=='M' and nm in('list','top','money','sign'):ev.append(('paper',t+.15,-34))
+    if k=='M' and nm in('hook','take','money','radars','galati','four','river','deep','sea','plauru','anchor','crimea','none','launch','plat','leave'):ev.append(('whoosh_short',t+.1,-33))
 for a,b,v0,v1,j in N.TOT:ev.append(('marker',o(j)+.05,-30))
 for a,_ in N.SEC:ev.append(('whoosh_long',o(a)-.05,-30))
 fx=np.zeros((n,2),np.float32);C={}

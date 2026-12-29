@@ -26,7 +26,7 @@ for f,n,th,mode in(('p1_geran','geran',40,0),('p2_f16','f16',16,1),('p3_eurofigh
             if hi[0][i][3]>=0 and cv2.contourArea(c)>30:cv2.drawContours(m,[c],-1,0,-1)
     m=cv2.erode(m,np.ones((3,3),np.uint8));x,y,ww,hh=cv2.boundingRect(m);g=cv2.GaussianBlur(m,(0,0),1.1);q=min((1500 if n in('block','radar','tree') else 1000)/max(ww,hh),1)
     b=np.dstack([a,g])[max(y-12,0):y+hh+12,max(x-12,0):x+ww+12];b=cv2.resize(b,None,fx=q,fy=q,interpolation=cv2.INTER_AREA);cv2.imwrite(O+'c_'+n+'.png',b);r.append((n,b));print(n,b.shape)
-for f,n in(('raw/thumbnailA','doorbg'),('raw/thumbnailB','radarbg'),('png/p12_list','paper')):cv2.imwrite(O+n+'.jpg',cv2.resize(cv2.imread('/dev/shm/t/'+f+'.png'),(1920,1080),interpolation=cv2.INTER_AREA),[1,93])
+for f,n in(('raw/thumbnailA','doorbg'),('raw/thumbnailB','radarbg')):cv2.imwrite(O+n+'.jpg',cv2.resize(cv2.imread('/dev/shm/t/'+f+'.png'),(1920,1080),interpolation=cv2.INTER_AREA),[1,93])
 o=[]
 for n,b in r:
     al=b[...,3:]/255.;c=(b[...,:3]*al+np.array([60,130,40])*(1-al)).astype(np.uint8);s=390/max(c.shape[:2]);c=cv2.resize(c,None,fx=s,fy=s,interpolation=cv2.INTER_AREA);o.append(cv2.copyMakeBorder(c,0,400-c.shape[0],0,400-c.shape[1],cv2.BORDER_CONSTANT))

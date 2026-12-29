@@ -39,28 +39,6 @@ def ring(im,q,R,t,col=(70,70,255),a=1):
     for j in range(2):k=((t*.55+j/2)%1);cv2.circle(g,(int(q[0]*4),int(q[1]*4)),int(R*(.35+.65*k)*4),tuple(int(c*(1-k)*a) for c in col),3,cv2.LINE_AA,shift=3)
     cv2.circle(g,(int(q[0]*4),int(q[1]*4)),int(R*.35*4),tuple(int(c*a) for c in col),2,cv2.LINE_AA,shift=3);return cv2.add(im,cv2.resize(cv2.addWeighted(g,1,cv2.GaussianBlur(g,(0,0),5),1.3,0),(W,H)))
 def night(im):return tone(im,.62,.50,.42)
-# ------------------------------------------------------------------ list, paper
-def plist(t,rows,s=1.0,pen=1):
-    """rows = [(text, y slot 0..3, alpha, red ring)] on the sheet of paper"""
-    im=pic('paper');g=G(im);c=g.c
-    for tx,sl,a,rk in rows:
-        y=330+sl*150;c.select_font_face('OswaldHL700');c.set_font_size(96);e=c.text_extents(tx);x=960
-        if a>0:c.set_source_rgba(.10,.11,.15,a);c.move_to(x-e[4]/2,y+34);c.show_text(tx)
-        if rk>0:
-            th=np.linspace(-2.6,-2.6+6.6*rk,60);P=np.stack([x+(e[4]/2+60)*np.cos(th)*(1+.02*np.sin(3*th)),y+78*np.sin(th)*(1+.05*np.cos(2*th))],1);path(c,P);c.set_source_rgba(.82,.10,.09,.92);c.set_line_width(9);c.stroke()
-    im=g.out();return zoom(im,s*(1.10+.010*t),960,500)
-def i_list(t,d):   # 3.9 ; places 5 ; Poland 8.2 ; Romania 10.1 -11.4
-    return fin(plist(t,[('POLAND',.5,eo((t-4.2)/.3),0),('ROMANIA',1.9,eo((t-6.1)/.3),eio((t-6.5)/.7))]),0).out()
-def i_top(t,d):   # 85.4 ; top of the list 87.5 -88.7
-    k=eio((t-2.0)/.8);R=[('—',i+(1 if i<3 else 0)*k*.0,.25,0) for i in range(3)];return fin(plist(t,[('· · ·',0+1*k,.35,0),('· · ·',1+1*k,.35,0),('· · ·',2+1*k,.35,0),('ROMANIA',3-3*k,1,eio((t-2.8)/.6))]),0).out()
-def i_money(t,d):   # 16.3 fifty-six 16.3 ; missiles 18.3 ; for Ukraine 19.2 -20.2
-    im=pic('paper');g=G(im);c=g.c;a=eo((t-.1)/.3);c.select_font_face('OswaldHL700')
-    for tx,sz,y in(('€56',190,440),('MILLION',118,590)):c.set_font_size(sz);e=c.text_extents(tx);c.set_source_rgba(.10,.11,.15,a);c.move_to(960-e[4]/2,y);c.show_text(tx)
-    return fin(zoom(g.out(),1.16+.012*t,960,480),0).out()
-def i_sign(t,d):   # signature 504.6 ; radar agreement 506.6 -514
-    im=pic('paper');g=G(im);c=g.c;c.set_source_rgba(.55,.56,.58,.9)
-    for i in range(7):c.rectangle(740,210+i*58,(440,430,445,410,440,436,260)[i],12);c.fill()
-    c.set_source_rgba(.15,.16,.2,1);c.rectangle(740,820,440,5);c.fill();g=G(obj(g.out(),'radar',1090,690,170,0,.95,(6,10),1.));bigL(g,'?',850,760,t-3.6,150,None,(.92,.18,.14));return fin(zoom(g.out(),1.10+.010*t,960,520),0).out()
 # ------------------------------------------------------------------ the door
 D0=np.float32([[918,205],[1205,205],[1205,836],[918,836]])
 _DK=None
@@ -269,23 +247,16 @@ def m_lost(t,d):   # 424.8 lost a drone 425.8 ; not far from the border 427.4 ; 
     if t<1.75:im=drone(im,q,r,120)
     else:im=ring(im,q,190,t-1.75,(150,210,255),.8*(1-eo((t-6.9)/.5)))
     g=fin(im);bigL(g,'?',q[0],q[1]-10,t-1.8,170,None,(1,1,1));capP(g,'Route: approximate');return g.out()
-def i_tree(t,d):   # 437.7 ; walnut tree 439.4 ; kennel 441 ; wings smashed 442.6 ; five metres 443.7-445 ; almost five hours 447.4 -449
-    im=base();g=np.linspace(0,1,H-850)[:,None,None];im[850:]=np.clip(im[850:]*.6+np.array([26,46,40])*(1.1-.5*g),0,255).astype(np.uint8);
-    g_=G(im);c=g_.c;path(c,[(1330,900),(1330,610),(1800,610),(1800,900)],True);c.set_source_rgb(.30,.33,.38);c.fill();path(c,[(1290,622),(1565,430),(1840,622)],True);c.set_source_rgb(.36,.20,.17);c.fill()
-    for x_ in(1390,1640):c.rectangle(x_,680,100,95);c.set_source_rgb(.98,.80,.45);c.fill();c.rectangle(x_+47,680,6,95);c.rectangle(x_,724,100,6);c.set_source_rgb(.25,.27,.31);c.fill()
-    c.rectangle(1525,700,78,200);c.set_source_rgb(.20,.17,.15);c.fill();im=g_.out();x,y=690,H*.46;im=obj(im,'tree',x,y+34,860,0,1,(10,8),1.);k=eo((t-1.6)/.5);q=np.array([x+70,y-60-260*(1-k)]);im=obj(im,'geran',q[0],q[1],300,152,k,(12,16),1.)
+def i_tree(t,d):   # raw 437.7 ; walnut tree 439.4 ; kennel 441 ; wings smashed 442.6 ; five metres 443.7-445 ; almost five hours 447.4 -449
+    im=base();x,y=960,H*.50;H_=980;im=obj(im,'tree',x,y,H_,0,1,(12,10),1.);k=eo((t-1.6)/.5);q=np.array([x+80,y-100-260*(1-k)]);im=obj(im,'geran',q[0],q[1],350,152,k,(12,16),1.)
     if k>.2:   # leaves in front of the drone
         b=sprite('tree');n='treeF'
         if n not in M.SP:
             z=b.copy();R=np.random.default_rng(2);bh,bw=z.shape[:2];m=np.zeros((bh,bw),np.uint8)
             for i in range(26):cv2.circle(m,(int(bw*.5+R.uniform(-.06,.22)*bw),int(bh*.40+R.uniform(-.20,.17)*bh)),int(R.uniform(28,64)),255,-1)
             hv=cv2.cvtColor(z[...,:3],cv2.COLOR_BGR2HSV);m[(hv[...,1]<70)]=0;z[...,3]=cv2.min(z[...,3],cv2.GaussianBlur(m,(0,0),2));M.SP[n]=z
-        im=obj(im,'treeF',x,y+34,860,0,1,None,1.)
-    g=fin(zoom(im,1.02+.004*t,W/2,H*.55),0);c=g.c;u=eio((t-5.9)/.7)
-    if u>0 and t<9.4:
-        a,e=np.array([830,900]),np.array([1322,900]);e=a+(e-a)*u;c.new_path();c.move_to(*a);c.line_to(*e);c.set_source_rgba(1,1,1,.95);c.set_line_width(6);c.stroke()
-        for z in(a,e):c.new_path();c.move_to(z[0],z[1]-22);c.line_to(z[0],z[1]+22);c.stroke()
-    bigL(g,'5 METRES',1080,985,t-6.1,110,t-9.2 if t>9.2 else None);bigL(g,'~5 HOURS',W/2,985,t-9.6,130,None,YL);return g.out()
+        im=obj(im,'treeF',x,y,H_,0,1,None,1.)
+    z=1.0+.75*eio((t-2.2)/3.2)+.012*max(t,0);im=zoom(im,z,x+80,y-60);g=fin(im,0);bigL(g,'5 METRES',W/2,H*.88,t-6.1,150,t-9.2 if t>9.2 else None);bigL(g,'~5 HOURS',W/2,H*.88,t-9.6,150,None,YL);return g.out()
 SEA=[(32.2,45.05),(31.0,45.0),(30.3,44.93),(29.95,44.90),(29.72,44.86)]
 def m_sea(t,d):   # 456.0 ; early 460.3 far out over the Black Sea 462-464.4 ; jet engines 465.5 ; F-16s already waiting 467.7-470.7
     c=push(t,d,(30.6,44.9,7.1),(30.75,44.95,7.55),1.8);im=ground(c)
@@ -306,11 +277,11 @@ def m_shots(t,d):   # 470.8 ; at one minute to six crossed 473.9 ; one minute pa
 def i_cmp(t,d):   # 481.4 ; a city 483.6 ; walnut tree 484.6 ; open sea 486.4 ; same army 488 ; how early 492.4 -494.8
     im=base();P=[]
     if 'c1' not in IMGS:
-        a,_=bldg(W/2,H/2+40,900,{10:1});IMGS['c1']=flames(a,np.array([1080,190]),260,230,2.0);IMGS['c2']=i_tree(4.6,11);IMGS['c3']=m_shots(4.6,10.6)
+        a,_=bldg(W/2,H/2+40,900,{10:1});IMGS['c1']=flames(a,np.array([1080,190]),260,230,2.0);IMGS['c2']=i_tree(2.4,11);IMGS['c3']=m_shots(4.6,10.6)
     for i,(k,t0) in enumerate((('c1',2.0),('c2',3.0),('c3',4.8))):
         a=eo((t-t0)/.35)
         if a<=0:continue
-        s=cv2.resize(IMGS[k][:, 420:1500] if k!='c2' else IMGS[k][:,180:1260],(540,540),interpolation=cv2.INTER_AREA);x=int(110+i*580);y=int(200+40*(1-a));dm=eo((t-10.6)/.4)*(i<2)*.55;s=cv2.convertScaleAbs(s,alpha=1-dm);im[y:y+540,x:x+540]=cv2.addWeighted(s,a,im[y:y+540,x:x+540],1-a,0);cv2.rectangle(im,(x,y),(x+540,y+540),(225,225,225),3,cv2.LINE_AA)
+        s=cv2.resize(IMGS[k][:,420:1500],(540,540),interpolation=cv2.INTER_AREA);x=int(110+i*580);y=int(200+40*(1-a));dm=eo((t-10.6)/.4)*(i<2)*.55;s=cv2.convertScaleAbs(s,alpha=1-dm);im[y:y+540,x:x+540]=cv2.addWeighted(s,a,im[y:y+540,x:x+540],1-a,0);cv2.rectangle(im,(x,y),(x+540,y+540),(225,225,225),3,cv2.LINE_AA)
     g=G(im);c=g.c
     for i,(w,t0) in enumerate(((.10,10.2),(.16,10.5),(1.,10.8))):
         k=eo((t-t0)/.5);x=110+i*580
@@ -421,8 +392,17 @@ def m_leave(t,d):   # 907.0 ; stop coming 910.6 ; closed a door 913-916
     c=push(t,d,(29.85,45.1,9.0),(29.86,45.09,9.6),1.4);im=ground(c);im=name(im,c,'SULINA',29.60,45.22,16,eo((t-4.6)/.3));k=eio((t-2.4)/4.5)
     for i,(lo,la) in enumerate((ANC,(30.05,45.19),(30.10,44.95),(30.30,45.09))):q=np.array(c.pt(lo,la))+np.array([900,120+60*i])*k;im=obj(im,'tanker',q[0],q[1],118,24+90*eio((t-1.6-i*.15)/1.4)+(i*7),1,(12,18),1.)
     p=c.pts(np.array([(29.745,45.25),(29.75,45.16),(29.75,45.08)]));im=glow(im,p,RB,eio((t-6.4)/.7),12);return fin(im).out()
+def m_hook(t,d):   # raw 2.7 : first places hit ; Poland 8.1 ; Romania 10.1 -11.5
+    c=push(t,d,(24.5,49.3,4.95),(23.8,49.2,5.35),1.4);im=ground(c);im=country(im,c,'PL',eo((t-5.3)/.35),.62);im=country(im,c,'RO',eo((t-7.3)/.35),.62);im=name(im,c,'POLAND',19.3,51.9,470,eo((t-5.3)/.3));im=name(im,c,'ROMANIA',24.1,45.9,330,eo((t-7.3)/.3))
+    for i,(lo,la) in enumerate(RAD[:4]):q=c.pt(lo,la);im=ring(im,(q[0],q[1]),92,t,(60,60,255),eo((t-.5-.3*i)/.4));im=obj(im,'radar',q[0],q[1]-24,104,0,1,(8,6),1.)
+    return fin(im).out()
+def m_money(t,d):   # raw 16.2 : fifty-six 16.3 ; missiles 18.3 ; for Ukraine 19.0 -20.2
+    c=push(t,d,(28.2,47.4,5.75),(28.4,47.4,5.95),.8);im=ground(c);u=eo((t-2.6)/.35);im=country(im,c,'RO',eo((t-.05)/.3),.62);im=country(im,c,'UA',u,.62);im=glow(im,c.pts(arc((25.0,45.9),(31.0,49.0),50,.25)),(120,235,150),eio((t-1.9)/1.0),6);im=name(im,c,'ROMANIA',24.8,45.9,430,eo((t-.05)/.3));im=name(im,c,'UKRAINE',31.8,48.7,520,u)
+    g=fin(im);bigL(g,'€56 MILLION',W/2,H*.87,t-.1,150,None,YL);return g.out()
+def m_take(t,d):   # raw 85.3 : take the radar 85.8 ; top of the list 87.5 -90.7
+    c=push(t,d,(25.4,46.0,6.05),(25.3,45.95,6.25),.8);im=ground(c);k=eo((t-.4)/.35);im=country(im,c,'RO',1,.6);im=name(im,c,'ROMANIA',23.9,45.6,330,1);q=c.pt(27.6,46.9);im=ring(im,(q[0],q[1]+10),210,t,(60,60,255),eo((t-2.1)/.4));return fin(obj(im,'radar',q[0],q[1]-30-120*(1-k),230,0,k,(12,10),1.)).out()
 SCN={k[2:]:v for k,v in list(globals().items()) if k[:2] in('m_','i_') and callable(v)}
-DUR=dict(list=7.6,top=5.2,money=3.9,sign=9.4,door=8.1,alert=5.9,seven=11.9,hit=7.9,lift=7.6,side=5.7,radar=13.0,gun=5.0,radars=14.4,strike=10.4,galati=13.5,four=11.4,law=18.6,land=15.0,river=6.5,deep=13.0,fire=6.8,three=6.0,lost=7.8,tree=11.4,sea=14.7,shots=10.6,cmp=13.4,plauru=13.2,eighty=8.9,anchor=12.0,hit2=15,crimea=10.1,none=7.4,launch=7.9,see=9.9,quiet=7.9,radhit=5.2,plat=7.3,runs=9.0,seventy=5.3,leave=9.0)
+DUR=dict(hook=8.8,take=5.4,money=4.0,door=8.1,alert=5.9,seven=11.9,hit=7.9,lift=7.6,side=5.7,radar=13.0,gun=5.0,radars=14.4,strike=10.4,galati=13.5,four=11.4,law=18.6,land=15.0,river=6.5,deep=13.0,fire=6.8,three=6.0,lost=7.8,tree=11.4,sea=14.7,shots=10.6,cmp=13.4,plauru=13.2,eighty=8.9,anchor=12.0,hit2=15,crimea=10.1,none=7.4,launch=7.9,see=9.9,quiet=7.9,radhit=5.2,plat=7.3,runs=9.0,seventy=5.3,leave=9.0)
 SCN['hit2']=m_hit;SCN['hit']=i_hit
 if __name__=='__main__':
     import time;r=[]
