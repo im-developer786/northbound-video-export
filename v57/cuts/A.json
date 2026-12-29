@@ -1,0 +1,887 @@
+[
+{
+"name": "pu2",
+"src": "r7_05",
+"start": 41,
+"dur": 5.5,
+"crop": [
+0.01,
+0,
+0.86,
+0.86
+],
+"cap": "Moscow, 28 Dec 2026 · Kremlin / DRM News"
+},
+{
+"name": "pu3",
+"src": "r7_05",
+"start": 56,
+"dur": 5.5,
+"crop": [
+0.01,
+0,
+0.86,
+0.86
+],
+"cap": "Moscow, 28 Dec 2026 · Kremlin / DRM News"
+},
+{
+"name": "pu4",
+"src": "r7_05",
+"start": 71,
+"dur": 5.5,
+"crop": [
+0.01,
+0,
+0.86,
+0.86
+],
+"cap": "Moscow, 28 Dec 2026 · Kremlin / DRM News"
+},
+{
+"name": "pu5",
+"src": "r7_05",
+"start": 100,
+"dur": 5.5,
+"crop": [
+0.01,
+0,
+0.86,
+0.86
+],
+"cap": "Moscow, 28 Dec 2026 · Kremlin / DRM News"
+},
+{
+"name": "pu6",
+"src": "r7_05",
+"start": 118,
+"dur": 5.5,
+"crop": [
+0.01,
+0,
+0.86,
+0.86
+],
+"cap": "Moscow, 28 Dec 2026 · Kremlin / DRM News"
+},
+{
+"name": "pu7",
+"src": "r7_05",
+"start": 129,
+"dur": 5.5,
+"crop": [
+0.01,
+0,
+0.86,
+0.86
+],
+"cap": "Moscow, 28 Dec 2026 · Kremlin / DRM News"
+},
+{
+"name": "pu8",
+"src": "r7_05",
+"start": 150,
+"dur": 5.5,
+"crop": [
+0.01,
+0,
+0.86,
+0.86
+],
+"cap": "Moscow, 28 Dec 2026 · Kremlin / DRM News"
+},
+{
+"name": "pu9",
+"src": "r7_05",
+"start": 161,
+"dur": 5.5,
+"crop": [
+0.01,
+0,
+0.86,
+0.86
+],
+"cap": "Moscow, 28 Dec 2026 · Kremlin / DRM News"
+},
+{
+"name": "pua",
+"src": "r7_05",
+"start": 173,
+"dur": 5.5,
+"crop": [
+0.01,
+0,
+0.86,
+0.86
+],
+"cap": "Moscow, 28 Dec 2026 · Kremlin / DRM News"
+},
+{
+"name": "pub",
+"src": "r7_05",
+"start": 187,
+"dur": 5.5,
+"crop": [
+0.01,
+0,
+0.86,
+0.86
+],
+"cap": "Moscow, 28 Dec 2026 · Kremlin / DRM News"
+},
+{
+"name": "pt1",
+"src": "r7_05",
+"start": 47,
+"dur": 5.5,
+"crop": [
+0.22,
+0.04,
+0.56,
+0.56
+],
+"cap": "Moscow, 28 Dec 2026 · Kremlin / DRM News"
+},
+{
+"name": "pt2",
+"src": "r7_05",
+"start": 85,
+"dur": 5.5,
+"crop": [
+0.22,
+0.04,
+0.56,
+0.56
+],
+"cap": "Moscow, 28 Dec 2026 · Kremlin / DRM News"
+},
+{
+"name": "pt3",
+"src": "r7_05",
+"start": 110,
+"dur": 5.5,
+"crop": [
+0.22,
+0.04,
+0.56,
+0.56
+],
+"cap": "Moscow, 28 Dec 2026 · Kremlin / DRM News"
+},
+{
+"name": "pt4",
+"src": "r7_05",
+"start": 138,
+"dur": 5.5,
+"crop": [
+0.22,
+0.04,
+0.56,
+0.56
+],
+"cap": "Moscow, 28 Dec 2026 · Kremlin / DRM News"
+},
+{
+"name": "pt5",
+"src": "r7_05",
+"start": 166,
+"dur": 5.5,
+"crop": [
+0.22,
+0.04,
+0.56,
+0.56
+],
+"cap": "Moscow, 28 Dec 2026 · Kremlin / DRM News"
+},
+{
+"name": "pt6",
+"src": "r7_05",
+"start": 62,
+"dur": 5.5,
+"crop": [
+0.22,
+0.04,
+0.56,
+0.56
+],
+"cap": "Moscow, 28 Dec 2026 · Kremlin / DRM News"
+},
+{
+"name": "pt7",
+"src": "r7_05",
+"start": 92,
+"dur": 5.5,
+"crop": [
+0.22,
+0.04,
+0.56,
+0.56
+],
+"cap": "Moscow, 28 Dec 2026 · Kremlin / DRM News"
+},
+{
+"name": "pt8",
+"src": "r7_05",
+"start": 180,
+"dur": 5.5,
+"crop": [
+0.22,
+0.04,
+0.56,
+0.56
+],
+"cap": "Moscow, 28 Dec 2026 · Kremlin / DRM News"
+},
+{
+"name": "st1",
+"src": "r3_03",
+"start": 0.3,
+"dur": 5.2,
+"crop": [
+0.12,
+0,
+0.74,
+0.74
+],
+"cap": "Helsinki, 28 Dec 2026 · press conference / DRM News"
+},
+{
+"name": "st2",
+"src": "r3_03",
+"start": 8,
+"dur": 5.2,
+"crop": [
+0.12,
+0,
+0.74,
+0.74
+],
+"cap": "Helsinki, 28 Dec 2026 · press conference / DRM News"
+},
+{
+"name": "st3",
+"src": "r3_03",
+"start": 17,
+"dur": 5.2,
+"crop": [
+0.12,
+0,
+0.74,
+0.74
+],
+"cap": "Helsinki, 28 Dec 2026 · press conference / DRM News"
+},
+{
+"name": "st4",
+"src": "r3_03",
+"start": 26,
+"dur": 5.2,
+"crop": [
+0.12,
+0,
+0.74,
+0.74
+],
+"cap": "Helsinki, 28 Dec 2026 · press conference / DRM News"
+},
+{
+"name": "st5",
+"src": "r3_03",
+"start": 35,
+"dur": 5.2,
+"crop": [
+0.12,
+0,
+0.74,
+0.74
+],
+"cap": "Helsinki, 28 Dec 2026 · press conference / DRM News"
+},
+{
+"name": "st6",
+"src": "r3_03",
+"start": 44,
+"dur": 5.2,
+"crop": [
+0.12,
+0,
+0.74,
+0.74
+],
+"cap": "Helsinki, 28 Dec 2026 · press conference / DRM News"
+},
+{
+"name": "st7",
+"src": "r3_03",
+"start": 53,
+"dur": 5.2,
+"crop": [
+0.12,
+0,
+0.74,
+0.74
+],
+"cap": "Helsinki, 28 Dec 2026 · press conference / DRM News"
+},
+{
+"name": "sv1",
+"src": "r3_01",
+"start": 13,
+"dur": 5,
+"crop": [
+0,
+0.15,
+1,
+0.317
+],
+"cap": "Helsinki, 28 Dec 2026 · Office of the President of Finland"
+},
+{
+"name": "sv2",
+"src": "r3_01",
+"start": 47,
+"dur": 5,
+"crop": [
+0,
+0.15,
+1,
+0.317
+],
+"cap": "Helsinki, 28 Dec 2026 · Office of the President of Finland"
+},
+{
+"name": "sv3",
+"src": "r3_01",
+"start": 70,
+"dur": 5,
+"crop": [
+0,
+0.15,
+1,
+0.317
+],
+"cap": "Helsinki, 28 Dec 2026 · Office of the President of Finland"
+},
+{
+"name": "hr1",
+"src": "r12_02",
+"start": 1,
+"dur": 5,
+"crop": [
+0.1,
+0.05,
+0.62,
+0.62
+],
+"cap": "Finnish authorities, 25 Dec 2026 · Yle, via Yura rasskazyvaet"
+},
+{
+"name": "hr2",
+"src": "r12_02",
+"start": 13,
+"dur": 5,
+"crop": [
+0.34,
+0.05,
+0.6,
+0.6
+],
+"cap": "Finnish authorities, 25 Dec 2026 · Yle, via Yura rasskazyvaet"
+},
+{
+"name": "pk1",
+"src": "r12_01",
+"start": 1.5,
+"dur": 4.5,
+"crop": [
+0.19,
+0.02,
+0.66,
+0.66
+],
+"cap": "Moscow, 24 Dec 2026 · KP.RU"
+},
+{
+"name": "pk2",
+"src": "r12_01",
+"start": 31,
+"dur": 4.5,
+"crop": [
+0.24,
+0.03,
+0.52,
+0.52
+],
+"cap": "Moscow, 24 Dec 2026 · KP.RU"
+},
+{
+"name": "pa1",
+"src": "r9_01",
+"start": 330,
+"dur": 5,
+"crop": [
+0,
+0.12,
+1,
+0.88
+],
+"cap": "Parliament of Finland, 28 Dec 2026 · Eduskunta"
+},
+{
+"name": "pa2",
+"src": "r9_01",
+"start": 700,
+"dur": 5,
+"crop": [
+0.56,
+0.24,
+0.44,
+0.44
+],
+"cap": "Parliament of Finland, 28 Dec 2026 · Eduskunta"
+},
+{
+"name": "he1",
+"src": "o4_02",
+"start": 10,
+"dur": 4.8,
+"crop": null,
+"cap": "Helsinki, 2018 archive · SK"
+},
+{
+"name": "he2",
+"src": "o4_02",
+"start": 17,
+"dur": 4.8,
+"crop": null,
+"cap": "Helsinki, 2018 archive · SK"
+},
+{
+"name": "he3",
+"src": "o4_02",
+"start": 27,
+"dur": 4.8,
+"crop": null,
+"cap": "Helsinki, 2018 archive · SK"
+},
+{
+"name": "he4",
+"src": "o4_02",
+"start": 34.5,
+"dur": 4.8,
+"crop": null,
+"cap": "Helsinki, 2018 archive · SK"
+},
+{
+"name": "he5",
+"src": "o4_02",
+"start": 45,
+"dur": 4.8,
+"crop": null,
+"cap": "Helsinki, 2018 archive · SK"
+},
+{
+"name": "he6",
+"src": "o4_02",
+"start": 53,
+"dur": 4.8,
+"crop": null,
+"cap": "Helsinki, 2018 archive · SK"
+},
+{
+"name": "he7",
+"src": "o4_02",
+"start": 58,
+"dur": 4.8,
+"crop": null,
+"cap": "Helsinki, 2018 archive · SK"
+},
+{
+"name": "pm1",
+"src": "o8_01",
+"start": 2,
+"dur": 5,
+"crop": null,
+"cap": "Parliament of Finland, 2024 archive · Lahti-kuvaaja"
+},
+{
+"name": "pm2",
+"src": "o8_01",
+"start": 49,
+"dur": 5,
+"crop": null,
+"cap": "Parliament of Finland, 2024 archive · Lahti-kuvaaja"
+},
+{
+"name": "pm3",
+"src": "o8_01",
+"start": 61,
+"dur": 5,
+"crop": null,
+"cap": "Parliament of Finland, 2024 archive · Lahti-kuvaaja"
+},
+{
+"name": "pm4",
+"src": "o8_01",
+"start": 27,
+"dur": 5,
+"crop": null,
+"cap": "Parliament of Finland, 2024 archive · Lahti-kuvaaja"
+},
+{
+"name": "po1",
+"src": "o8_02",
+"start": 21.3,
+"dur": 2.6,
+"crop": null,
+"cap": "Finnish police, 2024 archive · Poliisitube"
+},
+{
+"name": "po2",
+"src": "o8_02",
+"start": 40.6,
+"dur": 2.4,
+"crop": null,
+"cap": "Finnish police, 2024 archive · Poliisitube"
+},
+{
+"name": "po3",
+"src": "o8_02",
+"start": 13,
+"dur": 2.4,
+"crop": null,
+"cap": "Finnish police, 2024 archive · Poliisitube"
+},
+{
+"name": "po4",
+"src": "o8_02",
+"start": 17.2,
+"dur": 2.4,
+"crop": null,
+"cap": "Finnish police, 2024 archive · Poliisitube"
+},
+{
+"name": "la1",
+"src": "o2_01",
+"start": 14,
+"dur": 5,
+"crop": null,
+"cap": "Lake Ladoga, 2021 archive · Sergey K"
+},
+{
+"name": "la2",
+"src": "o2_01",
+"start": 38,
+"dur": 5,
+"crop": null,
+"cap": "Lake Ladoga, 2021 archive · Sergey K"
+},
+{
+"name": "la3",
+"src": "o2_01",
+"start": 58,
+"dur": 5,
+"crop": null,
+"cap": "Lake Ladoga, 2021 archive · Sergey K"
+},
+{
+"name": "la4",
+"src": "o2_01",
+"start": 74,
+"dur": 5,
+"crop": null,
+"cap": "Lake Ladoga, 2021 archive · Sergey K"
+},
+{
+"name": "sp1",
+"src": "o2_02",
+"start": 5,
+"dur": 5,
+"crop": [
+0.06,
+0.0,
+0.84,
+0.84
+],
+"cap": "Saint Petersburg, 2018 archive · Timelab Pro"
+},
+{
+"name": "sp2",
+"src": "o2_02",
+"start": 22,
+"dur": 5,
+"crop": [
+0.06,
+0.0,
+0.84,
+0.84
+],
+"cap": "Saint Petersburg, 2018 archive · Timelab Pro"
+},
+{
+"name": "sp3",
+"src": "o2_02",
+"start": 74,
+"dur": 5,
+"crop": [
+0.06,
+0.0,
+0.84,
+0.84
+],
+"cap": "Saint Petersburg, 2018 archive · Timelab Pro"
+},
+{
+"name": "sp4",
+"src": "o2_02",
+"start": 90,
+"dur": 5,
+"crop": [
+0.06,
+0.0,
+0.84,
+0.84
+],
+"cap": "Saint Petersburg, 2018 archive · Timelab Pro"
+},
+{
+"name": "sp5",
+"src": "o2_02",
+"start": 108,
+"dur": 5,
+"crop": [
+0.06,
+0.0,
+0.84,
+0.84
+],
+"cap": "Saint Petersburg, 2018 archive · Timelab Pro"
+},
+{
+"name": "sp6",
+"src": "o2_02",
+"start": 125,
+"dur": 5,
+"crop": [
+0.06,
+0.0,
+0.84,
+0.84
+],
+"cap": "Saint Petersburg, 2018 archive · Timelab Pro"
+},
+{
+"name": "sq1",
+"src": "o2_03",
+"start": 1.5,
+"dur": 4.5,
+"crop": [
+0.03,
+0.0,
+0.84,
+0.84
+],
+"cap": "Saint Petersburg, 2019 archive · Vitaliy Karpovich"
+},
+{
+"name": "sq2",
+"src": "o2_03",
+"start": 9.5,
+"dur": 4.5,
+"crop": [
+0.03,
+0.0,
+0.84,
+0.84
+],
+"cap": "Saint Petersburg, 2019 archive · Vitaliy Karpovich"
+},
+{
+"name": "sq3",
+"src": "o2_03",
+"start": 17.5,
+"dur": 4.5,
+"crop": [
+0.03,
+0.0,
+0.84,
+0.84
+],
+"cap": "Saint Petersburg, 2019 archive · Vitaliy Karpovich"
+},
+{
+"name": "sq4",
+"src": "o2_03",
+"start": 25.5,
+"dur": 4.5,
+"crop": [
+0.03,
+0.0,
+0.84,
+0.84
+],
+"cap": "Saint Petersburg, 2019 archive · Vitaliy Karpovich"
+},
+{
+"name": "sq5",
+"src": "o2_03",
+"start": 33,
+"dur": 4.5,
+"crop": [
+0.03,
+0.0,
+0.84,
+0.84
+],
+"cap": "Saint Petersburg, 2019 archive · Vitaliy Karpovich"
+},
+{
+"name": "sq6",
+"src": "o2_03",
+"start": 41,
+"dur": 4.5,
+"crop": [
+0.03,
+0.0,
+0.84,
+0.84
+],
+"cap": "Saint Petersburg, 2019 archive · Vitaliy Karpovich"
+},
+{
+"name": "sq7",
+"src": "o2_03",
+"start": 48,
+"dur": 4.5,
+"crop": [
+0.03,
+0.0,
+0.84,
+0.84
+],
+"cap": "Saint Petersburg, 2019 archive · Vitaliy Karpovich"
+},
+{
+"name": "kr1",
+"src": "o4_01",
+"start": 0,
+"dur": 4.4,
+"crop": null,
+"cap": "Moscow, 2022 archive · Ralph In Moscow"
+},
+{
+"name": "kr2",
+"src": "o4_01",
+"start": 4.4,
+"dur": 4.4,
+"crop": [
+0.1,
+0.1,
+0.8,
+0.8
+],
+"cap": "Moscow, 2022 archive · Ralph In Moscow"
+},
+{
+"name": "tu1",
+"src": "o3_01",
+"start": 0,
+"dur": 2.7,
+"crop": null,
+"cap": "Tu-95MS loading, 2018 archive · Russian MoD"
+},
+{
+"name": "tu2",
+"src": "o3_01",
+"start": 2.8,
+"dur": 2.9,
+"crop": null,
+"cap": "Tu-95MS loading, 2018 archive · Russian MoD"
+},
+{
+"name": "tu3",
+"src": "o3_01",
+"start": 5.7,
+"dur": 1.7,
+"crop": null,
+"cap": "Tu-95MS loading, 2018 archive · Russian MoD"
+},
+{
+"name": "tu4",
+"src": "o3_01",
+"start": 8.5,
+"dur": 3.2,
+"crop": null,
+"cap": "Tu-95MS loading, 2018 archive · Russian MoD"
+},
+{
+"name": "tu5",
+"src": "o3_01",
+"start": 11.9,
+"dur": 2.9,
+"crop": null,
+"cap": "Tu-95MS loading, 2018 archive · Russian MoD"
+},
+{
+"name": "tu6",
+"src": "o3_01",
+"start": 14.8,
+"dur": 2.5,
+"crop": null,
+"cap": "Tu-95MS loading, 2018 archive · Russian MoD"
+},
+{
+"name": "tu8",
+"src": "o3_01",
+"start": 19,
+"dur": 1.8,
+"crop": null,
+"cap": "Tu-95MS loading, 2018 archive · Russian MoD"
+},
+{
+"name": "ky1",
+"src": "o3_03",
+"start": 4.6,
+"dur": 4,
+"crop": null,
+"cap": "Kyiv under attack, June 2026 archive · Zouni"
+},
+{
+"name": "ky2",
+"src": "o3_03",
+"start": 31.4,
+"dur": 3.5,
+"crop": null,
+"cap": "Kyiv under attack, June 2026 archive · Zouni"
+},
+{
+"name": "ky3",
+"src": "o3_03",
+"start": 35.6,
+"dur": 3.6,
+"crop": null,
+"cap": "Kyiv under attack, June 2026 archive · Zouni"
+},
+{
+"name": "ky4",
+"src": "o3_03",
+"start": 39.4,
+"dur": 4,
+"crop": null,
+"cap": "Kyiv under attack, June 2026 archive · Zouni"
+},
+{
+"name": "al3",
+"src": "r4_04",
+"start": 108,
+"dur": 5,
+"crop": [
+0.12,
+0.1,
+0.8,
+0.8
+],
+"cap": "Baku airport, 29 Dec 2024 · President of Azerbaijan"
+}
+]

@@ -1,0 +1,47 @@
+NORTHBOUND 39 - UPLOAD TEXT
+
+TITLE (two options)
+(1) My judgment: Putin Apologized For The Missile Over Finland — But Russia's Alarm Ran For 28 Minutes
+(2) Data file: Putin Admits Russian Missile Entered Finland — Now Finland Decides How To Answer
+
+THUMBNAIL TEXT (two options)
+(1) My judgment: 28 MINUTES
+(2) Data file: PUTIN SAYS SORRY
+AI image -> "Altered or synthetic content" = YES
+
+DESCRIPTION
+On December 28, Vladimir Putin called Finland's president and admitted that the missile Finland shot down was Russian. He said his army had no time to stop it, because it reached Finland "instantly". But on the Russian side, a missile alert ran for 28 minutes that morning. This video starts the clock on that side of the border, counts the four different stories told in Russia about one missile, and asks why Finland got an apology on the same day that Poland got a denial.
+
+What is claimed and what is confirmed: that Putin apologized in the call is President Stubb's account; in his public remarks, Putin spoke of responsibility. That the missile in the Russian alert and the missile over Finland are the same one is not proven; one Ukrainian outlet thinks there may have been two. The 200 kilometers come from The Wall Street Journal, the speed is Yle's highest estimate, and the 19 minutes are my own rough calculation. The strike on the Smolensk Aviation Plant and what it makes are Ukraine's account; the damage is not known, and no link to the Finnish missile has been shown. The Karachev strike is President Zelensky's account. Nobody has said what the "technical malfunction" was. "The sorry is real, the reason isn't the whole story" is my reading, not a fact. Facts are as of December 29, 2026.
+
+Chapters
+0:00 Putin says sorry
+0:38 The Russian clock: 28 minutes
+1:33 What happened over Lake Ladoga
+2:06 Do the sum: 200 km
+2:54 One missile, four stories
+3:42 The same date, two years ago
+5:00 What Finland is holding
+5:34 The other fire: Smolensk
+6:44 Poland gets a denial
+7:50 Three minutes, then Kaliningrad
+8:14 Why Finland?
+8:43 What sorry does not close
+9:17 What will Finland do?
+10:00 Why it matters: seventy more
+10:35 Where the evidence points
+11:13 Three things to watch
+
+Sources: Kremlin; Office of the President of Finland; Reuters; AP; NPR; CBS News; Yle; Helsinki Times; MTV Uutiset; Finnish Police; The Wall Street Journal; Meduza; Kyiv Post; Eden Defence; Militarnyi; PBS; Kyiv Independent; intelliNews; Clash Report; RBC-Ukraine; Euronews; Finnish Ministry of Defence; Chancellery of the Prime Minister of Poland.
+All links: https://northboundsources.org/ep39/
+
+Footage: Kremlin; DRM News; Yle; Alexander Stubb / Office of the President of Finland; KP.RU; President of Azerbaijan; Chancellery of the Prime Minister of Poland; Office of the President of Ukraine; Parliament of Finland; Iltalehti; Savon Sanomat; Timo Heikkala / Lehtikuva / AP; Exilenova+; Fire Point; TVP3 Lublin; Kazinform; Reuters; Viral Press; Finnish Defence Forces; NATO; Finnish Police; Russian Ministry of Defence; Polish General Staff and Ministry of Defence; Robin Radar Systems; 96th Brigade / Ukrinform; Transport Finland; Timelab Pro; Vitaliy Karpovich; Sergey K; SK; Lahti-kuvaaja; Ralph In Moscow; EffectPro; Vladislav Blagovestov; Zouni; Yura rasskazyvaet. Maps: Sentinel-2 cloudless by EOX (Copernicus data 2016), Natural Earth.
+Archive footage is labelled on screen. The fragment shown is a piece found near the crash site, not the electronics held by the police. Missiles, aircraft and objects on the maps are illustrations. Some are AI-made. Routes and positions are approximate.
+
+#Russia #Finland #NATO #Putin #Stubb #Kh101 #Poland #Ukraine #Tusk #Smolensk #Ladoga #WarNews #Northbound
+
+TAGS
+putin apologizes finland, putin finland missile, russian missile finland, stubb putin call, kh-101 finland, finland shoots down missile, lake ladoga missile, russia missile alert, putin poland drone, tusk russian drone, geran-5 poland, smolensk aviation plant, finland nato, an-124 finland, kaliningrad, russia 70 missiles, azerbaijan airlines putin, northbound
+
+PINNED COMMENT
+That phone call to Finland: HONEST or CORNERED? One of you will be named at the end of the next video.

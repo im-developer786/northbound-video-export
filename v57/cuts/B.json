@@ -1,0 +1,851 @@
+[
+{
+"name": "ky5",
+"src": "o3_03",
+"start": 48.4,
+"dur": 4.6,
+"crop": null,
+"cap": "Kyiv under attack, June 2026 archive · Zouni"
+},
+{
+"name": "ho1",
+"src": "o1_03",
+"start": 0.2,
+"dur": 3.4,
+"crop": [
+0,
+0.12,
+0.86,
+0.86
+],
+"cap": "Finnish F/A-18, 2022 archive · Finnish Defence Forces"
+},
+{
+"name": "ho2",
+"src": "o1_03",
+"start": 4,
+"dur": 3.6,
+"crop": [
+0,
+0.12,
+0.86,
+0.86
+],
+"cap": "Finnish F/A-18, 2022 archive · Finnish Defence Forces"
+},
+{
+"name": "hx1",
+"src": "r10_02",
+"start": 14.6,
+"dur": 2.2,
+"crop": [
+0.06,
+0.08,
+0.83,
+0.83
+],
+"cap": "Finnish F/A-18s in Iceland, 2025 archive · NATO Air Command"
+},
+{
+"name": "hx2",
+"src": "r10_02",
+"start": 24.6,
+"dur": 2.6,
+"crop": [
+0.06,
+0.08,
+0.83,
+0.83
+],
+"cap": "Finnish F/A-18s in Iceland, 2025 archive · NATO Air Command"
+},
+{
+"name": "hx3",
+"src": "r10_02",
+"start": 29.6,
+"dur": 2.6,
+"crop": [
+0.06,
+0.08,
+0.83,
+0.83
+],
+"cap": "Finnish F/A-18s in Iceland, 2025 archive · NATO Air Command"
+},
+{
+"name": "hx5",
+"src": "r10_02",
+"start": 47.2,
+"dur": 2.4,
+"crop": [
+0.06,
+0.08,
+0.83,
+0.83
+],
+"cap": "Finnish F/A-18s in Iceland, 2025 archive · NATO Air Command"
+},
+{
+"name": "sn1",
+"src": "o1_04",
+"start": 0.2,
+"dur": 3.8,
+"crop": [
+0,
+0.12,
+0.86,
+0.86
+],
+"cap": "Finnish forest, 2023 archive · Finnish Defence Forces"
+},
+{
+"name": "sn2",
+"src": "o1_04",
+"start": 4.7,
+"dur": 4.1,
+"crop": [
+0,
+0.12,
+0.86,
+0.86
+],
+"cap": "Finnish forest, 2023 archive · Finnish Defence Forces"
+},
+{
+"name": "sn3",
+"src": "o1_01",
+"start": 13,
+"dur": 3,
+"crop": [
+0,
+0.1,
+0.88,
+0.88
+],
+"cap": "Finland, 2024 archive · NATO"
+},
+{
+"name": "az1",
+"src": "r4_01",
+"start": 1,
+"dur": 3.6,
+"crop": [
+0.342,
+0.09,
+0.316,
+0.316
+],
+"cap": "Near Aktau, Kazakhstan, 25 Dec 2024 · eyewitness / Reuters"
+},
+{
+"name": "az3",
+"src": "r4_02",
+"start": 22.5,
+"dur": 4,
+"crop": [
+0.33,
+0.44,
+0.46,
+0.46
+],
+"cap": "Near Aktau, Kazakhstan, 25 Dec 2024 · eyewitness / Viral Press"
+},
+{
+"name": "az4",
+"src": "r4_02",
+"start": 27.5,
+"dur": 4.4,
+"crop": [
+0.3,
+0.4,
+0.5,
+0.5
+],
+"cap": "Near Aktau, Kazakhstan, 25 Dec 2024 · eyewitness / Viral Press"
+},
+{
+"name": "az6",
+"src": "r4_03",
+"start": 0.2,
+"dur": 4.4,
+"crop": [
+0.12,
+0,
+0.8,
+0.8
+],
+"cap": "Near Aktau, December 2024 · Kazinform"
+},
+{
+"name": "az7",
+"src": "r4_03",
+"start": 8.6,
+"dur": 4.4,
+"crop": [
+0.14,
+0,
+0.8,
+0.8
+],
+"cap": "Near Aktau, December 2024 · Kazinform"
+},
+{
+"name": "az8",
+"src": "r4_03",
+"start": 13.4,
+"dur": 3.6,
+"crop": [
+0.14,
+0,
+0.8,
+0.8
+],
+"cap": "Near Aktau, December 2024 · Kazinform"
+},
+{
+"name": "al2",
+"src": "r4_04",
+"start": 64,
+"dur": 5,
+"crop": [
+0.12,
+0.1,
+0.8,
+0.8
+],
+"cap": "Baku airport, 29 Dec 2024 · President of Azerbaijan"
+},
+{
+"name": "gr1",
+"src": "r4_05",
+"start": 2.5,
+"dur": 4,
+"crop": null,
+"cap": "Grozny airport, 2024 archive"
+},
+{
+"name": "gr2",
+"src": "r4_05",
+"start": 100,
+"dur": 4.5,
+"crop": null,
+"cap": "Grozny airport, 2024 archive"
+},
+{
+"name": "pd1",
+"src": "CLIP3",
+"start": 3,
+"dur": 4.2,
+"crop": [
+0.1,
+0.09,
+0.84,
+0.84
+],
+"cap": "Dushanbe, 9 Oct 2025 · President of Azerbaijan"
+},
+{
+"name": "pd2",
+"src": "CLIP3",
+"start": 10.5,
+"dur": 4.6,
+"crop": [
+0.1,
+0.09,
+0.84,
+0.84
+],
+"cap": "Dushanbe, 9 Oct 2025 · President of Azerbaijan"
+},
+{
+"name": "pd3",
+"src": "CLIP3",
+"start": 21,
+"dur": 4.6,
+"crop": [
+0.22,
+0.09,
+0.62,
+0.62
+],
+"cap": "Dushanbe, 9 Oct 2025 · President of Azerbaijan"
+},
+{
+"name": "sm1",
+"src": "r5_02",
+"start": 0.3,
+"dur": 2.6,
+"crop": [
+0,
+0.23,
+1,
+0.31
+],
+"cap": "Smolensk, night to 28 Dec 2026 · Exilenova+"
+},
+{
+"name": "sm2",
+"src": "r5_02",
+"start": 4.3,
+"dur": 2.4,
+"crop": [
+0,
+0.2,
+1,
+0.31
+],
+"cap": "Smolensk, night to 28 Dec 2026 · Exilenova+"
+},
+{
+"name": "sm3",
+"src": "r5_03",
+"start": 3.1,
+"dur": 3,
+"crop": [
+0,
+0.17,
+1,
+0.317
+],
+"cap": "Smolensk, night to 28 Dec 2026 · Exilenova+"
+},
+{
+"name": "sm4",
+"src": "r5_03",
+"start": 6.1,
+"dur": 2.7,
+"crop": [
+0,
+0.2,
+1,
+0.317
+],
+"cap": "Smolensk, night to 28 Dec 2026 · Exilenova+"
+},
+{
+"name": "sm5",
+"src": "r5_05",
+"start": 0,
+"dur": 3,
+"crop": [
+0,
+0.115,
+1,
+0.308
+],
+"cap": "Smolensk, night to 28 Dec 2026 · Supernova+"
+},
+{
+"name": "fa1",
+"src": "o7_01",
+"start": 0.9,
+"dur": 1.7,
+"crop": [
+0.05,
+0.1,
+0.8,
+0.8
+],
+"cap": "Smolensk Aviation Plant, 2020 archive · EffectPro"
+},
+{
+"name": "fa2",
+"src": "o7_01",
+"start": 5.3,
+"dur": 1.9,
+"crop": null,
+"cap": "Smolensk Aviation Plant, 2020 archive · EffectPro"
+},
+{
+"name": "fa3",
+"src": "o7_01",
+"start": 8,
+"dur": 2,
+"crop": null,
+"cap": "Smolensk Aviation Plant, 2020 archive · EffectPro"
+},
+{
+"name": "fa4",
+"src": "o7_01",
+"start": 9.9,
+"dur": 1.8,
+"crop": null,
+"cap": "Smolensk Aviation Plant, 2020 archive · EffectPro"
+},
+{
+"name": "fb1",
+"src": "o7_02",
+"start": 4,
+"dur": 3,
+"crop": null,
+"cap": "Smolensk Aviation Plant, 2018 archive · V. Blagovestov"
+},
+{
+"name": "fb2",
+"src": "o7_02",
+"start": 17.2,
+"dur": 2,
+"crop": null,
+"cap": "Smolensk Aviation Plant, 2018 archive · V. Blagovestov"
+},
+{
+"name": "ka1",
+"src": "r6_01",
+"start": 4,
+"dur": 2.9,
+"crop": [
+0,
+0.262,
+1,
+0.317
+],
+"cap": "Bryansk region, 27 Dec 2026 · Fire Point"
+},
+{
+"name": "ka2",
+"src": "r6_01",
+"start": 8.6,
+"dur": 3.4,
+"crop": [
+0,
+0.262,
+1,
+0.317
+],
+"cap": "Bryansk region, 27 Dec 2026 · Fire Point"
+},
+{
+"name": "ka3",
+"src": "r6_01",
+"start": 14.4,
+"dur": 2.4,
+"crop": [
+0,
+0.262,
+1,
+0.317
+],
+"cap": "Bryansk region, 27 Dec 2026 · Fire Point"
+},
+{
+"name": "ka5",
+"src": "r6_02",
+"start": 9.5,
+"dur": 4,
+"crop": [
+0,
+0.45,
+1,
+0.31
+],
+"cap": "Karachev, 27 Dec 2026 · Exilenova+"
+},
+{
+"name": "dr1",
+"src": "r7_01",
+"start": 0.5,
+"dur": 5,
+"crop": [
+0,
+0.25,
+1,
+0.75
+],
+"cap": "Near Hrubieszow, Poland, December 2026"
+},
+{
+"name": "dr2",
+"src": "r7_01",
+"start": 8.5,
+"dur": 5,
+"crop": [
+0.2,
+0.36,
+0.7,
+0.53
+],
+"cap": "Near Hrubieszow, Poland, December 2026"
+},
+{
+"name": "dr3",
+"src": "r7_02",
+"start": 136.3,
+"dur": 3.2,
+"crop": [
+0.21,
+0.375,
+0.6,
+0.275
+],
+"cap": "Near Hrubieszow, Poland, December 2026 · TVP3 Lublin"
+},
+{
+"name": "dr4",
+"src": "r7_03",
+"start": 158.5,
+"dur": 4,
+"crop": [
+0.19,
+0.365,
+0.56,
+0.25
+],
+"cap": "Near Hrubieszow, Poland, December 2026 · TVP3 Lublin"
+},
+{
+"name": "dr5",
+"src": "r7_02",
+"start": 158,
+"dur": 3.6,
+"crop": [
+0.21,
+0.375,
+0.6,
+0.275
+],
+"cap": "Near Hrubieszow, Poland, December 2026 · TVP3 Lublin"
+},
+{
+"name": "tk1",
+"src": "r7_04",
+"start": 172,
+"dur": 5,
+"crop": [
+0.04,
+0.04,
+0.92,
+0.92
+],
+"cap": "Warsaw, 29 Dec 2026 · Chancellery of the Prime Minister of Poland"
+},
+{
+"name": "tk2",
+"src": "r7_04",
+"start": 398,
+"dur": 5,
+"crop": [
+0.04,
+0.04,
+0.92,
+0.92
+],
+"cap": "Warsaw, 29 Dec 2026 · Chancellery of the Prime Minister of Poland"
+},
+{
+"name": "tk3",
+"src": "r7_04",
+"start": 512,
+"dur": 5,
+"crop": [
+0.04,
+0.04,
+0.92,
+0.92
+],
+"cap": "Warsaw, 29 Dec 2026 · Chancellery of the Prime Minister of Poland"
+},
+{
+"name": "pl1",
+"src": "o6_01",
+"start": 0,
+"dur": 1.9,
+"crop": null,
+"cap": "Polish air defence, March 2026 archive · General Staff WP"
+},
+{
+"name": "pl2",
+"src": "o6_01",
+"start": 8.6,
+"dur": 1.9,
+"crop": null,
+"cap": "Polish air defence, March 2026 archive · General Staff WP"
+},
+{
+"name": "pl3",
+"src": "o6_01",
+"start": 15.6,
+"dur": 2.9,
+"crop": null,
+"cap": "Polish air defence, March 2026 archive · General Staff WP"
+},
+{
+"name": "pl4",
+"src": "o6_01",
+"start": 18.8,
+"dur": 2,
+"crop": null,
+"cap": "Polish air defence, March 2026 archive · General Staff WP"
+},
+{
+"name": "pf1",
+"src": "o6_02",
+"start": 144.5,
+"dur": 3.6,
+"crop": null,
+"cap": "Polish F-35 programme, June 2026 · Polish MoD"
+},
+{
+"name": "pf2",
+"src": "o6_02",
+"start": 193,
+"dur": 3.6,
+"crop": null,
+"cap": "Polish F-35 programme, June 2026 · Polish MoD"
+},
+{
+"name": "pf4",
+"src": "o6_02",
+"start": 264,
+"dur": 3.6,
+"crop": null,
+"cap": "Polish F-35 programme, June 2026 · Polish MoD"
+},
+{
+"name": "an1",
+"src": "r8_01",
+"start": 8.2,
+"dur": 3.9,
+"crop": null,
+"cap": "Antonov An-124, 2020 archive · Russian MoD"
+},
+{
+"name": "an3",
+"src": "r8_01",
+"start": 29.4,
+"dur": 3,
+"crop": null,
+"cap": "Antonov An-124, 2020 archive · Russian MoD"
+},
+{
+"name": "an4",
+"src": "r8_01",
+"start": 32.4,
+"dur": 3.2,
+"crop": null,
+"cap": "Antonov An-124, 2020 archive · Russian MoD"
+},
+{
+"name": "an5",
+"src": "r8_01",
+"start": 41,
+"dur": 3.2,
+"crop": null,
+"cap": "Antonov An-124, 2020 archive · Russian MoD"
+},
+{
+"name": "an6",
+"src": "r8_01",
+"start": 44.4,
+"dur": 4,
+"crop": null,
+"cap": "Antonov An-124, 2020 archive · Russian MoD"
+},
+{
+"name": "an8",
+"src": "r8_01",
+"start": 20.6,
+"dur": 3,
+"crop": null,
+"cap": "Antonov An-124, 2020 archive · Russian MoD"
+},
+{
+"name": "an7",
+"src": "r8_02",
+"start": 0.2,
+"dur": 4,
+"crop": null,
+"cap": "Antonov An-124, 2021 archive · Russian MoD"
+},
+{
+"name": "kg1",
+"src": "o5_01",
+"start": 39.8,
+"dur": 3.8,
+"crop": null,
+"cap": "Kaliningrad region, 2022 archive"
+},
+{
+"name": "kg2",
+"src": "o5_01",
+"start": 44,
+"dur": 3.6,
+"crop": null,
+"cap": "Kaliningrad region, 2022 archive"
+},
+{
+"name": "kg3",
+"src": "o5_01",
+"start": 26.3,
+"dur": 4,
+"crop": null,
+"cap": "Kaliningrad region, 2022 archive"
+},
+{
+"name": "kg4",
+"src": "o5_01",
+"start": 75.4,
+"dur": 3.2,
+"crop": null,
+"cap": "Kaliningrad region, 2022 archive"
+},
+{
+"name": "aw1",
+"src": "r10_04",
+"start": 3,
+"dur": 5,
+"crop": null,
+"cap": "NATO E-3A in Turku, Finland, 2019 archive · Transport Finland"
+},
+{
+"name": "aw2",
+"src": "r10_04",
+"start": 30.5,
+"dur": 5,
+"crop": null,
+"cap": "NATO E-3A in Turku, Finland, 2019 archive · Transport Finland"
+},
+{
+"name": "aw3",
+"src": "r10_04",
+"start": 208,
+"dur": 5,
+"crop": null,
+"cap": "NATO E-3A in Turku, Finland, 2019 archive · Transport Finland"
+},
+{
+"name": "aw4",
+"src": "r10_04",
+"start": 308,
+"dur": 5,
+"crop": null,
+"cap": "NATO E-3A in Turku, Finland, 2019 archive · Transport Finland"
+},
+{
+"name": "aw5",
+"src": "r10_04",
+"start": 326,
+"dur": 5,
+"crop": null,
+"cap": "NATO E-3A in Turku, Finland, 2019 archive · Transport Finland"
+},
+{
+"name": "aw6",
+"src": "r10_04",
+"start": 47.5,
+"dur": 5,
+"crop": null,
+"cap": "NATO E-3A in Turku, Finland, 2019 archive · Transport Finland"
+},
+{
+"name": "aw7",
+"src": "r10_04",
+"start": 131,
+"dur": 5,
+"crop": null,
+"cap": "NATO E-3A in Turku, Finland, 2019 archive · Transport Finland"
+},
+{
+"name": "rd1",
+"src": "r10_03",
+"start": 16.2,
+"dur": 2.8,
+"crop": [
+0.21,
+0.19,
+0.5,
+0.5
+],
+"cap": "Counter-drone radar, 2026 · Robin Radar Systems"
+},
+{
+"name": "rd2",
+"src": "r10_03",
+"start": 11.4,
+"dur": 2.4,
+"crop": [
+0.36,
+0.17,
+0.44,
+0.44
+],
+"cap": "Counter-drone radar, 2026 · Robin Radar Systems"
+},
+{
+"name": "rd3",
+"src": "r10_03",
+"start": 30.4,
+"dur": 2.8,
+"crop": [
+0.36,
+0.115,
+0.55,
+0.55
+],
+"cap": "Counter-drone radar, 2026 · Robin Radar Systems"
+},
+{
+"name": "ze1",
+"src": "r11_01",
+"start": 22,
+"dur": 4.8,
+"crop": [
+0.04,
+0.0,
+0.92,
+0.92
+],
+"cap": "Kyiv, 28 Dec 2026 · Office of the President of Ukraine"
+},
+{
+"name": "ze2",
+"src": "r11_01",
+"start": 70,
+"dur": 4.8,
+"crop": [
+0.04,
+0.0,
+0.92,
+0.92
+],
+"cap": "Kyiv, 28 Dec 2026 · Office of the President of Ukraine"
+},
+{
+"name": "ze3",
+"src": "r11_01",
+"start": 130,
+"dur": 4.8,
+"crop": [
+0.04,
+0.0,
+0.92,
+0.92
+],
+"cap": "Kyiv, 28 Dec 2026 · Office of the President of Ukraine"
+},
+{
+"name": "ad1",
+"src": "r11_03",
+"start": 15.6,
+"dur": 2.3,
+"crop": [
+0.355,
+0.35,
+0.29,
+0.29
+],
+"cap": "Kyiv air defence, March 2026 archive · 96th Brigade / Ukrinform"
+},
+{
+"name": "ad3",
+"src": "r11_03",
+"start": 27,
+"dur": 2.9,
+"crop": [
+0.355,
+0.38,
+0.29,
+0.29
+],
+"cap": "Kyiv air defence, March 2026 archive · 96th Brigade / Ukrinform"
+}
+]
