@@ -1,0 +1,73 @@
+TF18 - TITLES, THUMBNAIL, PRONUNCIATION, SOURCES
+(Terrafile only. Northbound must not use this topic.)
+
+TITLE (pick one)
+(1) MY JUDGMENT:  Russia Named Its First NATO Targets… Romania Didn't Back Down
+    Thumbnail text: FIRST TARGET
+(2) DATA / LESSONS ("warned… did the opposite", TF13 and TF15):  Russia Warned Romania… Bucharest Did the Opposite
+    Thumbnail text: IT HIT THEIR HOME
+
+LENGTH: about 2,330 words, about 15.5 to 16 minutes with the original speakers
+
+WHY TF16 (Poland) STAYED SMALL, AND WHAT IS DIFFERENT HERE (my reading, not proof)
+- One person from the first minute to the last: Angela and her son. The end of the video tells what happened to them.
+- The news event has a turn: the threat in the morning, the vote in the evening.
+- The question is one word: YES or NO. It comes at about 3:40, right after "look where we are now".
+
+ORDER (estimate, without the speaker clips)
+0:00 the list, the money, the boy's door  |  0:45 what Moscow said, the word IF  |  1:30 Galati, 29 May  |  2:50 the lift shaft, "look where we are now"  |  3:40 question, subscribe line
+4:00 Putin and the serial numbers  |  4:55 the first shoot-down  |  6:20 Plauru  |  8:30 Captain Ozturk  |  9:35 the threat again: there was no radar on Angela's building
+10:20 what the radars would change  |  11:00 Monday evening, the vote  |  12:25 what to watch  |  13:30 Angela today, question
+
+PRONUNCIATION (test in ElevenLabs first; the script has the real spellings)
+Galati (Galați)              gah-LAHTS
+Laurentiu Maxim              low-REN-tsee-oo MAHK-seem  (low as in "now")
+Gabriel Radu                 gah-bree-EL RAH-doo
+Costel Patrichi              kos-TEL pah-TREE-kee
+Radu Miruta (Miruță)         RAH-doo mee-ROO-tsuh
+Plauru                       PLAH-oo-roo
+Izmail                       eez-mah-EEL
+Adriana / Gheorghe           ah-dree-AH-nah / GYOR-geh
+Paraschiv                    pah-rahs-KEEV
+Maria Damianov / Ioana       dah-mee-AH-nov / ee-WAH-nah
+Koray Ozturk                 KOH-rye erz-TURK
+Ordu                         OR-doo
+Oris Sofi                    OH-rees SOH-fee
+Sulina                       soo-LEE-nah
+Nicusor Dan (Nicușor)        nee-koo-SHOR DAHN
+Romina Gingasu (Gingașu)     roh-MEE-nah jeen-GAH-shoo
+lei                          LAY
+
+SAY IT THIS WAY (safe and true)
+- The threat has a condition: only if NATO attacks Russia. The script says so in the first minute. Do not cut that part.
+- The radars are being negotiated. Nothing is signed.
+- Romania never called the 56 million an answer to Russia. The script says so.
+- The drone in Galati was Russian (NATO, Romania). It was most likely meant for Ukraine.
+- The ships: Romania's president blames Russia. Russia has neither claimed nor denied it.
+- "Romania's anti-ballistic missiles for Ukraine" is Zelensky's sentence only.
+- Romanian media also write the name as Costel Patriche. BBC: Patrichi.
+- Gingasu: there were reports in 2025 about a divorce from Piero Ferrari, so the script only says that people know her for that marriage.
+- "What Moscow is worried about" is my reading of the radar reports.
+
+SOURCES
+SVR threat: https://notesfrompoland.com/2026/12/28/russian-warns-poland-and-romania-that-hosting-german-radars-would-make-them-first-targets/ ; https://novayagazeta.eu/en/articles/2026/12/28/russian-spy-agency-warns-planned-radars-in-poland-and-romania-would-be-targets-in-nato-conflict-en-news ; https://www.romaniajournal.ro/society-people/russia-warns-romania-poland-over-planned-trl-4d-lr-radars/
+Radars, 4 to 10, talks: https://defence24.com/defence-policy/germany-wants-to-deploy-ballistic-missile-defence-radars-in-poland-and-romania ; https://euromaidanpress.com/2026/12/28/russia-threatens-poland-and-romania-over-german-missile-warning-radars-that-would-let-europe-see-russian-launches-on-its-own
+Dan on the radars, US satellites, the 2030s: https://hotnews.ro/ce-sunt-radarele-trl-4d-lr-care-au-facut-rusia-sa-ameninte-deschis-romania-si-polonia-ca-vor-fi-lovite-primele-intr-un-conflict-2443789 ; https://universul.net/moscow-warns-romania-and-poland-they-would-be-among-the-first-targets-in-any-nato-russia-war/
+56 million, approved on Monday evening: https://hotnews.ro/zelenski-l-a-sunat-pe-nicusor-dan-am-multumit-romaniei-pentru-sprijin-cu-acesti-bani-vom-putea-achizitiona-rachete-interceptoare-din-america-2444973 ; https://tvrinfo.ro/zelenski-a-multumit-romaniei-pentru-sprijinul-de-56-de-milioane-de-euro-vom-putea-cumpara-rachete-interceptoare-din-statele-unite-si-vom-salva-astfel-vieti-omenesti/
+"We hear it from Kyiv": https://www.activenews.ro/stiri/Romanii-afla-din-nou-de-la-Kiev-ce-mai-trimitem-in-Ucraina-Dupa-cele-90-de-milioane-de-euro-aprobate-de-Guvern-Zelenski-anunta-si-rachete-antibalistice-din-Romania-210338
+Angela and her son: https://observatornews.ro/exclusiv-observator/cum-arata-azi-blocul-din-galati-lovit-de-rusia-cu-drona-cele-2-victime-sau-mutat-definitiv-in-alt-apartament-658280.html ; https://jurnalulnational.ro/blocul-din-galati-lovit-de-o-drona-ruseasca-asteapta-reparatiile-cum-traies/
+Costel, the alert, the lift shaft, why nobody fired (BBC, copy): https://ktfnews.com/no-one-feels-safe-now-residents-of-romanian-city-hit-by-drone-share-fears/
+Maxim, Radu, the lift for 25,000 euros: https://www.monitoruldegalati.ro/stirea-zilei/cum-se-reintorc-la-viata-locatarii-blocului-din-galati-lovit-de-drona-singurul-lucru-real-era-ca-eram-viu.html
+Putin, Miruta and the serial numbers, four minutes: https://observatornews.ro/eveniment/marturii-din-blocul-lovit-de-drona-neam-trezit-cu-bomba-deasupra-cum-au-scapat-2-tineri-de-la-etajul-10-656094.html
+81 finds, consulate, ambassador, shoot-downs, ships: https://en.wikipedia.org/wiki/2026_drone_incidents_in_Romania (check the main points again in its own sources)
+F-16, 11:02, fields: https://agerpres.ro/social/2026/07/24/video-live-update-o-drona-a-fost-doborata-in-spatiul-aerian-national-de-catre-un-pilot-roman-de-f-16--1578958 ; pilot interview: https://opiniabuzau.ro/primele-declaratii-ale-pilotului-de-f-16-care-a-doborat-drona-de-la-buzau/
+Plauru and Ceatalchioi: https://stirileprotv.ro/stiri/actualitate/viata-langa-razboi-ce-spun-oamenii-din-satele-aflate-langa-granita-cu-ucraina-despre-drone-ro-alert-nici-nu-mi-trebuie.html
+Oris Sofi, Captain Ozturk: https://www.bairdmaritime.com/security/emergency-services/search-and-rescue/oris-sofi-captain-drone-strike ; https://www.turkiyetoday.com/world/missing-turkish-captain-found-dead-after-black-sea-drone-strike-3234942
+Dan blames Russia, Russia neither claims nor denies: https://www.washingtontimes.com/news/2026/dec/21/nato-deploys-anti-drone-systems-romania-russias-air-incursions/
+
+CHECK AGAIN BEFORE THE RENDER
+- Has Romania signed the radar agreement? Has it answered the SVR directly?
+- The big strike with about 70 missiles: if it has happened, that sentence must change.
+- New drones or people hurt in Romania. Tonight (29 Dec) Romanian TV was reporting new drone alerts and F-16s in the air.
+- Angela: any news after June.
+- A good TF17 comment for a real screenshot, if there is one.

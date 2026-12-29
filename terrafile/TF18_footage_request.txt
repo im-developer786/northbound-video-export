@@ -1,0 +1,70 @@
+TF18 FOOTAGE REQUEST (Terrafile only) - "Russia Named Its First NATO Targets… Romania Didn't Back Down"
+
+FOR MUSE
+- Upload to the Drive parent folder in a new subfolder "TF18". Pictures go in "TF18_PNG". Add 00_SOURCES.txt: file name, link, channel, date.
+- Best quality available (1080p or higher). Whole videos are fine; we cut them here.
+- Do not use any clip from Northbound folders.
+- No big news logo or burned-in subtitles in the middle. Small corner logos are fine, we crop them.
+- No clips from other explainer channels (maps, AI voices). Only real footage.
+- Do not show the boy's face. No dead bodies, no coffin close-ups.
+
+*** ORIGINAL SPEAKERS (the person speaks, our voice stops) - 1 to 2 s extra before and after ***
+CLIP1  Angela, the mother: "the ceiling had already come down, it was already burning". MOST IMPORTANT
+       https://www.youtube.com/watch?v=-8sOVmpOiu0  (Observator News, 3:21, the injured woman speaks)
+       also the video inside this article: https://observatornews.ro/exclusiv-observator/cum-arata-azi-blocul-din-galati-lovit-de-rusia-cu-drona-cele-2-victime-sau-mutat-definitiv-in-alt-apartament-658280.html
+CLIP2  Costel Patrichi: "They told us that we're protected by NATO… look where we are now"
+       https://www.youtube.com/watch?v=OYEjVR5d2Rs  (BBC News, 9:56)
+CLIP3  The F-16 pilot (face hidden): the alarm in the night, or "don't accept the first no"
+       https://www.youtube.com/watch?v=66fmQhZ37Rc  (Defense Romania, 2:37, with English)   also https://www.youtube.com/watch?v=OlQy7amBNjI
+CLIP4  President Nicusor Dan, 24 July: "shot down by a Romanian pilot in an F-16"
+       https://www.youtube.com/watch?v=mTuwUNrbl_E  (Euronews Romania, 0:32)
+CLIP5  A villager from Plauru or Ceatalchioi, or Mayor Tudor Cernega (October 2026)
+       https://www.youtube.com/watch?v=RcepuPLKZ74  (Euronews Romania, 3:58)
+
+*** MUST HAVE - REAL PEOPLE AND PLACES ***
+1  Galati, 29 May: the moment of the hit, the fire on the roof, firefighters, people in the street
+   https://www.youtube.com/watch?v=IrriSGvvBkY   https://www.youtube.com/watch?v=UZL4VcOc-cE   https://www.youtube.com/watch?v=yk60xGKTdmI   https://www.youtube.com/watch?v=zQU_wvf-IVk
+2  Inside Angela's burned flat, the hole in the roof, the lift shaft, the repairs (Observator, June; BBC)
+3  Residents: Laurentiu Maxim (7th floor), Gabriel Radu (9th floor)   https://www.youtube.com/watch?v=VWvJ_EZn2WE   https://www.youtube.com/watch?v=n0T-7fCmlbk
+4  Galati by the Danube, city and river from above   https://www.youtube.com/watch?v=Rtqrw6m_bMM   https://www.youtube.com/watch?v=MX4wxzE6P7Q
+5  Romina Gingasu and the new home for the family   https://www.youtube.com/watch?v=cGCFy8T2CqM
+6  Romanian F-16s: crews running, take-off, day and night (Romanian Ministry of Defence, Borcea and Fetesti)   https://www.youtube.com/watch?v=N7nkiIb17IQ
+7  Padina, Buzau, 24 July: the drone coming down, the field, the wreck   https://www.youtube.com/watch?v=5VUZu71uLN8   https://www.youtube.com/watch?v=s2mKt3vdkrI
+8  Plauru and Ceatalchioi: houses, cows, the concrete shelter, the Danube, Izmail burning on the other side   https://www.youtube.com/watch?v=2TZ51o0az3Y   https://www.youtube.com/watch?v=b31VkdtYtno
+9  The evacuation in November 2025 and the burning gas ship   https://www.youtube.com/watch?v=Nb5ChcJQC7c
+10 Oris Sofi on fire, 18 December, the rescue ship SAR Apollo, the harbour of Sulina   https://www.youtube.com/watch?v=aR8n_k-1-Y4   https://www.youtube.com/watch?v=xMPjOLM6jfo
+11 Captain Koray Ozturk: one normal photo of him, and Ordu (town and harbour)   https://www.youtube.com/watch?v=OJ08yyFnIlE   https://www.youtube.com/watch?v=TJJAgcNrMTc
+12 The radar TRL-4D LR (Hensoldt)   https://www.youtube.com/watch?v=jylL8aDFJm4   https://www.youtube.com/watch?v=kkOWKqnQAAo
+13 Romanian government meeting, Victoria Palace, Prime Minister Luca Niculescu, 28 December 2026
+14 SVR headquarters near Moscow, its director Sergey Naryshkin (2025-2026)
+15 Defence Minister Radu Miruta speaking about the drone (May-June 2026)
+16 Zelensky and Nicusor Dan together, or Zelensky, 29 December 2026
+
+GOOD TO HAVE - 2 or 3 short clips each
+17 Italian or Spanish jets of the NATO mission in Romania
+18 The Russian consulate in Constanta being closed; the Russian embassy in Bucharest
+19 A phone with a RO-ALERT message (real screen)
+20 Patriot launcher in Romania or Ukraine, interceptor launch
+21 A radar in space or satellite control room (US early warning)
+22 Bucharest in winter: streets, parliament, people
+23 Ships waiting off Sulina, the Sulina canal
+24 Russian Geran drones: launch or flight (2026)
+
+*** PNG LIST (AI-made, plain light grey background, whole object visible, no text, no logo, at least 2000 px) ***
+Base prompt: "Photorealistic [object], centred, whole object visible, soft even daylight, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp."
+p1_geran.png       dark grey delta-wing attack drone with a rear propeller, seen from directly above
+p2_f16.png         light grey F-16 fighter jet with two missiles, no national marking, seen from directly above
+p3_eurofighter.png grey Eurofighter Typhoon, no national marking, seen from directly above
+p4_radar.png       large white radar dome on a short grey steel tower, three-quarter view
+p5_tanker.png      small red and white chemical tanker ship, seen from directly above
+p6_rescue.png      small orange and white rescue ship, seen from directly above
+p7_ballistic.png   dark green ballistic missile, side view, horizontal
+p8_block.png       ten-storey Romanian apartment block from the 1980s, flat roof with a lift house, three-quarter view from slightly above, no people
+p9_door.png        plain white inner door of a flat, closed, front view
+p10_satellite.png  early-warning satellite with two solar panels, three-quarter view
+p11_phone.png      plain black smartphone, blank dark screen, seen from above
+p12_list.png       blank sheet of white paper on a dark wooden table with a black pen, seen from directly above, 16:9 landscape (for the list)
+
+THUMBNAIL (two pictures, please)
+A  A closed white door in a dark hallway, bright fire light coming from under it and around the edges. No people.
+B  A large white radar dome in a snowy field at dusk, a red target ring of light on the snow around it. No people, no text.
