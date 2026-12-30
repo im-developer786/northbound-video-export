@@ -27,7 +27,9 @@ SH=[]
 its=[x.strip() for x in TXT.replace('\n','|').split('|') if x.strip()];used={};err=[]
 for n,x in enumerate(its):
     p=x.split();r=float(p[0])
-    if len(p)==3 and p[1]=='X':SH.append([VM['clips'][p[2]][0]-.18,'X',p[2]])
+    if p[1:]==['X','stk']:
+        c0=VM['clips']['stk'][0]-.13;SH+=[[c0,'I','com3'],[c0+9.85,'I','com4'],[c0+13.75,'C','sv7',2.0]];used['sv7']=used.get('sv7',0)+1
+    elif len(p)==3 and p[1]=='X':SH.append([VM['clips'][p[2]][0]-.18,'X',p[2]])
     else:
         # a voice second that is also the seam of a clip: the shot after the clip starts after it
         t=o(r)
@@ -125,7 +127,7 @@ def fr(path,t,snap=False):
 FRS=lambda k,t,snap=False:fr(FT+k+'.mp4',t,snap)
 NIGHT=np.clip((np.arange(256)/255.)**.70*255,0,255).astype(np.uint8)
 ARC='Crimean Bridge, 20 Dec 2026 · via Telegram'
-STL={'k5':('z_k5_01',(0,.05,1.),ARC),'k5b':('z_k5_01',(.18,.15,.66),ARC),'sk':('s1_01',(0,.05,1.),'Vitalii Skakun'),'sk2':('s1_02',(.225,.04,.55),'Vitalii Skakun'),'br':('s4_04',(0,.05,1.),'Plaque to Vitalii Skakun, Berezhany'),'br2':('s4_03',(0,.05,1.),'Skakun Bridge, Prague')};IMG={}
+STL={'k5':('z_k5_01',(0,.05,1.),ARC),'k5b':('z_k5_01',(.18,.15,.66),ARC),'sk':('s1_01',(0,.05,1.),'Vitalii Skakun'),'sk2':('s1_02',(.222,.12,.55),'Vitalii Skakun'),'br':('s4_04',(0,.05,1.),'Plaque to Vitalii Skakun, Berezhany'),'br2':('s4_03',(0,.05,1.),'Skakun Bridge, Prague')};IMG={}
 XC={'khu':('khu.mov',30.,(0,0,1.),'Marat Khusnullin, 27 Dec 2026 · Current Time',0),'bro':('bro.mov',30.,(0,0,1.),'Kyiv, 29 Dec 2026 · Robert Brovdi / Unmanned Systems Forces',0),'zel':('zel.mov',30.,(0,0,1.),'Evening address, 29 Dec 2026 · President of Ukraine',0)}
 def shot(n,T):
     s=SH[n];t=T-s[0];d=s[1]-s[0];k=s[2]

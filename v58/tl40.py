@@ -7,11 +7,7 @@ TXT="""0 C dc12|1.9 C dc4|3.5 M hook|8.0 C he1|9.8 M day|15.4 C st2|18.7 M twice
 399.8 C tu1|404.4 C ky1|407.0 C is1|409.88 X zel|409.9 C tu3|412.4 M 55|421.4 I stop|428.9 C kh2|431.4 C od1|434.2 C kh3|438.2 C ky2|441.7 C ky3|444.3 C is2|446.5 C ky4|449.0 C is3|451.2 C ky5|455.2 C st3|457.8 C dc7
 460.2 M quiet|464.6 C dc3|467.3 C dc1|469.7 C pt1|472.2 C pt2|474.6 C pt5|477.0 C br5@.4|481.6 C br8|483.4 M 2301|490.3 M pont|495.0 C pt4|496.4 C pt7|498.2 C ar6@4|500.6 C sv6@4|502.6 C br1|504.2 C tm8|506.4 C bo2|508.4 C rd1|511.2 C rd3|512.4 C rd8|515.8 C ac1|517.9 C ac2|519.7 M chain|533.2 M chain2
 540.1 C st4|542.2 C st2@3.4|545.0 C ad3@1.7|547.0 C dc4@4|550.5 C he4@5|553.2 C pq1|556.2 C pq3|558.7 C mk3|560.1 C mk1|564.0 C zp1|566.4 C zp3|568.6 C zp4|571.3 C pq4|574.0 C ar4|576.8 C he11@4|578.6 M night2|583.3 M jan|587.9 C tm4@5|592.6 C is4|595.5 C tu2|598.3 C zp2|600.5 C tu1@4
-603.2 C ar6|608.0 I com1|612.0 I com2|619.6 C he3@4|621.5 C ar5@.5|623.6 C he15|626.1 C he5@4"""
+603.2 C ar6|608.0 X stk|611.4 C bo1@4|614.2 I com2|619.6 C he3@4|621.5 C ar5@.5|623.6 C he15|626.1 C he5@4"""
 SEC=[(55.2,'THE DETOUR'),(118.4,'THE FRONT DOOR'),(174.95,'THE TRAINS'),(207.4,'THE ARCH'),(245.3,'GRIFFIN’S CLAWS'),(313.4,'SEVASTOPOL'),(349.9,'FEBRUARY 2022'),(399.9,'THE LAST NIGHT'),(455.3,'48 HOURS'),(498.3,'IS IT CUT OFF?'),(574.1,'WHAT TO WATCH')]
 LAB=[(167.3,170.0,'CUT OFF OR HOLDING ON?'),(367.0,370.9,'VITALII SKAKUN, 25'),(619.7,623.5,'CUT OFF OR HOLDING ON? COMMENT BELOW')]
 
-import os
-_d=os.path.dirname(os.path.abspath(__file__))+'/../nb40/'
-if not os.path.exists(_d+'comment_izzy.png'):   # no real screenshots yet: footage and a plain label
-    TXT=TXT.replace("608.0 I com1|612.0 I com2|","608.0 C sv7@2|612.0 C bo1@4|616.0 C he9|");LAB+=[(608.3,611.4,'@stephanjungen3569'),(614.6,619.4,'@powerslaveizzy')]

@@ -1,6 +1,6 @@
 import subprocess,json,re,os
 W='/dev/shm/n/vo/';V='/dev/shm/n/src/'
-K=[(0,123.36),(V+'khu.mov',.98,6.85,'khu'),(123.36,270.22),(V+'bro.mov',.06,9.20,'bro'),(275.12,409.88),(V+'zel.mov',.95,8.82,'zel'),(409.88,627.95)]
+K=[(0,123.36),(V+'khu.mov',.98,6.85,'khu'),(123.36,270.22),(V+'bro.mov',.06,9.20,'bro'),(275.12,409.88),(V+'zel.mov',.95,8.82,'zel'),(409.88,607.95),(W+'stk.mp3',.12,18.25,'stk'),(611.35,627.95)]
 def lufs(fn,a,d):
     o=subprocess.run(['ffmpeg','-nostdin','-ss',str(a),'-t',str(d),'-i',fn,'-vn','-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr
     return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',o)[-1])

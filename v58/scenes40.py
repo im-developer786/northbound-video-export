@@ -410,7 +410,7 @@ def i_post1(t,d):   # 32.4 = 0 : 30 drones 1.1 ; steel frame 4.5 ; seriously dam
     e=eio((t-3.6)/.9);A=(1.75,540,235);B=(1.85,540,455)
     return cr(post('CLIP1_01',t,d,(1.45,540,170),lerp(A,B,e),[(1.1,488,292,780,334),(4.6,672,418,808,460),(4.9,142,460,930,502),(7.1,316,418,666,460)],1.0),SAL)
 def i_post2(t,d):   # 44.5 = 0 : wasn't being used 4.8
-    return cr(post('CLIP1_01',t,d,(1.6,520,460),(2.0,540,480),[(3.6,335,460,640,502)],3.0),SAL)
+    return cr(post('CLIP1_01',t,d,(1.6,520,460),(2.0,540,480),[(1.9,335,460,640,502)],2.0),SAL)
 def i_post3(t,d):   # 71.0
     return cr(post('CLIP1_02',t,d,(1.45,540,220),(1.75,540,270),[(1.6,142,292,880,334)]),SAL)
 MOF='Crimean Bridge information channel, 30 Dec 2026 · Telegram'
@@ -418,6 +418,11 @@ def i_closed(t,d):    # 136.2 = 0 : closed again 1.2 ; stay calm 4.1 ; no reason
     return cr(post('r5_01',t,d,(1.45,560,160),lerp((1.75,560,150),(1.75,560,330),eio((t-3.4)/.9)),[(1.2,160,126,490,166),(4.4,160,336,870,378),(4.9,160,378,790,418)]),MOF)
 def i_open(t,d):
     return cr(post('r5_02',t,d,(1.55,560,200),(1.6,560,330),[(.4,160,126,430,166),(.9,790,556,1010,592)],1.0),MOF)
+CML='Comment on our last video'
+def i_com3(t,d):   # not an accident 4.6 ; calculated 7.2, caught 8.9
+    e=eio((t-3.7)/1.0);return cr(post('CSTARKEY',t,d,(1.18,600,270),lerp((1.36,621,268),(1.62,640,352),e),[(4.6,1058,302,1166,330),(5.0,142,336,322,366),(7.1,322,336,772,366)],1.0),CML)
+def i_com4(t,d):   # three explanations 1.0 ; apology 2.8
+    return cr(post('CSTARKEY',t,d,(1.62,640,352),(1.74,640,366),[(-1,1058,302,1166,330),(-1,142,336,772,366),(.15,780,336,1172,366),(.95,142,372,772,402)],3.0),CML)
 def i_com1(t,d):return _com('comment_jungen.png',t,d)
 def i_com2(t,d):return _com('comment_izzy.png',t,d)
 def scene(n):return globals()['m_'+n] if 'm_'+n in globals() else globals()['i_'+n]

@@ -25,7 +25,7 @@ vo=np.zeros((n,2),np.float32);v=load(W+'voice.wav',1);vo[:len(v)]=v
 rms=lambda x:20*np.log10(np.sqrt((x**2).mean())+1e-9)
 sp=np.abs(vo[:,0])>.02;print('voice',rms(vo[:len(v)]),'music',rms(mus),'music under voice',rms(mus[sp]))
 g=10**((rms(vo[:len(v)])-23-rms(mus[sp]))/20);print('music gain',20*np.log10(g));mus=mus*g
-for a,b,*_ in N.VM['clips'].values():
+for a,b,*_ in [v for k,v in N.VM['clips'].items() if k!='stk']:
     i,j=int((a-.5)*SR),int((b+.5)*SR);w=np.ones(j-i,np.float32)*.4;f=SR//3;w[:f]=np.linspace(1,.4,f);w[-f:]=np.linspace(.4,1,f);mus[i:j]*=w[:,None]
 e=int(1.2*SR);mus[-e:]*=np.linspace(1,0,e)[:,None]
 mus+=vo;fx*=.55;mus+=fx;del vo,fx;np.clip(mus,-1,1,mus);mus*=32767;tot=mus.astype(np.int16);del mus;wavfile.write('/dev/shm/n/mix.wav',SR,tot);del tot
