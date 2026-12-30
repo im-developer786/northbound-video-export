@@ -1,0 +1,1656 @@
+[
+{
+"name": "he1",
+"src": "o2_02",
+"start": 146,
+"dur": 12,
+"crop": [
+0.18,
+0.145,
+0.66,
+0.66
+],
+"cap": "Henichesk, archive 2016 · Vladimir S. / genichesk.com.ua"
+},
+{
+"name": "he2",
+"src": "o2_02",
+"start": 177,
+"dur": 11,
+"crop": [
+0.05,
+0.145,
+0.66,
+0.66
+],
+"cap": "Henichesk, archive 2016 · Vladimir S. / genichesk.com.ua"
+},
+{
+"name": "he3",
+"src": "o2_02",
+"start": 190.5,
+"dur": 8,
+"crop": [
+0.15,
+0.145,
+0.66,
+0.66
+],
+"cap": "Henichesk, archive 2016 · Vladimir S. / genichesk.com.ua"
+},
+{
+"name": "he4",
+"src": "r3_03",
+"start": 46,
+"dur": 10,
+"crop": [
+0.1,
+0.11,
+0.7,
+0.7
+],
+"cap": "Old railway bridge, Henichesk, archive 2019 · Vladimir S."
+},
+{
+"name": "he5",
+"src": "r3_03",
+"start": 59.5,
+"dur": 9,
+"crop": [
+0.15,
+0.11,
+0.7,
+0.7
+],
+"cap": "Old railway bridge, Henichesk, archive 2019 · Vladimir S."
+},
+{
+"name": "he6",
+"src": "r3_03",
+"start": 77,
+"dur": 11,
+"crop": [
+0.15,
+0.11,
+0.7,
+0.7
+],
+"cap": "Old railway bridge, Henichesk, archive 2019 · Vladimir S."
+},
+{
+"name": "he7",
+"src": "r3_03",
+"start": 95,
+"dur": 8,
+"crop": [
+0.15,
+0.11,
+0.7,
+0.7
+],
+"cap": "Old railway bridge, Henichesk, archive 2019 · Vladimir S."
+},
+{
+"name": "he8",
+"src": "o2_03",
+"start": 14,
+"dur": 14,
+"crop": null,
+"cap": "Henichesk, archive 2020 · Klassnaya Rybalka"
+},
+{
+"name": "he9",
+"src": "o2_03",
+"start": 62.5,
+"dur": 5,
+"crop": null,
+"cap": "Henichesk, archive 2020 · Klassnaya Rybalka"
+},
+{
+"name": "he11",
+"src": "o2_03",
+"start": 217,
+"dur": 10,
+"crop": null,
+"cap": "Henichesk, archive 2020 · Klassnaya Rybalka"
+},
+{
+"name": "he12",
+"src": "o2_03",
+"start": 236,
+"dur": 6,
+"crop": null,
+"cap": "Henichesk, archive 2020 · Klassnaya Rybalka"
+},
+{
+"name": "he13",
+"src": "o2_01",
+"start": 0,
+"dur": 9,
+"crop": null,
+"cap": "Henichesk, archive, uploaded 2023 · GoFly"
+},
+{
+"name": "he14",
+"src": "o2_01",
+"start": 22,
+"dur": 8,
+"crop": null,
+"cap": "Henichesk, archive, uploaded 2023 · GoFly"
+},
+{
+"name": "he15",
+"src": "o2_01",
+"start": 110,
+"dur": 10,
+"crop": null,
+"cap": "Henichesk, archive, uploaded 2023 · GoFly"
+},
+{
+"name": "ar1",
+"src": "o3_02",
+"start": 5,
+"dur": 6,
+"crop": [
+0.05,
+0,
+0.95,
+0.95
+],
+"cap": "Arabat Spit, archive 2021 · Ilya Yakovenko"
+},
+{
+"name": "ar2",
+"src": "o3_02",
+"start": 11.4,
+"dur": 2.3,
+"crop": [
+0.05,
+0,
+0.95,
+0.95
+],
+"cap": "Arabat Spit, archive 2021 · Ilya Yakovenko"
+},
+{
+"name": "ar7",
+"src": "o3_02",
+"start": 14.4,
+"dur": 5,
+"crop": [
+0.05,
+0,
+0.95,
+0.95
+],
+"cap": "Arabat Spit, archive 2021 · Ilya Yakovenko"
+},
+{
+"name": "ar3",
+"src": "o3_02",
+"start": 23,
+"dur": 5,
+"crop": [
+0.05,
+0,
+0.95,
+0.95
+],
+"cap": "Arabat Spit, archive 2021 · Ilya Yakovenko"
+},
+{
+"name": "ar4",
+"src": "o3_02",
+"start": 41,
+"dur": 5.5,
+"crop": [
+0.05,
+0,
+0.95,
+0.95
+],
+"cap": "Arabat Spit, archive 2021 · Ilya Yakovenko"
+},
+{
+"name": "ar5",
+"src": "o3_02",
+"start": 52.5,
+"dur": 5,
+"crop": [
+0.05,
+0,
+0.95,
+0.95
+],
+"cap": "Arabat Spit, archive 2021 · Ilya Yakovenko"
+},
+{
+"name": "ar6",
+"src": "o3_01",
+"start": 88,
+"dur": 9,
+"crop": null,
+"cap": "Arabat Spit, archive 2016 · Dima Fly"
+},
+{
+"name": "st1",
+"src": "z_r15",
+"start": 0.2,
+"dur": 3.2,
+"crop": [
+0.2,
+0.16,
+0.8,
+0.8
+],
+"cap": "Strike on the Henichesk road bridge, 22 Dec 2026 · Defence Intelligence of Ukraine"
+},
+{
+"name": "st2",
+"src": "z_r15",
+"start": 3.6,
+"dur": 7,
+"crop": [
+0.2,
+0.16,
+0.62,
+0.62
+],
+"cap": "Strike on the Henichesk road bridge, 22 Dec 2026 · Defence Intelligence of Ukraine"
+},
+{
+"name": "st3",
+"src": "z_r15",
+"start": 11.6,
+"dur": 5.4,
+"crop": [
+0.2,
+0.16,
+0.62,
+0.62
+],
+"cap": "Strike on the Henichesk road bridge, 22 Dec 2026 · Defence Intelligence of Ukraine"
+},
+{
+"name": "st4",
+"src": "z_r15",
+"start": 17.4,
+"dur": 6,
+"crop": [
+0.2,
+0.16,
+0.62,
+0.62
+],
+"cap": "Strike on the Henichesk road bridge, 22 Dec 2026 · Defence Intelligence of Ukraine"
+},
+{
+"name": "dc1",
+"src": "o4_01",
+"start": 2.5,
+"dur": 2.6,
+"crop": [
+0.12,
+0.12,
+0.88,
+0.88
+],
+"cap": "Long-range drone crew, video published 14 Dec 2026 · Defence Intelligence of Ukraine"
+},
+{
+"name": "dc2",
+"src": "o4_01",
+"start": 5.3,
+"dur": 2.6,
+"crop": [
+0.12,
+0.12,
+0.88,
+0.88
+],
+"cap": "Long-range drone crew, video published 14 Dec 2026 · Defence Intelligence of Ukraine"
+},
+{
+"name": "dc3",
+"src": "o4_03",
+"start": 72,
+"dur": 6,
+"crop": [
+0,
+0.09,
+0.82,
+0.82
+],
+"cap": "Drone crew, Ukraine, April 2026 · Army TV"
+},
+{
+"name": "dc4",
+"src": "o4_03",
+"start": 513,
+"dur": 8,
+"crop": [
+0,
+0.12,
+0.88,
+0.88
+],
+"cap": "Drone crew, Ukraine, April 2026 · Army TV"
+},
+{
+"name": "dc5",
+"src": "o4_03",
+"start": 541,
+"dur": 6,
+"crop": [
+0.1,
+0.12,
+0.8,
+0.8
+],
+"cap": "Drone crew, Ukraine, April 2026 · Army TV"
+},
+{
+"name": "dc6",
+"src": "o4_02",
+"start": 437,
+"dur": 6,
+"crop": null,
+"cap": "Drone crew, Ukraine, October 2026 · 411 Hawks"
+},
+{
+"name": "dc7",
+"src": "o4_02",
+"start": 449,
+"dur": 5,
+"crop": null,
+"cap": "Drone crew, Ukraine, October 2026 · 411 Hawks"
+},
+{
+"name": "dc9",
+"src": "o4_02",
+"start": 388,
+"dur": 8,
+"crop": null,
+"cap": "Drone crew, Ukraine, October 2026 · 411 Hawks"
+},
+{
+"name": "dc10",
+"src": "o4_02",
+"start": 74.9,
+"dur": 2.5,
+"crop": null,
+"cap": "Drone crew, Ukraine, October 2026 · 411 Hawks"
+},
+{
+"name": "dc14",
+"src": "o4_02",
+"start": 77.5,
+"dur": 1.8,
+"crop": null,
+"cap": "Drone crew, Ukraine, October 2026 · 411 Hawks"
+},
+{
+"name": "dc11",
+"src": "o4_02",
+"start": 400,
+"dur": 8,
+"crop": null,
+"cap": "Drone crew, Ukraine, October 2026 · 411 Hawks"
+},
+{
+"name": "dc12",
+"src": "o4_04",
+"start": 0.8,
+"dur": 2.6,
+"crop": null,
+"cap": "Launch of a Bars drone, archive 2025 · Ukrinform"
+},
+{
+"name": "dc13",
+"src": "o4_04",
+"start": 7.9,
+"dur": 1.9,
+"crop": null,
+"cap": "Launch of a Bars drone, archive 2025 · Ukrinform"
+},
+{
+"name": "br1",
+"src": "r4_11",
+"start": 0,
+"dur": 2.6,
+"crop": [
+0,
+0.36,
+1,
+0.31640625
+],
+"cap": "Crimean Bridge, 27 Dec 2026 · Supernova+"
+},
+{
+"name": "br2",
+"src": "r4_12",
+"start": 0,
+"dur": 3.3,
+"crop": [
+0,
+0.4,
+1,
+0.31640625
+],
+"cap": "Crimean Bridge, 27 Dec 2026 · Supernova+"
+},
+{
+"name": "br3",
+"src": "r4_13",
+"start": 0,
+"dur": 2.8,
+"crop": [
+0,
+0.25,
+1,
+0.5625
+],
+"cap": "Crimean Bridge, 26 Dec 2026 · Supernova+"
+},
+{
+"name": "br4",
+"src": "r4_14",
+"start": 0,
+"dur": 1.2,
+"crop": [
+0,
+0.22,
+1,
+0.31640625
+],
+"cap": "Crimean Bridge, 25 Dec 2026 · Supernova+"
+},
+{
+"name": "br5",
+"src": "CLIP2_01",
+"start": 15.9,
+"dur": 5.5,
+"crop": [
+0,
+0.56,
+1,
+0.31640625
+],
+"cap": "Crimean Bridge, December 2026 · Current Time"
+},
+{
+"name": "br7",
+"src": "CLIP2_01",
+"start": 45.7,
+"dur": 3.7,
+"crop": [
+0,
+0.585,
+1,
+0.31640625
+],
+"cap": "Crimean Bridge, December 2026 · Current Time"
+},
+{
+"name": "br8",
+"src": "CLIP2_01",
+"start": 118.9,
+"dur": 1.8,
+"crop": [
+0,
+0.18,
+1,
+0.31640625
+],
+"cap": "Crimean Bridge, December 2026 · Current Time"
+},
+{
+"name": "tm1",
+"src": "r6_01",
+"start": 0.3,
+"dur": 3.4,
+"crop": [
+0,
+0.36,
+1,
+0.31640625
+],
+"cap": "Taman station, posted 29 Dec 2026 · lehabelka"
+},
+{
+"name": "tm2",
+"src": "r6_01",
+"start": 5,
+"dur": 3,
+"crop": [
+0,
+0.42,
+1,
+0.31640625
+],
+"cap": "Taman station, posted 29 Dec 2026 · lehabelka"
+},
+{
+"name": "tm3",
+"src": "r6_01",
+"start": 10.6,
+"dur": 3.6,
+"crop": [
+0,
+0.25,
+1,
+0.31640625
+],
+"cap": "Taman station, posted 29 Dec 2026 · lehabelka"
+},
+{
+"name": "tm4",
+"src": "r6_01",
+"start": 18,
+"dur": 11,
+"crop": [
+0,
+0.32,
+1,
+0.31640625
+],
+"cap": "Taman station, posted 29 Dec 2026 · lehabelka"
+},
+{
+"name": "tm5",
+"src": "r6_02",
+"start": 0,
+"dur": 4.2,
+"crop": [
+0,
+0.22,
+1,
+0.31640625
+],
+"cap": "Taman station, December 2026 · Supernova+"
+},
+{
+"name": "tm6",
+"src": "r6_02",
+"start": 10,
+"dur": 4,
+"crop": [
+0,
+0.55,
+1,
+0.31640625
+],
+"cap": "Taman station, December 2026 · Supernova+"
+},
+{
+"name": "tm7",
+"src": "r6_02",
+"start": 14.3,
+"dur": 4.4,
+"crop": [
+0,
+0.42,
+1,
+0.31640625
+],
+"cap": "Taman station, December 2026 · Supernova+"
+},
+{
+"name": "tm8",
+"src": "r6_03",
+"start": 2.2,
+"dur": 2.3,
+"crop": [
+0,
+0.2,
+1,
+0.31640625
+],
+"cap": "Kerch, 21 Dec 2026 · Crimean Wind"
+},
+{
+"name": "tm9",
+"src": "r6_03",
+"start": 8,
+"dur": 3.9,
+"crop": [
+0,
+0.36,
+1,
+0.31640625
+],
+"cap": "Kerch, 21 Dec 2026 · Crimean Wind"
+},
+{
+"name": "tm10",
+"src": "r6_04",
+"start": 6.5,
+"dur": 5,
+"crop": [
+0.08,
+0.22,
+0.8,
+0.253125
+],
+"cap": "Taman, December 2026 · shoemaker_17"
+},
+{
+"name": "bo1",
+"src": "o7_02",
+"start": 27,
+"dur": 14,
+"crop": null,
+"cap": "Kerch Strait, archive, winter 2017 · Kostya Koshchienko"
+},
+{
+"name": "bo2",
+"src": "o7_02",
+"start": 42,
+"dur": 12,
+"crop": null,
+"cap": "Kerch Strait, archive, winter 2017 · Kostya Koshchienko"
+},
+{
+"name": "pu1",
+"src": "o1_01",
+"start": 3,
+"dur": 8,
+"crop": null,
+"cap": "Opening of the Crimean Bridge, 15 May 2018 · kremlin.ru, via Nikolay Luchnikov"
+},
+{
+"name": "pu2",
+"src": "o1_01",
+"start": 76.5,
+"dur": 11,
+"crop": null,
+"cap": "Opening of the Crimean Bridge, 15 May 2018 · kremlin.ru, via Nikolay Luchnikov"
+},
+{
+"name": "tr1",
+"src": "o1_01",
+"start": 24.5,
+"dur": 8,
+"crop": null,
+"cap": "Opening of the Crimean Bridge, 15 May 2018 · kremlin.ru, via Nikolay Luchnikov"
+},
+{
+"name": "tr2",
+"src": "o1_01",
+"start": 56,
+"dur": 9,
+"crop": null,
+"cap": "Opening of the Crimean Bridge, 15 May 2018 · kremlin.ru, via Nikolay Luchnikov"
+},
+{
+"name": "tr3",
+"src": "o1_02",
+"start": 38.2,
+"dur": 4.2,
+"crop": null,
+"cap": "Opening of the Crimean Bridge, 15 May 2018 · kremlin.ru, via Nikolay Luchnikov"
+},
+{
+"name": "tr4",
+"src": "o1_02",
+"start": 59.5,
+"dur": 9,
+"crop": null,
+"cap": "Opening of the Crimean Bridge, 15 May 2018 · kremlin.ru, via Nikolay Luchnikov"
+},
+{
+"name": "tr5",
+"src": "o1_02",
+"start": 10.5,
+"dur": 6,
+"crop": null,
+"cap": "Opening of the Crimean Bridge, 15 May 2018 · kremlin.ru, via Nikolay Luchnikov"
+},
+{
+"name": "sv1",
+"src": "r7_01",
+"start": 0,
+"dur": 4,
+"crop": [
+0,
+0.3,
+1,
+0.31668749999999996
+],
+"cap": "Sevastopol, 30 Dec 2026 · Exilenova+"
+},
+{
+"name": "sv2",
+"src": "r7_01",
+"start": 4.2,
+"dur": 3.9,
+"crop": [
+0,
+0.16,
+1,
+0.31668749999999996
+],
+"cap": "Sevastopol, 30 Dec 2026 · Exilenova+"
+},
+{
+"name": "sv0",
+"src": "r7_03",
+"start": 2.6,
+"dur": 2.2,
+"crop": [
+0.02,
+0.35,
+0.86,
+0.31782374999999996
+],
+"cap": "Sevastopol, 30 Dec 2026 · Crimean Wind"
+},
+{
+"name": "sv3",
+"src": "o8_02",
+"start": 53,
+"dur": 6,
+"crop": [
+0.2,
+0.05,
+0.8,
+0.8
+],
+"cap": "Sevastopol, archive 2021 · Kara Stepan"
+},
+{
+"name": "sv4",
+"src": "o8_02",
+"start": 240,
+"dur": 10,
+"crop": null,
+"cap": "Sevastopol, archive 2021 · Kara Stepan"
+},
+{
+"name": "sv5",
+"src": "o8_02",
+"start": 264,
+"dur": 14,
+"crop": null,
+"cap": "Sevastopol, archive 2021 · Kara Stepan"
+},
+{
+"name": "sv6",
+"src": "o8_02",
+"start": 16,
+"dur": 10,
+"crop": null,
+"cap": "Sevastopol, archive 2021 · Kara Stepan"
+},
+{
+"name": "sv7",
+"src": "o8_02",
+"start": 208,
+"dur": 8,
+"crop": null,
+"cap": "Sevastopol, archive 2021 · Kara Stepan"
+},
+{
+"name": "pz1",
+"src": "r8_01",
+"start": 5,
+"dur": 6.5,
+"crop": [
+0.12,
+0.13,
+0.87,
+0.87
+],
+"cap": "Cape Chersonesus, Sevastopol, published 28 Dec 2026 · Ukrainian Navy"
+},
+{
+"name": "pz2",
+"src": "r8_01",
+"start": 12.5,
+"dur": 7,
+"crop": [
+0.12,
+0.13,
+0.87,
+0.87
+],
+"cap": "Cape Chersonesus, Sevastopol, published 28 Dec 2026 · Ukrainian Navy"
+},
+{
+"name": "pz3",
+"src": "r8_01",
+"start": 20.5,
+"dur": 7.5,
+"crop": [
+0.12,
+0.13,
+0.87,
+0.87
+],
+"cap": "Cape Chersonesus, Sevastopol, published 28 Dec 2026 · Ukrainian Navy"
+},
+{
+"name": "ad1",
+"src": "o5_01",
+"start": 3.2,
+"dur": 3.2,
+"crop": [
+0.13,
+0.1,
+0.7,
+0.7
+],
+"cap": "Sofiivka, Crimea, February 2026 · Special Operations Forces of Ukraine"
+},
+{
+"name": "ad2",
+"src": "o5_01",
+"start": 7.8,
+"dur": 4.5,
+"crop": [
+0.13,
+0.1,
+0.7,
+0.7
+],
+"cap": "Sofiivka, Crimea, February 2026 · Special Operations Forces of Ukraine"
+},
+{
+"name": "ad3",
+"src": "o5_02",
+"start": 2,
+"dur": 4.5,
+"crop": [
+0.15,
+0.14,
+0.75,
+0.75
+],
+"cap": "Near Feodosia, Crimea, 4 Apr 2026 · Unmanned Systems Forces of Ukraine"
+},
+{
+"name": "ad4",
+"src": "o5_02",
+"start": 29,
+"dur": 5,
+"crop": [
+0.15,
+0.14,
+0.75,
+0.75
+],
+"cap": "Near Feodosia, Crimea, 4 Apr 2026 · Unmanned Systems Forces of Ukraine"
+},
+{
+"name": "ad5",
+"src": "o5_04",
+"start": 15.5,
+"dur": 5,
+"crop": [
+0.13,
+0.2,
+0.74,
+0.74
+],
+"cap": "Crimea, August 2026 · Defence Intelligence of Ukraine"
+},
+{
+"name": "ad6",
+"src": "o5_04",
+"start": 30,
+"dur": 5.5,
+"crop": [
+0.13,
+0.18,
+0.72,
+0.6
+],
+"cap": "Crimea, August 2026 · Defence Intelligence of Ukraine"
+},
+{
+"name": "rd1",
+"src": "o6_01",
+"start": 0.2,
+"dur": 4.4,
+"crop": [
+0.05,
+0.05,
+0.7,
+0.7
+],
+"cap": "Highway to Crimea, October 2026 · 3rd Special Operations Regiment of Ukraine"
+},
+{
+"name": "rd2",
+"src": "o6_01",
+"start": 35.6,
+"dur": 2.6,
+"crop": [
+0.08,
+0.08,
+0.72,
+0.72
+],
+"cap": "Highway to Crimea, October 2026 · 3rd Special Operations Regiment of Ukraine"
+},
+{
+"name": "rd3",
+"src": "o6_01",
+"start": 41.6,
+"dur": 3,
+"crop": [
+0,
+0.08,
+0.7,
+0.7
+],
+"cap": "Highway to Crimea, October 2026 · 3rd Special Operations Regiment of Ukraine"
+},
+{
+"name": "rd8",
+"src": "o6_01",
+"start": 51.6,
+"dur": 3.2,
+"crop": [
+0,
+0,
+0.86,
+0.8
+],
+"cap": "Highway to Crimea, October 2026 · 3rd Special Operations Regiment of Ukraine"
+},
+{
+"name": "rd4",
+"src": "o6_02",
+"start": 25.4,
+"dur": 2.6,
+"crop": [
+0,
+0.05,
+0.88,
+0.88
+],
+"cap": "R-280 highway, July 2026 · Unmanned Systems Forces of Ukraine"
+},
+{
+"name": "rd5",
+"src": "o6_02",
+"start": 29,
+"dur": 3.6,
+"crop": [
+0.05,
+0.12,
+0.72,
+0.72
+],
+"cap": "R-280 highway, July 2026 · Unmanned Systems Forces of Ukraine"
+},
+{
+"name": "rd6",
+"src": "o6_02",
+"start": 49.2,
+"dur": 3.2,
+"crop": [
+0.1,
+0.12,
+0.75,
+0.75
+],
+"cap": "R-280 highway, July 2026 · Unmanned Systems Forces of Ukraine"
+},
+{
+"name": "rd7",
+"src": "o6_02",
+"start": 73,
+"dur": 3.2,
+"crop": [
+0.05,
+0.1,
+0.82,
+0.82
+],
+"cap": "R-280 highway, July 2026 · Unmanned Systems Forces of Ukraine"
+},
+{
+"name": "rd9",
+"src": "o6_03",
+"start": 0,
+"dur": 7.8,
+"crop": null,
+"cap": "Crimean Bridge, June 2026 · Divannyy Voin"
+},
+{
+"name": "bv1",
+"src": "CLIP3_01",
+"start": 54,
+"dur": 12,
+"crop": null,
+"cap": "Kyiv, 29 Dec 2026 · Robert Brovdi / Unmanned Systems Forces"
+},
+{
+"name": "bv2",
+"src": "CLIP3_01",
+"start": 96,
+"dur": 14,
+"crop": null,
+"cap": "Kyiv, 29 Dec 2026 · Robert Brovdi / Unmanned Systems Forces"
+},
+{
+"name": "bv4",
+"src": "CLIP3_01",
+"start": 255,
+"dur": 12,
+"crop": null,
+"cap": "Kyiv, 29 Dec 2026 · Robert Brovdi / Unmanned Systems Forces"
+},
+{
+"name": "bv3",
+"src": "CLIP3_03",
+"start": 14,
+"dur": 14,
+"crop": [
+0,
+0.08,
+0.86,
+0.86
+],
+"cap": "Kyiv, 29 Dec 2026 · Army TV"
+},
+{
+"name": "ky1",
+"src": "r9_01",
+"start": 6,
+"dur": 8,
+"crop": [
+0,
+0.18,
+1,
+0.31640625
+],
+"cap": "Kyiv metro, night of 30 Dec 2026 · dmytro_lisunov / TyKyiv"
+},
+{
+"name": "ky2",
+"src": "r9_04",
+"start": 63,
+"dur": 5,
+"crop": [
+0.06,
+0.12,
+0.68,
+0.68
+],
+"cap": "Kyiv, 30 Dec 2026 · Novyny LIVE"
+},
+{
+"name": "ky3",
+"src": "r9_04",
+"start": 98,
+"dur": 9,
+"crop": [
+0.06,
+0.12,
+0.68,
+0.68
+],
+"cap": "Kyiv, 30 Dec 2026 · Novyny LIVE"
+},
+{
+"name": "ky4",
+"src": "r9_04",
+"start": 29.5,
+"dur": 5,
+"crop": [
+0.06,
+0.12,
+0.68,
+0.68
+],
+"cap": "Kyiv, 30 Dec 2026 · Novyny LIVE"
+},
+{
+"name": "ky5",
+"src": "r9_04",
+"start": 70.5,
+"dur": 6,
+"crop": [
+0.06,
+0.12,
+0.68,
+0.68
+],
+"cap": "Kyiv, 30 Dec 2026 · Novyny LIVE"
+},
+{
+"name": "kh2",
+"src": "r9_03",
+"start": 132.5,
+"dur": 6,
+"crop": [
+0.12,
+0.08,
+0.66,
+0.66
+],
+"cap": "Kharkiv without power, 30 Dec 2026 · Suspilne"
+},
+{
+"name": "kh3",
+"src": "r9_03",
+"start": 112.6,
+"dur": 5.6,
+"crop": [
+0.14,
+0.08,
+0.66,
+0.66
+],
+"cap": "Kharkiv without power, 30 Dec 2026 · Suspilne"
+},
+{
+"name": "kh4",
+"src": "r9_03",
+"start": 103,
+"dur": 5,
+"crop": [
+0.14,
+0.08,
+0.66,
+0.66
+],
+"cap": "Kharkiv without power, 30 Dec 2026 · Suspilne"
+},
+{
+"name": "kh5",
+"src": "r9_03",
+"start": 74,
+"dur": 9,
+"crop": [
+0.2,
+0.08,
+0.66,
+0.66
+],
+"cap": "Kharkiv without power, 30 Dec 2026 · Suspilne"
+},
+{
+"name": "od1",
+"src": "r9_11",
+"start": 14.5,
+"dur": 8,
+"crop": [
+0,
+0.33,
+1,
+0.309375
+],
+"cap": "Odesa without power, night of 30 Dec 2026 · Khuevaya Odessa"
+},
+{
+"name": "tu1",
+"src": "o12_01",
+"start": 44,
+"dur": 8,
+"crop": null,
+"cap": "Tu-95 bombers, archive 2017 · Russian Defence Ministry"
+},
+{
+"name": "tu2",
+"src": "o12_01",
+"start": 61,
+"dur": 8,
+"crop": null,
+"cap": "Tu-95 bombers, archive 2017 · Russian Defence Ministry"
+},
+{
+"name": "tu3",
+"src": "o12_01",
+"start": 70,
+"dur": 6,
+"crop": null,
+"cap": "Tu-95 bombers, archive 2017 · Russian Defence Ministry"
+},
+{
+"name": "is1",
+"src": "o12_03",
+"start": 22,
+"dur": 4,
+"crop": null,
+"cap": "Iskander launch, exercise, archive 2019 · Russian Defence Ministry"
+},
+{
+"name": "is2",
+"src": "o12_03",
+"start": 34.5,
+"dur": 4,
+"crop": null,
+"cap": "Iskander launch, exercise, archive 2019 · Russian Defence Ministry"
+},
+{
+"name": "is3",
+"src": "o12_03",
+"start": 41,
+"dur": 5,
+"crop": null,
+"cap": "Iskander launch, exercise, archive 2019 · Russian Defence Ministry"
+},
+{
+"name": "is4",
+"src": "o12_03",
+"start": 2,
+"dur": 5,
+"crop": null,
+"cap": "Iskander launch, exercise, archive 2019 · Russian Defence Ministry"
+},
+{
+"name": "zp1",
+"src": "o13_01",
+"start": 0,
+"dur": 3.2,
+"crop": [
+0,
+0.16,
+1,
+0.31640625
+],
+"cap": "Zaporizhzhia, 29 Dec 2026 · Regional Military Administration"
+},
+{
+"name": "zp2",
+"src": "o13_01",
+"start": 6.4,
+"dur": 3,
+"crop": [
+0,
+0.2,
+1,
+0.31640625
+],
+"cap": "Zaporizhzhia, 29 Dec 2026 · Regional Military Administration"
+},
+{
+"name": "zp3",
+"src": "o13_02",
+"start": 0,
+"dur": 2.6,
+"crop": [
+0.1,
+0.12,
+0.82,
+0.82
+],
+"cap": "Zaporizhzhia, December 2026 · Suspilne"
+},
+{
+"name": "zp4",
+"src": "o13_02",
+"start": 74.8,
+"dur": 3.6,
+"crop": [
+0.1,
+0.12,
+0.82,
+0.82
+],
+"cap": "Zaporizhzhia, December 2026 · Suspilne"
+},
+{
+"name": "zp5",
+"src": "o13_02",
+"start": 62.6,
+"dur": 3.4,
+"crop": [
+0.1,
+0.12,
+0.82,
+0.82
+],
+"cap": "Zaporizhzhia, December 2026 · Suspilne"
+},
+{
+"name": "tw1",
+"src": "s2_02",
+"start": 98,
+"dur": 6,
+"crop": [
+0,
+0,
+1,
+0.9
+],
+"cap": "Henichesk, 24 Feb 2022 · Vladimir S."
+},
+{
+"name": "tw2",
+"src": "s2_02",
+"start": 199,
+"dur": 8,
+"crop": [
+0,
+0,
+1,
+0.9
+],
+"cap": "Henichesk, 24 Feb 2022 · Vladimir S."
+},
+{
+"name": "tw3",
+"src": "s2_02",
+"start": 238,
+"dur": 8,
+"crop": [
+0,
+0,
+1,
+0.9
+],
+"cap": "Henichesk, 24 Feb 2022 · Vladimir S."
+},
+{
+"name": "tw4",
+"src": "s2_02",
+"start": 160,
+"dur": 8,
+"crop": [
+0,
+0,
+1,
+0.9
+],
+"cap": "Henichesk, 24 Feb 2022 · Vladimir S."
+},
+{
+"name": "zz1",
+"src": "s2_03",
+"start": 11,
+"dur": 10,
+"crop": [
+0,
+0.24,
+1,
+0.421875
+],
+"cap": "Russian vehicles in Henichesk, 24 Feb 2022 · DaxUre"
+},
+{
+"name": "pq1",
+"src": "o9_01",
+"start": 5.2,
+"dur": 5.4,
+"crop": [
+0,
+0.5,
+1,
+0.3164625
+],
+"cap": "Feodosia, December 2026 · Crimean Wind"
+},
+{
+"name": "pq2",
+"src": "o9_01",
+"start": 10.8,
+"dur": 5,
+"crop": [
+0,
+0.4,
+1,
+0.3164625
+],
+"cap": "Feodosia, December 2026 · Crimean Wind"
+},
+{
+"name": "pq3",
+"src": "o9_02",
+"start": 13,
+"dur": 6,
+"crop": [
+0.1,
+0.2,
+0.86,
+0.7
+],
+"cap": "Petrol station, Crimea, December 2026 · dmitrykuznetsoff"
+},
+{
+"name": "pq4",
+"src": "o9_02",
+"start": 74,
+"dur": 6,
+"crop": [
+0.1,
+0.22,
+0.86,
+0.7
+],
+"cap": "Petrol station, Crimea, December 2026 · dmitrykuznetsoff"
+},
+{
+"name": "gn1",
+"src": "o10_01",
+"start": 7.4,
+"dur": 2.6,
+"crop": [
+0,
+0.42,
+1,
+0.31640625
+],
+"cap": "Sevastopol, December 2026 · larisa_in_crimea"
+},
+{
+"name": "gn2",
+"src": "o10_01",
+"start": 18.6,
+"dur": 2.6,
+"crop": [
+0,
+0.42,
+1,
+0.31640625
+],
+"cap": "Sevastopol, December 2026 · larisa_in_crimea"
+},
+{
+"name": "mk1",
+"src": "o11_01",
+"start": 3,
+"dur": 7,
+"crop": [
+0,
+0.42,
+1,
+0.31640625
+],
+"cap": "Simferopol, 27 Dec 2026 · harebina_life"
+},
+{
+"name": "mk3",
+"src": "o11_02",
+"start": 18.5,
+"dur": 5,
+"crop": [
+0,
+0.18,
+1,
+0.31640625
+],
+"cap": "Market in Simferopol, December 2026 · yuliya.more"
+},
+{
+"name": "mk2",
+"src": "o11_02",
+"start": 6.5,
+"dur": 5,
+"crop": [
+0,
+0.2,
+1,
+0.31640625
+],
+"cap": "Market in Simferopol, December 2026 · yuliya.more"
+},
+{
+"name": "pt1",
+"src": "o14_01",
+"start": 8,
+"dur": 6,
+"crop": [
+0,
+0.12,
+0.88,
+0.88
+],
+"cap": "Pontoon bridge exercise, Volga, archive 2020 · Russian Defence Ministry"
+},
+{
+"name": "pt2",
+"src": "o14_01",
+"start": 22.5,
+"dur": 5.5,
+"crop": [
+0,
+0.12,
+0.88,
+0.88
+],
+"cap": "Pontoon bridge exercise, Volga, archive 2020 · Russian Defence Ministry"
+},
+{
+"name": "pt3",
+"src": "o14_01",
+"start": 47.5,
+"dur": 5,
+"crop": [
+0,
+0.12,
+0.88,
+0.88
+],
+"cap": "Pontoon bridge exercise, Volga, archive 2020 · Russian Defence Ministry"
+},
+{
+"name": "pt6",
+"src": "o14_01",
+"start": 60,
+"dur": 5,
+"crop": [
+0,
+0.12,
+0.88,
+0.88
+],
+"cap": "Pontoon bridge exercise, Volga, archive 2020 · Russian Defence Ministry"
+},
+{
+"name": "pt4",
+"src": "o14_02",
+"start": 39.4,
+"dur": 1.8,
+"crop": [
+0,
+0.14,
+0.85,
+0.85
+],
+"cap": "Pontoon bridge training, archive 2025 · Russian Defence Ministry"
+},
+{
+"name": "pt7",
+"src": "o14_02",
+"start": 41.3,
+"dur": 4,
+"crop": [
+0,
+0.14,
+0.85,
+0.8
+],
+"cap": "Pontoon bridge training, archive 2025 · Russian Defence Ministry"
+},
+{
+"name": "pt5",
+"src": "o14_02",
+"start": 31.5,
+"dur": 6,
+"crop": [
+0,
+0.14,
+0.85,
+0.8
+],
+"cap": "Pontoon bridge training, archive 2025 · Russian Defence Ministry"
+},
+{
+"name": "pw1",
+"src": "r12_01",
+"start": 26,
+"dur": 7,
+"crop": [
+0.02,
+0.16,
+0.8,
+0.8
+],
+"cap": "Gomel, Belarus, 30 Dec 2026 · BelTA"
+},
+{
+"name": "sh1",
+"src": "z_r2_01",
+"start": 0,
+"dur": 8,
+"crop": [
+0,
+0.24,
+1,
+0.31640625
+],
+"cap": "GMA Sultan near Romania, 18 Dec 2026 · Maritime.bg"
+},
+{
+"name": "sh2",
+"src": "z_r2_02",
+"start": 2.4,
+"dur": 8,
+"crop": [
+0,
+0.34,
+1,
+0.31640625
+],
+"cap": "Oris Sofi near Romania, 18 Dec 2026 · Maritime.bg"
+},
+{
+"name": "ac1",
+"src": "z_r5_01",
+"start": 4.2,
+"dur": 5.4,
+"crop": [
+0.0,
+0.1,
+1,
+0.8
+],
+"cap": "Crimean Bridge, 17 Nov 2026 · Crimean Wind"
+},
+{
+"name": "ac2",
+"src": "z_r4_03",
+"start": 29.5,
+"dur": 4.2,
+"crop": [
+0.12,
+0.05,
+0.86,
+0.86
+],
+"cap": "Crimean Bridge, 18 Nov 2026 · Exilenova+"
+},
+{
+"name": "fl1",
+"src": "z_r5_11",
+"start": 12.6,
+"dur": 7,
+"crop": null,
+"cap": "Crimean Bridge, 20 Dec 2026 · Fire Point"
+}
+]
