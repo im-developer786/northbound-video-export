@@ -1,0 +1,59 @@
+TERRAFILE 19 - UPLOAD TEXT
+
+TITLE
+(1) MY JUDGMENT:  Elon Musk's Company Slowed Starlink… And Ukraine's Drones Fell From The Sky
+    Thumbnail text: THE DRONES WENT DARK IN THE AIR
+(2) DATA / LESSONS (recommended):  Russia Warned Elon Musk… Then Ukraine's Drones Went Dark
+    Thumbnail text: RUSSIA THREATENED MUSK'S SATELLITES
+
+"Altered or synthetic content" = YES (satellites, drones, terminals and debris on the maps are illustrations)
+
+DESCRIPTION
+On October 14, Ukraine's fastest drones suddenly lost their connection in the air. A few weeks earlier, two former Russian officials say, Moscow had warned Elon Musk: if Ukraine keeps using your satellites, they are legitimate targets.
+
+On that same day, in the city of Lutsk, a man called Serhii phoned his wife Maria. She didn't answer. In this video we follow their story, and one simple question: who put a speed limit on Ukraine's drones, and why?
+
+What is not proven: the Kremlin denies any pressure on Musk, SpaceX says its reason was a contract, and nobody has shown that the limit caused the deaths in Lutsk.
+
+Should a country at war depend on one man's satellites? Yes, or no? Tell me in the comments.
+
+Chapters
+0:00 The warning
+0:31 The phone call
+1:41 The speed limit
+2:59 The hunters
+4:09 Did it kill Maria?
+4:55 Who did it?
+6:02 The switch
+7:01 The warning, again
+8:32 Fair game
+10:51 November
+11:48 The answer
+14:21 What to watch
+15:37 Lutsk
+
+Sources
+The warning (Wall Street Journal report): https://meduza.io/en/news/2026/12/30/kremlin-warned-elon-musk-that-russia-could-target-starlink-satellites-over-ukrainian-strikes-wsj-reports
+The warning and the denial: https://thenextweb.com/news/kremlin-starlink-warning-elon-musk-satellites-target-wsj
+Maria, Serhii and Olena (PBS News Hour): https://www.pbs.org/newshour/show/inside-a-ukrainian-city-hit-by-russian-drones-during-the-starlink-disruption
+The victims in Lutsk (Suspilne): https://suspilne.media/lutsk/1429437-patero-volinan-i-zitelka-ternopilsini-imena-zertv-ataki-bpla-na-luck-14-zovtna/
+2,000 Bars interceptors: https://militarnyi.com/en/news/zelensky-starshield-restrictions-disrupted-the-operation-of-bars-interceptor-drones/
+Nine of ten, six of ten: https://www.aljazeera.com/news/2026/11/16/why-starshield-limits-are-hurting-ukraine-against-jet-powered-drones
+Musk, October 24 and 25: https://www.yahoo.com/news/world/articles/musk-says-spacex-restricted-ukraines-081529420.html
+Putin on Musk: https://www.cnbc.com/2026/10/29/putin-elon-musk-starlink-ukraine.html
+SpaceX, December 23: https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/
+Medvedev: https://www.marketscreener.com/news/russia-warns-us-against-measures-targeting-rassvet-satellite-network-ce785ddbdc8ff521
+Brovdi: https://en.lb.ua/news/2026/12/30/56854_drone_forces_commander_could.html
+
+Footage
+PBS News Hour; State Emergency Service of Ukraine (Volyn); AP; NBC News; White House; NATO; Kremlin; World Economic Forum; Baron Capital; SpaceX; Forbes; ESA / Thomas Pesquet; NASA; Hugh Lewis; Numerica; Space.com; Bureau 1440; US Senate; Architect of the Capitol; US Department of Defense; 1021st, 710th and 106th Brigades and 411th Regiment, Ukraine; General Staff and Land Forces of Ukraine; Office of the President of Ukraine; Security Service of Ukraine; UNITED24; Bogdan Szeremeta; Mekhanizator; Igor Levenok; Odesa Stories; Exilenova; United Russia; KP; CF1959; Jan Szymanek; RostyLife. Archive clips are marked on screen.
+Maps: Sentinel-2 cloudless 2016 by EOX, contains modified Copernicus data; Natural Earth. The front line, routes and launcher positions are approximate. Satellite, drone and terminal images on the maps are illustrations.
+
+HASHTAGS
+#Starlink #Ukraine #ElonMusk
+
+TAGS
+starlink ukraine, elon musk russia, starlink speed limit, kremlin warned musk, starshield, starlink satellites target, ukraine drones starlink, bars interceptor, lutsk, spacex ukraine, putin musk genius, zelensky starlink, russia starlink threat, terrafile
+
+PINNED COMMENT
+Should a country at war depend on one man's satellites? Yes, or no? One word is enough. I read them all.
