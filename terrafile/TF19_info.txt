@@ -1,0 +1,77 @@
+TF19 - TITLES, THUMBNAIL, PRONUNCIATION, SOURCES
+(Terrafile only. Northbound must not use this topic.)
+
+TITLE (pick one)
+(1) MY JUDGMENT:  Elon Musk's Company Slowed Starlink… And Ukraine's Drones Fell From The Sky
+    Thumbnail text: THE DRONES WENT DARK IN THE AIR
+(2) DATA / LESSONS ("Russia warned… then", recommended):  Russia Warned Elon Musk… Then Ukraine's Drones Went Dark
+    Thumbnail text: RUSSIA THREATENED MUSK'S SATELLITES
+Thumbnail picture idea: Starlink satellites over a dark Ukraine, one drone falling. Text centred in the bar, last word away from the time box.
+
+LENGTH: about 15,000 characters, about 2,660 words, about 17 to 18 minutes with the original speakers
+
+WHAT IS DIFFERENT FROM TF18
+- No "but first". The warning, the dark drones and Moscow's denial come first, then straight to Serhii's phone call.
+- Only one family until the store is hit. No other names before that.
+- Question and subscribe line come right after the reveal "one changed number", the story goes on at once.
+- The clear answer to "who did it" comes only at about 12:10.
+
+ORDER (estimate, without the speaker clips)
+0:00 the warning, 14 October, the phone call  |  0:35 Maria  |  1:15 the store  |  1:50 the drones lose the link  |  2:49 question, subscribe line  |  3:12 jet drones, Bars
+4:15 did the limit kill Maria?  |  5:02 who did it?  |  6:18 January: Musk helped Ukraine  |  7:01 what changed, the warning  |  8:00 Medvedev, Trump, "gone too far"
+8:56 the limit is lifted, Musk explains  |  9:57 can satellites be shot down?  |  10:54 Putin: "a genius"  |  11:14 November  |  12:10 SpaceX: it was us
+13:56 putting it together  |  14:51 what to watch  |  15:49 viewer comment  |  16:12 Lutsk, the flowers, question
+
+PRONUNCIATION (test in ElevenLabs first; the script has the real spellings)
+Maria Matviiuk        mah-REE-ah maht-vee-YOOK
+Serhii                sehr-HEE
+Olena                 oh-LEH-nah
+Lutsk                 LOOTSK
+Starshield            STAR-shield
+Bars                  BARSS (like "bar" + s)
+Volodymyr Zelensky    voh-loh-DIH-mir zeh-LEN-skee
+Mykhailo Fedorov      mih-KHAI-loh FEH-doh-rov
+Mykhailo Drapatyi     mih-KHAI-loh drah-PAH-tih
+Kharkiv               KHAR-kiv
+Dmitry Peskov         DMEE-tree pes-KOFF
+Dmitry Medvedev       DMEE-tree med-VYEH-def
+Koriukivka            koh-ryoo-KIV-kah
+Robert Brovdi         ROH-bert BROHV-dee
+Rassvet               rahs-SVYET
+Blumenthal            BLOO-men-thahl
+X (the website)       say "ex"
+
+SAY IT THIS WAY (safe and true)
+- The warning rests on two former officials without names (WSJ). The Kremlin denies it. Nobody in the report says the warning caused the limit. Keep these lines.
+- Nobody has proved that the limit led to the deaths in Lutsk. The script says so at 4:15. Do not cut that part.
+- 24 October: Musk already said that SpaceX closed a loophole on normal Starlink, and that Starshield was not his decision. 23 December: SpaceX confirmed the limit on all Starlink connections in Ukraine, the Air Force lines too. So never write "Musk denied everything".
+- Maria's job: PBS says she worked in the store. Local media say she was a social worker at her old school (Prylutske gymnasium no. 29). The script gives both, each with its source.
+- "Debris" of the drone hit the store (governor). PBS says a jet Shahed hit it.
+- The speed: Ukraine says about 161 km/h (100 mph), SpaceX says 80 mph (129 km/h). Some units reported less.
+- Nine of ten and six of ten: Air Force spokesman, September, before the limit.
+- "Glass of blood" is Olena's picture, not ours. Trump's denial comes right after it.
+- "It was us" is our short version, not a quote.
+- The names Maria (witness, works in the store) and Maria Matviiuk are two different women.
+
+VIEWER COMMENT (real screenshot, TF18): @georgebrown7373, "It does not matter what radar Romania or Poland has…"
+
+SOURCES
+The warning (WSJ, 29 December, copies): https://thenextweb.com/news/kremlin-starlink-warning-elon-musk-satellites-target-wsj ; https://meduza.io/en/news/2026/12/30/kremlin-warned-elon-musk-that-russia-could-target-starlink-satellites-over-ukrainian-strikes-wsj-reports ; https://khanlist.com/story/how-elon-musk-became-a-one-man-superpower-in-the-ukraine-war-13b442ac
+Maria, Serhii, Olena: https://www.pbs.org/newshour/show/inside-a-ukrainian-city-hit-by-russian-drones-during-the-starlink-disruption ; https://suspilne.media/lutsk/1429437-patero-volinan-i-zitelka-ternopilsini-imena-zertv-ataki-bpla-na-luck-14-zovtna/ ; https://volynua.com/posts/vmila-znayti-potribni-slova-dlya-kozhnogo-povidomili-imya-shostoi-zagibloi-vnaslidok-udaru-rf-po-lutsku
+Witnesses, napkins, day of mourning: https://vsn.ua/news/oskolki-letili-nad-golovami-svidki-rozpovili-pro-ataku-rf-na-lutsk-90263
+Night of 13-14 October, Fedorov, Trump, Rubio, Hegseth, January: https://www.themanifestarchive.com/starshield-speed-limit-ukraine/ ; https://euromaidanpress.com/2026/11/27/starshield-is-back-over-ukrainian-held-land-but-interceptors-still-cant-catch-jet-shaheds-over-occupied-land-zelenskyy-says/
+2,000 Bars, "various reasons": https://militarnyi.com/en/news/zelensky-starshield-restrictions-disrupted-the-operation-of-bars-interceptor-drones/ ; https://en.interfax.com.ua/news/general/1227158.html ; https://kyivindependent.com/zelensky-pushes-back-against-musk-says-ukraine-uses-starshield-to-defend-itself/
+90 and 60 percent, Koriukivka, Odesa: https://www.aljazeera.com/news/2026/11/16/why-starshield-limits-are-hurting-ukraine-against-jet-powered-drones
+Musk, 24 and 25 October: https://www.yahoo.com/news/world/articles/musk-says-spacex-restricted-ukraines-081529420.html ; https://teslanorth.com/2026/10/24/starlink-ukraine-offensive-drones-loophole/
+Medvedev, 4 October: https://www.marketscreener.com/news/russia-warns-us-against-measures-targeting-rassvet-satellite-network-ce785ddbdc8ff521
+Putin, 28 October, 11,000 satellites: https://www.cnbc.com/2026/10/29/putin-elon-musk-starlink-ukraine.html ; https://qz.com/putin-close-contact-musk-russia-starlink-rival-102926
+2021 test and the pellets: https://news.yahoo.com/elon-musk-says-starlink-satellites-195708886.html ; https://www.milwaukeeindependent.com/newswire/russia-target-starlink-anti-satellite-weapons-trigger-catastrophic-global-chaos/
+SpaceX statement, 23 December: https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/ ; https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use ; https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits
+Brovdi: https://en.lb.ua/news/2026/12/30/56854_drone_forces_commander_could.html
+
+CHECK AGAIN BEFORE THE RENDER
+- Has Musk or SpaceX answered the WSJ report? Has the Kremlin added anything?
+- Has the limit changed again? Is the Space Data Network running?
+- The hearing on 9 February and who chairs it. Congress starts in early January.
+- The truce: if a real ceasefire starts, check the "what to watch" part.
+- The six drones on 19 October (one source): look for a second source.

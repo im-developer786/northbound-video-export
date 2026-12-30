@@ -1,0 +1,203 @@
+At the end of last summer, Elon Musk got a warning from Moscow. If Ukraine keeps using your satellites to hit our soldiers, then those satellites are legitimate targets.
+
+That's what two former Russian officials told the Wall Street Journal this week.
+
+And a few weeks after that warning, on October fourteenth, Ukraine's fastest drones suddenly went dark in the air. No warning, no explanation, and it took more than two months to get a clear answer about who did it.
+
+Moscow says it never put pressure on anybody.
+
+And on that same day, October fourteenth, around noon, a man called Serhii picked up his phone, and called his wife. She didn't answer.
+
+Her name was Maria Matviiuk. She was thirty-five, and they lived in Lutsk, in the west of Ukraine. If you've never heard of Lutsk, that's the point. It's about eighty kilometres from Poland. The front line is on the other side of the country.
+
+At her old school there, people remember Maria as the social worker who always noticed when a child was having a bad day. And according to the American broadcaster PBS, she worked in a store that sold European food and goods.
+
+That morning, her mother says, Maria had thought about calling in sick.
+
+She went to work.
+
+At about a quarter to twelve, the debris of a Russian jet drone came down on the store. The fire went through the whole building. People who worked there carried the wounded out, and wiped the blood away with paper napkins, because that's what they had.
+
+Somebody told Serhii that there had been an explosion. So he called. And he called again.
+
+Six people died there. Maria was one of them.
+
+Now, a few hours earlier, hundreds of kilometres away, something strange had started to happen.
+
+It was still dark, near the southern front. Ukrainian crews were sending up their attack drones, the way they do every night. The drones climbed, they got faster, and then the connection was gone. Ten seconds. Twenty seconds. Then it came back. Then it was gone again. Some units simply cancelled their missions.
+
+By the morning, there was a pattern. If the drone flew slowly, everything was fine. But if it went faster than about a hundred and sixty kilometres an hour, the satellite link was cut. Somebody, somewhere, had put a speed limit on Ukraine's drones.
+
+And nobody had told Ukraine.
+
+Think about what that means. You can have the best drone in the world. And one changed number, on a computer in another country, turns it into a falling piece of plastic.
+
+So here's my question for you. Should a country at war depend on one man's satellites? Just write yes, or no. And if you like stories that start with one person, subscribe, there's a new one here every few days.
+
+Because that speed limit hit one kind of drone harder than all the others. And it was the kind that protects people like Maria.
+
+You probably know the old Russian attack drones. They have a propeller, and people say they sound like a moped. Ukraine has become very good at stopping those. More than nine out of ten.
+
+But the new ones have a jet engine. They're much faster. And in September, before any of this happened, Ukraine's air force said it was stopping only about six out of ten.
+
+To catch a jet drone, you need a very fast drone of your own. And that one has to stay connected, all the way, at full speed.
+
+Ukraine had just found one that worked. It's called Bars. A European country had paid for two thousand of them. They tested it, and it brought down a Russian drone. President Volodymyr Zelensky said everybody was very happy.
+
+And then, he said, Starshield stopped working.
+
+Starshield is the military side of Starlink. Same company, same owner. And with that speed limit, two thousand interceptors were stuck on the ground.
+
+So, did the speed limit kill Maria?
+
+I have to be honest with you. Nobody has proved that. We don't know if one of those interceptors would have been anywhere near Lutsk that day. Zelensky himself says that civilians died while the service was limited, but for various reasons.
+
+But put yourself in Serhii's place. When a reporter asked him about it, he said yes, they'd heard that the access had been cut off.
+
+And Maria's mother, Olena, said that she wanted to draw a picture. Putin and Trump, sitting together, each with a glass in his hand. And in the glass, she said, was Ukrainian blood.
+
+That's a mother talking, two weeks after she lost her daughter. Trump says he had nothing to do with it.
+
+So who did?
+
+That should be an easy question. It wasn't.
+
+On the very first day, a Ukrainian politician, Mykhailo Fedorov, wrote about it on X. Remember that name. And Elon Musk answered him. Starshield, he said, belongs to the American government. The limits are decided by the military, and in the end, by the president.
+
+So, Trump.
+
+The next day, the news agency Reuters reported something similar. Three officials said that the order came from inside the White House. But another senior official said the president never asked for that.
+
+Then Trump was asked. It wasn't me, he said, and I don't think it was Elon.
+
+His secretary of state said that nobody ordered it. It sort of happened.
+
+And the defence secretary said the Pentagon hadn't pulled anything back. Starlink can make decisions like that by itself.
+
+So the company pointed at the government. The government pointed at the company. And in the middle, there were soldiers with drones that fell out of the sky.
+
+On October nineteenth, one Ukrainian unit sent six drones towards a Russian warehouse. Four of them reached the area. Only one hit it.
+
+And this is where the story gets complicated. Because at the beginning of twenty twenty-six, Elon Musk was the man who helped Ukraine.
+
+In January, Russia was putting Starlink terminals on its own drones. After an attack on a passenger train near Kharkiv, Ukraine's new defence minister wrote a message to Musk. It was the same man, Mykhailo Fedorov. And Musk called him back on video, straight away.
+
+Within days, there was a speed limit. And that time, it was the Russian drones that lost their connection. Kyiv said thank you, in public.
+
+So the switch had been used before. It had just been pointed the other way.
+
+What changed?
+
+In July, at the NATO summit in Ankara, Zelensky had an idea. Let us use the satellites over Russia itself, he said, and we'll destroy the launchers before they can fire at our cities. Trump liked it. Musk seemed open to it. And then, he changed his mind.
+
+And that brings us back to the warning.
+
+According to the Journal, it was late summer when senior Kremlin officials talked to Musk. They told him that the Ukrainian strikes were hurting civilians. And they told him what would happen if it went on.
+
+The Kremlin's spokesman, Dmitry Peskov, says this isn't true. There were never any attempts from the Russian side, he said. And Musk himself, he added, calls Starlink a peaceful project.
+
+So we have two former officials without names on one side, and an official denial on the other.
+
+But some of it was said in public.
+
+On October fourth, ten days before the drones went dark, the former Russian president, Dmitry Medvedev, wrote about Starlink. He was angry about something else, because Ukraine wanted sanctions on Russia's own satellite network. If anybody blocks our satellites, he wrote, then yours will fall down, like the decorations from a dried-up Christmas tree.
+
+Six days later, Trump said that Zelensky had better stop hitting Russian oil refineries. Diesel in America had just reached a record price. And Musk answered with five words. Zelensky has gone too far.
+
+And four days after that, somebody changed the number.
+
+I know how that looks when you put it in a row. But the Journal, with all its sources, doesn't have one person who says that the threat was the reason. That matters. And I'll tell you the company's reason in a moment.
+
+First, look at what happened when the limit was lifted.
+
+On October twenty-fourth, after ten days, Ukraine said the connection was back. Its drones could fly at more than four hundred kilometres an hour again. The Journal says that Trump had asked Musk to do it. Trump says they never talked about it.
+
+And that same day, Musk admitted a part of it. His company had closed a loophole, he said. Ukraine was using normal, civilian Starlink for attacks, to kill people, and that was never allowed. But the military service, Starshield? That, he said, wasn't him.
+
+Zelensky's answer was short. We use it on our own land. They came here to kill.
+
+Then Musk explained what he was afraid of. If Starlink is used for attacks, he wrote, it becomes fair game. If somebody destroys Starlink satellites, the pieces hit other satellites. And those pieces hit the next ones. He called it a domino effect.
+
+And that fear isn't crazy.
+
+In twenty twenty-one, Russia fired a missile at one of its own old satellites, in a test. The cloud of broken metal was so big that Starlink satellites had to move out of the way.
+
+That was one satellite. Starlink now has more than eleven thousand.
+
+You can't shoot down eleven thousand satellites with missiles, one after another. But a year ago, the Associated Press reported that two NATO intelligence services suspect Russia is working on something else. A weapon that would fill that part of space with hundreds of thousands of tiny metal balls.
+
+Some experts doubt that it could work. Because it wouldn't only hit Starlink. It would hit everybody up there, and that includes China. And it includes Russia.
+
+So Musk has something up there that's very expensive, and very hard to defend. And Moscow knows it.
+
+A few days after that, on October twenty-eighth, Vladimir Putin talked about him at a summit in Moscow. Elon Musk is a genius, he said. Truly a genius. And he said that Russia was in close contact with him about satellites.
+
+If you're Serhii, sitting in Lutsk, how does that sentence sound?
+
+And then, in November, it happened again.
+
+On November tenth, the limit came back. This time only over the land that Russia occupies. Zelensky said it in public two days later. And the company answered that there had been no change.
+
+It may sound like a small thing. It's only over occupied land, so why should that matter to a city in the west?
+
+Because many of the drones come from that direction. If you can catch them early, they never get to the cities. And if you can't, you have to wait until they're over your own houses.
+
+That weekend, two people were killed in the north, in Koriukivka. In Odesa, a drone hit an energy site, and forty-one thousand homes went dark.
+
+Ukraine's top commander, Mykhailo Drapatyi, says that sometimes his soldiers now need two or three times as many drones for one single target.
+
+And then came December twenty-third. Two days before Christmas, SpaceX put out a statement. And there it was. All of it, the military service too.
+
+It was us.
+
+SpaceX had set the limit itself. Eighty miles an hour, that's a hundred and twenty-nine kilometres an hour.
+
+And do you know where that number comes from? It's the highest speed limit on Ukraine's roads. They took it from the motorway.
+
+So here's the company's reason. The American Air Force pays for about three and a half thousand of these connections. And the contract, SpaceX says, is for land and sea. For trucks, and for boats. Not for drones. In October, it learned that they were being used for drone warfare. So it put a limit on them.
+
+And it says that it took the limit away again over Ukrainian land, quickly and voluntarily, to protect civilians, even though no contract told it to. Over the occupied land, it stays.
+
+The Air Force secretary agrees on one point. SpaceX, he wrote, kept to the terms of the contract.
+
+But Ukraine's embassy in Washington tells it differently. They understood that slower drones were allowed. And if there was a problem, nobody ever warned them. And Ukrainian officials told the Journal that the Pentagon always knew about the drones.
+
+The contract hasn't been published. So you and I can't check who's right.
+
+But there's one thing we can check. In October, Musk said that for the military service, the president decides. In December, his own company said that it had set the limit. And the statement doesn't explain the difference.
+
+So let's put it together.
+
+There was a threat, if the Journal is right. There was a contract, if SpaceX is right. There was a president who was angry about refineries. And there were ten days when Ukraine's fastest drones couldn't do their job.
+
+Which of those was the real reason? Today, nobody outside a very small group of people knows. And that's really the problem. When a government changes the rules of a war, you can ask it questions. You can vote it out. Who do you ask here?
+
+Some people in Washington want to try. A Democratic senator, Richard Blumenthal, is already investigating. And with the new Congress in January, his party is in control. And Musk is expected at a hearing in the House on February ninth. It's about artificial intelligence, but I don't think that will be the only question.
+
+So, what should you watch now?
+
+First, the new network. The Pentagon wants to move Ukraine to a satellite system that the American government owns. SpaceX says that it'll be ready in Ukraine in the coming weeks. The Journal says it won't be fully working before the autumn of twenty twenty-seven. That's a big difference, if you're waiting under a drone.
+
+Second, Russia. It's building its own Starlink. It's called Rassvet, that means dawn. It's still small. But when it works, no company in America can switch it off.
+
+And third, Ukraine. The commander of its drone forces, Robert Brovdi, says that if he had this connection two hundred kilometres inside Russia, he could destroy seventy or eighty missile launchers within weeks. He also says there's an alternative system. He won't say what it is.
+
+I hope for his soldiers that it's a good one.
+
+By the way, last time I asked you about a radar in Romania, and whether you'd want one near your home. George Brown wrote that it doesn't matter what radar Romania or Poland has. In a real war, a nuclear weapon would be there in minutes. That's a hard answer, George. But I think a lot of people there are thinking the same thing at night.
+
+And Lutsk?
+
+The day after the attack was a day of mourning. When PBS came, two weeks later, the store was still standing there, black and empty, completely burned out.
+
+They say it was a speed limit. They say it was a contract. They say that it sort of happened.
+
+But when the reporters asked Serhii about his wife, he talked about flowers. Maria loved them. She'd planted some, together with her mother.
+
+I don't know what kind they were. But if any of them were meant for the spring, they're under the ground right now. And in a few months, they'll come up.
+
+So I'll ask you one more time. Should a country at war depend on one man's satellites? Yes, or no? I'll read what you write.
+
+And if you want to see what Romania did when Russia put it on a list of targets, that story is already on this channel.
+
+Thank you for staying until the end. This is Terrafile.
