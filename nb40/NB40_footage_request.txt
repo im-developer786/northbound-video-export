@@ -1,0 +1,92 @@
+NB40 - FOOTAGE FILE
+Script: Ukraine hits Russia's back door to Crimea one day before the New Year truce (29-30 December 2026)
+Video length: ~12 min
+Drive folder name: NB40 (keep it "Anyone with the link")
+
+RULES
+- REAL FOOTAGE FIRST. The first 4 minutes need a new real clip about every 20 seconds.
+- No logos, burned-in subtitles, ads or watermarks if a clean version exists. Find the original uploader.
+- DIFFERENT shots please, not many cuts of the same place.
+- No AI maps, no AI satellite images, no AI video. AI is ONLY for the PNG list and the thumbnail.
+- Nothing from the TerraFile folders. No repeats from NB35 (Crimea bridge), NB38 or NB39: find other shots of the bridge.
+- Henichesk and Sevastopol: ONLY video really from the date below. If you are not sure, write NOT SURE.
+- Add a small txt: file name -> post link + date. Mark ARCHIVE clips with the year.
+
+----------------------------------------
+ORIGINAL-AUDIO CLIPS (the person speaks)
+Clean clip WITH original sound, 1-2 s extra before and after. I add the English subtitle.
+----------------------------------------
+CLIP1  Vladimir Saldo, 29-30 Dec 2026 - the attack on Henichesk, the railway bridge, crossing only in daylight (his Telegram). If there is only text, send a clean screenshot of the post
+CLIP2  Marat Khusnullin, 25-27 Dec 2026 - the Crimean Bridge is open for cars again
+CLIP3  Robert Brovdi (Madyar), press conference in Kyiv, 29 Dec 2026 - in 2027 success means reducing Russia's military use of Crimea to nothing. MOST IMPORTANT
+CLIP4  Volodymyr Zelensky, 29-30 Dec 2026 - the missiles before the truce (his official channel)
+
+----------------------------------------
+REAL EXACT-MOMENT FOOTAGE (most important)
+----------------------------------------
+r1  Henichesk, evening of 29 Dec 2026: drones, explosions, the railway bridge, damage - as many as you can. MOST IMPORTANT, it opens the video
+r2  Henichesk road bridge, 22 Dec 2026: strike video from Ukraine's military intelligence (HUR), damage, people crossing after it - 3 clips
+r3  Arabat Spit and Henichesk: cars crossing, temporary crossing, checkpoint, December 2026 - 3 clips
+r4  Crimean Bridge since 25 Dec 2026: cars driving on the railway part, slow line, queue, driver's phone video - 5 clips
+r5  Screenshots of the bridge channel: "traffic temporarily closed", 28 Dec (about 00:19) and 30 Dec (about 01:49) - large and clean, with the time
+r6  Taman station, 21-30 Dec 2026: crowded passengers, trains, buses, boats to Kerch - 4 clips
+r7  Sevastopol, early on 30 Dec 2026: big fire near Striletska Bay, air defense firing, phone video with sound - 4 clips
+r8  Pantsir hit at Cape Chersonesus, Ukrainian Navy video, published 28 Dec 2026 - 1-2 clips
+r9  Kyiv, Kharkiv, Kryvyi Rih, Odesa, 30 Dec 2026: explosions in the sky, dark city, firefighters, people in the metro - 6 clips, NO victims
+r10 Kryvyi Rih miners and rescue, 30 Dec 2026 - 2 clips
+r11 Merchant ships hit near Romania, 18 Dec 2026 - 2 clips
+r12 Prisoner exchange, 30 Dec 2026 - 2 clips (only if it shows the truce)
+
+----------------------------------------
+VITALII SKAKUN (with respect, please)
+----------------------------------------
+s1  Official photo of Vitalii Skakun (Ukraine's General Staff or the president's office), clean - 1-2 photos
+s2  Henichesk, 24 Feb 2022: Russian tanks or trucks coming from Crimea - 2-3 clips (ARCHIVE 2022)
+s3  The destroyed bridge at Henichesk in 2022 - 1-2 photos or clips
+s4  Memorial, street or bridge named after him, or the award given to his family - 1-2 clips
+
+----------------------------------------
+OTHER B-ROLL (mark ARCHIVE + year)
+----------------------------------------
+o1  Putin drives the truck over the Crimean Bridge, 15 May 2018 (kremlin.ru) - 2 clips
+o2  Henichesk town and the strait, drone view - 3 clips
+o3  Arabat Spit: long sand road, sea on one side, lagoon on the other - 3 clips
+o4  Ukrainian long-range drones: launch at dusk, crew preparing - 4 clips
+o5  Drone view of a drone hitting a Pantsir, S-400 or radar in Crimea, 2026 - 4 clips
+o6  Russian supply trucks and fuel tankers on the highway in southern Ukraine (R-280), 2026 - 4 clips
+o7  Ferry or landing ship in the Kerch Strait, winter - 2 clips
+o8  Sevastopol harbor and warships - 2 clips
+o9  Petrol station queue in Crimea, December 2026 - 2 clips
+o10 Dark street or generator in Crimea, December 2026 - 2 clips
+o11 Shops and people in Simferopol, December 2026 - 2 clips
+o12 Russian Tu-95 or Kh-101 launch, Iskander launch - 3 clips
+o13 Zaporizhzhia after shelling, December 2026 - 2 clips, NO victims
+o14 Floating (pontoon) bridge being built by the Russian army - 2 clips
+
+----------------------------------------
+AI PNG LIST (for the maps - I do the animation). Folder: NB40/PNG
+----------------------------------------
+BASE PROMPT (change only the part in brackets)
+"Photorealistic [OBJECT], seen exactly from directly above (top-down orthographic view), front pointing up, whole object visible and centred, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no logos, no watermark, ultra sharp, 4:5 portrait, at least 2000 px high."
+
+p1  p1_drone     [long-range propeller attack drone, light grey, straight wings]
+p2  p2_car       [ordinary dark blue family car]
+p3  p3_fueltruck [military fuel tanker truck, dark green]
+p4  p4_train     [passenger train, locomotive with three carriages, red and grey, no text]
+p5  p5_ferry     [small passenger boat, white]
+p6  p6_ship      [cargo ship, dark red deck]
+p7  p7_pantsir   [Pantsir air defense vehicle, dark green]
+p8  p8_missile   [cruise missile, grey, wings open]
+p9  p9_railbridge [short old steel truss railway bridge over water, rusty, no train]
+p10 p10_pontoon  [military floating pontoon bridge section, dark green]
+
+----------------------------------------
+THUMBNAIL (AI background, no text inside the image)
+----------------------------------------
+1) An old steel railway bridge over a narrow strait at night, one span broken and burning, headlights of a line of cars waiting on the shore. No people, no flags with letters.
+2) A long strip of sand with sea on both sides seen from the air at dusk, smoke rising from a small bridge at its end.
+
+UPLOAD: "Altered or synthetic content" = Yes.
+Description line: "Drones, ships, vehicles and bridges on the maps are AI-made illustrations. Routes are approximate."
+
+NOT FOUND list: write which CLIP and r-numbers had little or no real footage.
