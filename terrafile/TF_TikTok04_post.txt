@@ -1,13 +1,14 @@
 TERRAFILE TIKTOK 04
 
-CAPTION
+CAPTION (copy all of it, down to the line)
 Somebody put a speed limit on Ukraine's drones. Should a country at war depend on one man's satellites? Yes or no?
 
-HASHTAGS
 #starlink #ukraine #elonmusk #truestory #documentary
 
-AI LABEL
-Turn ON "AI-generated content" (satellites and drones on the maps are illustrations)
+Sources: Wall Street Journal, PBS News Hour, Suspilne, Militarnyi, Breaking Defense, CNBC.
+Footage: PBS News Hour, State Emergency Service of Ukraine, AP, White House, Kremlin, SpaceX, Space.com, World Economic Forum, Baron Capital, ESA / Thomas Pesquet, US Department of Defense, 1021st and 710th Brigades, Land Forces of Ukraine, Bogdan Szeremeta, Odesa Stories, KP, CF1959, Jan Szymanek, RostyLife. Some clips are archive.
+Maps: Sentinel-2 cloudless 2016 by EOX (contains modified Copernicus data), Natural Earth. Front line and drone route are approximate.
+--------------------------------
 
-SOURCES (first comment)
-Sources: Wall Street Journal, PBS News Hour, Suspilne, Militarnyi, Breaking Defense, CNBC. Footage: PBS News Hour, State Emergency Service of Ukraine, AP, White House, Kremlin, SpaceX, World Economic Forum, ESA. Maps: Sentinel-2 cloudless 2016 by EOX (contains modified Copernicus data), Natural Earth.
+AI LABEL
+Turn ON "AI-generated content" (the satellites, drones and phone are illustrations)
