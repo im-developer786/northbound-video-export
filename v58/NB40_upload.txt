@@ -1,8 +1,7 @@
 NORTHBOUND 40 - UPLOAD TEXT
 
-TITLE (two options)
-(1) My judgment: Ukraine Just Hit Russia's Back Door To Crimea — A Day Before The Truce
-(2) Data file: Ukraine Hits Crimea's Back Door Twice In 8 Days — Now Trains Stop In Russia
+TITLE
+Ukraine Hits Crimea's Back Door Twice In 8 Days — Russia Halts Its Own Trains
 
 THUMBNAIL TEXT (two options, full sentence, centred in the white bar)
 (1) My judgment: CRIMEA'S BACK DOOR IS HIT
@@ -10,7 +9,7 @@ THUMBNAIL TEXT (two options, full sentence, centred in the white bar)
 AI image -> "Altered or synthetic content" = YES
 
 DESCRIPTION
-On December 29, one day before the New Year truce, at least 30 drones attacked the area around Henichesk, a small town on the edge of Crimea. The man who confirmed the damage works for Moscow. Now people can cross to the Arabat Spit only in daylight, the long-distance trains to Crimea stop in Russia, and cars on Putin's bridge drive at walking speed. So is Crimea cut off, or holding on?
+On December 29, at least 30 drones attacked the area around one small bridge on the edge of Crimea. The Russian side said nobody was using it. But that same evening, people were told they can cross there only in daylight. Now the long-distance trains to Crimea stop in Russia until January 12, and cars on Putin's bridge crawl at 5 km/h. So is Crimea cut off, or is it holding on? This video follows the detours Russia has found, one by one: the road laid over the railway on the Crimean Bridge, the trains, the boats, the highway Russian troops call the Road of Death, and the back door at Henichesk, hit twice in eight days.
 
 What is claimed and what is confirmed: the damage to the railway bridge at Henichesk is the account of Vladimir Saldo, the Russian-installed head of occupied Kherson; he says the bridge was not in use. On the evening of December 30, after this voice-over was recorded, Ukraine's General Staff confirmed a strike on a railway bridge near Henichesk. How bad the damage is has not been checked independently. A Ukrainian channel, Exilenova+, says cars were sent over it after the road bridge was hit on December 22. We could not check that. Robert Brovdi's words about shipping, missile launches and drone bases are his claims. What burned in Sevastopol on December 30 is not confirmed. The numbers of the December 30 attack come from Ukraine. Accounts differ on which bridge in the town Vitalii Skakun blew up in 2022. "The detour becomes the target" is our reading, not an official plan. Facts are as of the evening of December 30, 2026.
 
