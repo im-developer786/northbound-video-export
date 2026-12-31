@@ -1,0 +1,62 @@
+TF20 FOOTAGE REQUEST (Terrafile only) - "Russia Warned Estonia… They Locked The Bridge And Dug In"
+
+FOR MUSE
+- Upload to the Drive parent folder in a new subfolder "TF20". Pictures go in "TF20_PNG". Add 00_SOURCES.txt: file name, link, channel, date.
+- Best quality available (1080p or higher). Whole videos are fine; we cut them here.
+- Do not use any clip from Northbound folders.
+- No big news logo or burned-in subtitles in the middle. Small corner logos are fine, we crop them.
+- No clips from other explainer channels (maps, AI voices). Only real footage.
+- Do not show a child's face close up.
+
+*** ORIGINAL SPEAKERS (the person speaks, our voice stops) - 1 to 2 s extra before and after ***
+CLIP1  Alla Aliyeva, school worker from Narva: "I'm very sad, but I'll just have to go there". MOST IMPORTANT
+       AP video, 1 December 2026   https://www.youtube.com/watch?v=0KmarK0Y4Ek   https://www.youtube.com/watch?v=l8Oo-9-I86M   (if she is not in these: AP Archive, AFP, Euronews of 28 Nov to 2 Dec)
+CLIP2  The British commander in the trench: "surreal"
+       ITV News, December 2026   https://www.youtube.com/watch?v=zrwGoC9VwSg   short version https://www.youtube.com/watch?v=jhX-ugFMyuE
+CLIP3  Any person in the queue on the last days: a mother, a grandmother, "I have family on that side, and on this side"
+       https://www.youtube.com/watch?v=pZePDIQetVw (ITV, final crossings)   https://www.youtube.com/watch?v=2F1YWEumD5g (Al Jazeera)   https://www.youtube.com/watch?v=iU-OOv_74s4 (Paul Rhys, Narva)   https://www.youtube.com/watch?v=TJT5wRJdrmc (NBC)
+CLIP4  Ksenia Agar, 18, about her petition (ERR, AFP, TV3 Estonia, end of November 2026)
+CLIP5  Martin Herem, defence minister, December 2026 (Wirtualna Polska interview of 30 December if there is video; otherwise ITV, Sky, or the press conference in Berlin on 3 December)
+CLIP6  The museum director Maria Smorzhevskikh-Smirnova: "I support this decision" (CBC, late November 2026) or a short line from https://www.youtube.com/watch?v=LGUiLp9j15Y
+
+*** MUST HAVE - REAL PEOPLE AND PLACES ***
+1  Friendship Bridge, last day and closing at 7 p.m., 30 November: the queue in the dark, the gates closing, guards   https://www.youtube.com/watch?v=kgSjlX1mzso (France 24)   https://www.youtube.com/watch?v=13IqrqZ33Ls (Reuters live)   https://www.youtube.com/watch?v=3BrDfVmO3Es (Sky)   https://www.youtube.com/watch?v=tK24IhaDNV4   https://www.youtube.com/watch?v=w4xRbO_LTk8
+2  The bridge after 1 December: empty, concrete teeth, barbed wire
+3  Narva castle and Ivangorod fortress facing each other, day, night and winter, from the air if possible   https://www.youtube.com/watch?v=HJJmYahgFoA   https://www.youtube.com/watch?v=tQxa9wiqbRk
+4  The Soviet tank memorial in Ivangorod with its gun towards Estonia (2022 to 2026), and the removal of the Narva tank, August 2022
+5  The banner "Putin is a war criminal" on Narva castle, 9 May 2023 to 2026
+6  Elena Maksimova and Maria Tikhomirova: VG (Norway), end of November 2026. One normal photo or a few seconds, if VG has video
+7  Narva streets in winter: Peetri square, Soviet blocks, buses, shops, old people with shopping trolleys, a woman walking a dog
+8  Narva hotels and restaurants, empty tables, December 2026 (ERR, Reuters)
+9  Estonian and British engineers digging: trenches, ditches, concrete teeth, bunkers, the fence with barbed wire   https://www.youtube.com/watch?v=OLfv3upnte4 (Sky)   https://www.youtube.com/watch?v=nX0oaWoGcwU
+10 The first bunkers near Narva, 30 October 2026, and in the southeast (ERR, Estonian Centre for Defence Investments)
+11 Interior minister Igor Taro at the border, 30 November 2026, and speaking
+12 President Ulle Madise in Narva, November 2026
+13 Estonian government and parliament in Tallinn, winter
+14 Russian Foreign Ministry in Moscow, Maria Zakharova speaking (November 2026)
+15 Mayor Jaan Toots speaking (ERR, Reuters)
+16 Luhamaa or Koidula crossing blocked with concrete, 1 December 2026; trucks and cars at the Latvian border with Russia, December 2026
+17 Finland's closed border with Russia, 2023 to 2026
+18 An airport arrivals hall, an old woman in a wheelchair (face not close up), Istanbul airport, a plane taking off
+19 Narva after the war, 1944: ruins (archive); building of the blocks in the 1950s and 60s (archive)
+
+GOOD TO HAVE - 2 or 3 short clips each
+20 Old runway or airfield in the forest in northwest Russia (satellite or old footage, with the exact place and year)
+21 Geran or Shahed launch from a runway, 2025 or 2026
+22 Russian soldiers coming home, trains with armour, 2025 or 2026
+23 A village near Ivangorod in winter, a wood stove, soup on a stove
+24 New Year fireworks over Narva or Ivangorod, any year (write the year)
+25 A letterbox, a computer with a petition page, a school corridor in Narva
+
+*** PNG LIST (AI-made, plain light grey background, whole object visible, no text, no logo, at least 2000 px) ***
+Base prompt: "Photorealistic [object], centred, whole object visible, soft even daylight, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp."
+p1_t34.png         old Soviet T-34 tank on a low stone base, side view, no star, no number
+p2_teeth.png       row of four concrete anti-tank teeth joined by a chain, three-quarter view
+p3_bunker.png      small concrete bunker with a dark entrance, half covered with earth, three-quarter view
+p4_trench.png      zigzag trench with wooden walls, seen from directly above
+p5_geran.png       dark grey delta-wing attack drone with a rear propeller, seen from directly above
+p6_gate.png        closed grey steel border gate with barbed wire on top, front view
+p7_trolley.png     old-fashioned shopping trolley bag on two wheels, dark red, side view
+p8_digger.png      yellow excavator, seen from directly above
+
+THUMBNAIL (AI-made, two versions, no text): a concrete bridge in winter with anti-tank teeth and barbed wire, a stone fortress on the far bank, one old woman with a bag seen from behind. Leave the lower fifth calm for the white bar.

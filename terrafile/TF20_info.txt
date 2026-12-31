@@ -1,0 +1,89 @@
+TF20 - TITLES, THUMBNAIL, PRONUNCIATION, SOURCES
+(Terrafile only. Northbound must not use this topic.)
+
+TITLE (pick one)
+(1) MY JUDGMENT:  Russia Threatened Open War… Estonia Locked The Bridge Anyway
+    Thumbnail text: THEY LOCKED THE LAST BRIDGE
+(2) DATA / LESSONS ("Russia warned [country]…", TF13, TF15, TF18, recommended):  Russia Warned Estonia… They Locked The Bridge And Dug In
+    Thumbnail text: ESTONIA IS DIGGING IN
+Not "and started digging": Estonia's army has been digging since the summer. "Dug in" is true.
+Thumbnail picture idea: the bridge with concrete teeth and barbed wire, a Russian fortress behind it, one old woman with a bag. Text centred in the bar, last word away from the time box.
+
+LENGTH: about 15,000 characters, about 2,730 words, about 17 to 18 minutes with the original speakers
+
+CHECKED AGAINST THE OLD VIDEOS (what this script leaves out on purpose)
+- Northbound video on the border closing (v29): the attack at 3:06 a.m., the drone factory, the arrests, the GRU, the opening hours. Here: two short lines only.
+- Northbound on the Baltics and Cuba (NB38): NATO troops per country, defence money. Here: only the British in Estonia, with new numbers.
+- TF05 / Northbound NB26: the island of Moshchny, helipads. Not mentioned.
+- TF06: the tanker Jaguar and the Russian jet. Not mentioned.
+- TF02: drones, Ust-Luga, the chimney of Auvere. Not mentioned.
+- TF12: fighter jets on the roads. Only the link at the end.
+- TF15 (Lithuania): evacuation map, phone alerts, "what would you take". Not used.
+- TF16 (Poland): shelters. Narva is preparing shelters too, left out on purpose.
+- TF18 and TF19 asked YES or NO. This one asks OPEN or CLOSED.
+New in this video: Elena and Maria, the tank and the two castles, the museum director, Lyudmila's dog, Ksenia's petition, "Grandma by way of Istanbul", the old woman with the trolley, the trenches, the runways, the 65 old people, the two New Years.
+
+HOW IT HOLDS PEOPLE
+- The warning, the locked bridge and the trenches come in the first 30 seconds. Moscow's side is one line.
+- Only one family until the gates close (about 2:20).
+- One word runs through the film: fear. Everybody is afraid of something different.
+- Question and subscribe line at about 2:55, right after "not even for a funeral". Next line: "It's a tank."
+- History (1944) is about 20 seconds.
+- Source checks come after minute 6.
+
+ORDER (estimate, without the speaker clips)
+0:00 warning, bridge, trenches  |  0:35 Elena and Maria  |  1:45 "This is fear"  |  2:05 the last day, the selfies  |  2:55 question, subscribe line  |  3:10 the tank, two castles, the director
+4:15 Lyudmila and her dog  |  5:05 why Narva speaks Russian  |  5:40 why Estonia did it, the problem with Latvia  |  6:35 Ksenia  |  7:50 the detour, Istanbul, Finland  |  9:05 the uncle, Alla
+10:10 the woman with the trolley  |  10:50 the trenches  |  12:00 Herem, the runways  |  13:20 is Narva next?  |  14:10 the empty town, 65  |  15:05 March and June  |  15:45 two New Years, question
+
+PRONUNCIATION (test in ElevenLabs first; the script has the real spellings)
+Narva                    NAR-vah
+Elena Maksimova          yeh-LEH-nah mahk-SEE-moh-vah
+Lyudmila Pertman         lyood-MEE-lah PERT-mahn
+Chita                    CHEE-tah
+Mariupol                 mah-ree-OO-pol
+Ksenia Agar              KSEH-nee-yah ah-GAR
+Babushka cherez Stambul  BAH-boosh-kah CHEH-ryez stahm-BOOL
+Natalya Fischer          nah-TAHL-yah FISH-er
+Alla Aliyeva             AH-lah ah-LEE-yeh-vah
+Martin Herem             MAR-tin HEH-rem
+Nikanor                  nee-kah-NOR
+Tallinn                  TAL-lin
+
+SAY IT THIS WAY (safe and true)
+- The warning of 23 November came after Estonia had announced the closing (15 and 20 November). So the script says "Estonia locked the bridge anyway", not "because of".
+- The sabotage is Estonia's accusation. The Kremlin denies it.
+- The runways and depots are Herem's words. The reports do not show pictures or an independent check. Keep that line.
+- The battalion in Narva was decided two years ago. Keep that line.
+- Elena and Maria come from the Norwegian newspaper VG, read through a second report in English. Their words are translated, so keep them as they are in the script, and do not make them stronger. Nobody knows where Elena was on New Year's Eve; the script says so.
+- Igor and his mother live with the Finnish border, not the Estonian one. The script says so.
+- What Elena is afraid of: "this is only my guess". Keep it.
+
+SOURCES
+Warning, 23 November: https://newslantern.com/news/25282/2026-11-24/russia-warns-estonia-is-on-the-verge-of-triggering-open-war-over ; https://www.cnbc.com/2026/11/24/russia-estonia-ukraine-war-nato-finland.html
+Elena and Maria (VG): https://www.newsy-today.com/estonia-closes-five-border-crossings-to-russia-separating-families/ ; https://no.headtopics.com/news/estland-stenger-grensen-til-russland-etter-drone-sabotasje-90291680
+Last day: 25 people https://www.rte.ie/news/a-european-perspective/2026/1130/1601136-estonia-russia-border/ ; more journalists than travellers https://www.fontanka.ru/2026/11/30/76802020/ ; gates and selfies (AP) https://www.itv.com/news/2026-11-30/estonia-closes-border-with-russia-as-fears-of-sabotage-grow ; minus five, only on foot since 2024 https://www.yahoo.com/news/articles/families-divided-estonia-shuts-border-122047232.html
+No exceptions, not for funerals; Igor; "Babushka cherez Stambul"; Ksenia's 4,002 names: https://www.themoscowtimes.com/2026/12/29/russians-in-europe-face-a-long-road-home-for-new-years-a812633
+The tank, river width, museum director, Lyudmila and Chita, Natalya's uncle, Nikanor, the radio editor, 1944: https://www.thebarentsobserver.com/news/this-darkness-will-come-from-ivangorod-and-overwhelm-us/464778
+"I support this decision": https://www.byteseu.com/2555079/
+Three out of four have relatives there (mayor): https://myworldnews24.com/estonia-seals-russia-road-narva-families-latvia/
+Thirty incidents, Kremlin denial, "collateral damage", one measure is not enough, Alla Aliyeva, "Europe's dead end": https://www.pbs.org/newshour/world/estonia-closes-border-with-russia-after-officials-blame-moscow-for-acts-of-sabotage
+Alla's words, foreign minister's condition: https://voxeurop.eu/en/estonia-closes-border-russia-splits-families-up/
+The eight suspects lived in Latvia: https://euromaidanpress.com/2026/12/10/every-vehicle-from-russia-through-a-scanner-latvia-tightens-its-border-without-shutting-it/
+Petition and the minister's answers: https://khanlist.com/story/estonian-students-petition-to-keep-russian-border-open-for-8c269834 ; graves (AFP): https://jen.jiji.com/afp/20261130049642a/
+President's proposal: https://bongorama.com/2026/11/29/closing-time-narva-ivangorod/
+150 km, 2.5 hours, the detour of 420 km, "a myth or a legend": https://finwire.io/news/world-news/families-torn-apart-as-estonia-closes-its-border-with-russia
+Old woman with the trolley (BBC): https://kiosknews.app/article/84b719499715d6a0
+Trenches: 100 metres, "surreal", 800 and 1,200 soldiers (ITV) https://www.byteseu.com/2572272/ ; 22 km https://tass.com/world/2231559 ; 100 engineers https://londonlovesbusiness.com/estonia-warns-war-may-come-in-2028-as-british-troops-dig-bunkers-on-natos-frontline-with-russia/ ; bunkers 200 and 600 https://www.kyivpost.com/post/94292
+Herem, 30 December: https://meduza.io/en/news/2026/12/30/estonia-prepares-its-border-defenses-saying-russia-is-restoring-world-war-ii-era-airfields-less-than-200-kilometers-away ; https://my.ua/en/news/cluster/2026-12-30-russia-restoring-abandoned-airfields-near-estonian-border-estonia-says ; career https://en.wikipedia.org/wiki/Martin_Herem
+4 million and 760,000: https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-
+65 old people, layoffs, six complaints: https://www.intellinews.com/estonias-border-closure-hits-narva-as-finlands-lost-russia-trade-offers-warning/ ; the mother who is ninety: https://ria.ru/20261202/narva-2135362929.html (Russian state agency, used only for this one family)
+March election, June review: https://www.yahoo.com/news/articles/families-divided-estonia-shuts-border-122047232.html
+Finland, first closed for two weeks (30 November to 13 December 2023): from general knowledge, check once more before the render.
+Bridge 162 m, October 1960: https://en.wikipedia.org/wiki/Friendship_Bridge_(Estonia-Russia)
+
+CHECK AGAIN BEFORE THE RENDER
+- Any opening of the border, or a decision on Ksenia's petition.
+- A new Russian answer to Herem's interview.
+- Is Latvia's border still open? If not, the line about Latvia must change.
+- A good comment under TF18 or TF19 for a real screenshot, if there is one.
