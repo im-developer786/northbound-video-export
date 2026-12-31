@@ -1,12 +1,11 @@
 NORTHBOUND 41 - UPLOAD TEXT
 
-TITLE (two options)
-(1) My judgment: Russia Said Nothing Was Hit — Then The Satellite Photos Arrived
-(2) Data file, recommended: Ukraine Hits Putin's Bomber Base A 6th Time — Russia Denies It, Satellites Don't
+TITLE (chosen by the owner, 31 Dec 2026)
+Ukraine Hits Putin's Bomber Base A 6th Time — Satellites Expose What Russia Hid
 
 THUMBNAIL TEXT (two options, full sentence, centred in the white bar)
-(1) My judgment: RUSSIA SAID NOTHING WAS HIT
-(2) Data file: PUTIN'S BOMBERS CAN'T HIDE
+(1) My judgment: PUTIN'S BOMBERS CAN'T HIDE
+(2) Data file: RUSSIA SAID NOTHING WAS HIT
 AI image -> "Altered or synthetic content" = YES
 
 DESCRIPTION
