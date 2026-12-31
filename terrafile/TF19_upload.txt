@@ -1,19 +1,27 @@
-TERRAFILE 19 - UPLOAD TEXT
+TERRAFILE 19 - UPLOAD TEXT (new title and description, 31 December)
 
 TITLE
-(1) MY JUDGMENT:  Elon Musk's Company Slowed Starlink… And Ukraine's Drones Fell From The Sky
-    Thumbnail text: THE DRONES WENT DARK IN THE AIR
-(2) DATA / LESSONS (recommended):  Russia Warned Elon Musk… Then Ukraine's Drones Went Dark
-    Thumbnail text: RUSSIA THREATENED MUSK'S SATELLITES
+(1) MY JUDGMENT:  Ukraine's Drones Fell From The Sky… Then Putin Called Musk A Genius
+    Thumbnail text: MUSK'S COMPANY ADMITTED IT
+(2) DATA / LESSONS (recommended):  Russia Warned One Man… Then 2,000 Ukrainian Drones Were Grounded
+    Thumbnail text: WHO GROUNDED UKRAINE'S DRONES?
+
+First title, used 31 December for about 7 hours: Russia Warned Elon Musk… Then Ukraine's Drones Went Dark
 
 "Altered or synthetic content" = YES (satellites, drones, terminals and debris on the maps are illustrations)
 
 DESCRIPTION
-On October 14, Ukraine's fastest drones suddenly lost their connection in the air. A few weeks earlier, two former Russian officials say, Moscow had warned Elon Musk: if Ukraine keeps using your satellites, they are legitimate targets.
+Russia warned one man. Weeks later, Ukraine's fastest drones went dark in the air, and 2,000 new drone hunters were stuck on the ground.
 
-On that same day, in the city of Lutsk, a man called Serhii phoned his wife Maria. She didn't answer. In this video we follow their story, and one simple question: who put a speed limit on Ukraine's drones, and why?
+The man is Elon Musk. Two former Russian officials told the Wall Street Journal that Moscow gave him a message: if Ukraine keeps striking Russia with the help of your satellites, they are a target. Then, on October 14, somebody put a speed limit on Ukraine's drones. Nobody had warned Kyiv.
 
-What is not proven: the Kremlin denies any pressure on Musk, SpaceX says its reason was a contract, and nobody has shown that the limit caused the deaths in Lutsk.
+That same day, a Russian jet drone came down on a store in Lutsk. Serhii called his wife, Maria. She didn't answer.
+
+Two weeks later, Vladimir Putin called Elon Musk a genius.
+
+So who grounded Ukraine's drones, and why did it take more than two months to get an answer?
+
+Please note: the Kremlin denies putting pressure on Musk. SpaceX says it set the limit because of a contract, not because of a threat. Nobody has shown that the limit caused the deaths in Lutsk.
 
 Should a country at war depend on one man's satellites? Yes, or no? Tell me in the comments.
 
@@ -49,11 +57,10 @@ Footage
 PBS News Hour; State Emergency Service of Ukraine (Volyn); AP; NBC News; White House; NATO; Kremlin; World Economic Forum; Baron Capital; SpaceX; Forbes; ESA / Thomas Pesquet; NASA; Hugh Lewis; Numerica; Space.com; Bureau 1440; US Senate; Architect of the Capitol; US Department of Defense; 1021st, 710th and 106th Brigades and 411th Regiment, Ukraine; General Staff and Land Forces of Ukraine; Office of the President of Ukraine; Security Service of Ukraine; UNITED24; Bogdan Szeremeta; Mekhanizator; Igor Levenok; Odesa Stories; Exilenova; United Russia; KP; CF1959; Jan Szymanek; RostyLife. Archive clips are marked on screen.
 Maps: Sentinel-2 cloudless 2016 by EOX, contains modified Copernicus data; Natural Earth. The front line, routes and launcher positions are approximate. Satellite, drone and terminal images on the maps are illustrations.
 
-HASHTAGS
-#Starlink #Ukraine #ElonMusk
+#Russia #Ukraine #Putin
 
 TAGS
-starlink ukraine, elon musk russia, starlink speed limit, kremlin warned musk, starshield, starlink satellites target, ukraine drones starlink, bars interceptor, lutsk, spacex ukraine, putin musk genius, zelensky starlink, russia starlink threat, terrafile
+russia ukraine war, russia warned, putin musk genius, ukraine drones, ukraine drones grounded, bars interceptor, russian jet drone, lutsk, kremlin warned musk, starlink ukraine, starshield, putin, zelensky, russia ukraine news, terrafile
 
 PINNED COMMENT
 Should a country at war depend on one man's satellites? Yes, or no? One word is enough. I read them all.
