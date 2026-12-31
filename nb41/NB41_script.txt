@@ -1,0 +1,212 @@
+NORTHBOUND 41 - PUTIN'S BOMBER BASE
+Facts checked on 31 December 2026, 5:45 PM PKT. RECHECK before the render and again before upload:
+- a new satellite picture of Khanskaya, or a new statement from Russia's Defense Ministry
+- the number of people killed in Lgov (21 on 31 December)
+- is the truce still holding
+
+TITLE (two options)
+(1) My judgment:   Russia Said Nothing Was Hit - Then The Satellite Photos Arrived
+(2) Data / lessons (recommended):  Ukraine Hits Putin's Bomber Base A 6th Time - Russia Denies It, Satellites Don't
+
+THUMBNAIL TEXT (two options, full sentence, centred in the white bar)
+(1) My judgment:   RUSSIA SAID NOTHING WAS HIT
+(2) Data / lessons:  PUTIN'S BOMBERS CAN'T HIDE
+
+HOW THIS SCRIPT HOLDS PEOPLE
+- The title is answered in the first 15 seconds. No history in the first 2 minutes.
+- "Cleaning up what, if nothing was hit?" is the first big question (about 1:20).
+- Rule 17 at about 3:15: SHOCK (six jets in the open, four burned) - OUR LINE (CARELESS or NOWHERE LEFT TO HIDE, subscribe, best answer) - NEW HOOK (the missile and the warship).
+- Later reveals: the deleted court statement (4:00), seven bombers in one month (4:50), painted jets (5:50), five attacks in ten days by the governor's own count (7:00), what a general would do tonight (9:00).
+- NEW for this channel: Khanskaya, Neptune against jets, the deleted Moskva statement, Lgov. No Crimea bridge story.
+
+VIEWERS NAMED IN THIS VIDEO (promised in NB40, real screenshots saved)
+@edrogers9530: "Crimea is being squeezed... What we don't know is what supplies they have from before the bridges demise."
+@charlesparks9011: "Crimea is not totally cut off, but the supply situation has degraded the military there..."
+
+PRONUNCIATION (test in ElevenLabs first; the script keeps the real spelling)
+Khanskaya = Hahn-SKY-ah
+Maykop = My-KOP
+Kumpilov = Koom-PEE-loff
+AviVector = AH-vee-vector
+Astra = AHS-trah
+Zaporizhzhia = Zah-poh-REEZH-zhya
+Davydova = Dah-VIH-doh-vah
+Moskva = Mosk-VAH
+Borisoglebsk = Bah-ree-soh-GLEBSK
+Marinovka = Mah-REE-nohf-kah
+Belbek = Bel-BEK
+Sochi = SOH-chee
+Lgov = L-GOFF (say "Luh-GOFF")
+Su thirty-four = "Soo thirty-four"
+
+SPEAKER CLIPS: record the whole voice-over as it is. I place the clips and cut the line that repeats.
+
+WHAT IS NOT CONFIRMED (the script says so, do not make it stronger)
+- Khanskaya: ONE Su-34 "probably" destroyed, by AviVector (Ukrainian). "Several jets hit" is the General Staff's claim. Kumpilov: attack repelled, no damage. NASA's fire map showed no fire at 11:20 on 30 December (clouds can hide fires).
+- "Sixth strike" is the count of Ukraine's Defense Ministry, since October 2024.
+- Damage to an air defense system: an estimate by Astra's analyst.
+- 140 Su-34s: estimate of Ukraine's military intelligence, 22 October 2026. New jets per year: 8 (Defence24 estimate), 10 (same batches, Ukrainian estimate), 22 in 12 months (Ukrainian military intelligence).
+- The fall in glide bombs in October (8,016, 11% less): Oko Gora. Cause not proven.
+- Weekly bomb numbers in December are Zelensky's.
+- The Lgov deaths are reported by Russian officials.
+- Why jets were at Khanskaya, and what Russia does with them during the truce: not known.
+
+SOURCES
+Satellite pictures, Kumpilov, Navy, Astra: defence-blog.com/satellite-images-confirm-ukrainian-strike-on-su-34-base (31 December)
+Times, route, Kumpilov's five reports, distance: euromaidanpress.com, 30 December 2026
+Navy sentence: ukrinform.net and en.lb.ua, 30 December ; sixth strike: militarnyi.com, 31 December
+Glide bombs in October: defence-blog.com ; December weeks: kyivpost.com/post/92202, en.lb.ua 13 December, ukrinform.net 27 December
+Zaporizhzhia and Kateryna Davydova: CNN via kesq.com, 23 December ; israelhayom.com, 24 December
+Borisoglebsk, wingtip to wingtip, Russian bloggers: euromaidanpress.com, 17 October ; Reuters check of the pictures
+Marinovka pictures: pravda.com.ua and theins.ru, 30 October
+4 October Khanskaya: militarnyi.com, 5 October
+October losses and 140 jets: my.ua, 24 December ; new batch: defence24.com, 15 December
+Moskva court statement: themoscowtimes.com, 23 January 2026 ; zona.media, 22 January 2026
+Tires and painted jets: twz.com, Business Insider ; shelters: rferl.org, twz.com
+Lgov: themoscowtimes.com, 30 December ; AP, 31 December
+
+================ VOICE-OVER (same text as NB41_VO.txt) ================
+
+Russia says nothing was hit.
+
+But on Thursday, new satellite pictures came out. And they show damage at one of Vladimir Putin's bomber bases, and a jet that was probably destroyed.
+
+By Kyiv's count, it's the sixth strike on that same base. And the missile that did it was never built to hit planes.
+
+It was built to sink ships. You may even know its most famous victim.
+
+Let's go back to that night. December thirtieth, less than a day before the New Year truce.
+
+It's half past midnight in Kyiv. A Ukrainian monitoring channel sees a missile threat coming from the Sea of Azov. Twenty minutes later, people near the Russian city of Maykop see an orange flash on the horizon.
+
+Somebody films it. And within the hour, a Ukrainian channel has matched the line of sight. The flash points straight at Khanskaya air base.
+
+That base is about two hundred and seventy miles from the front line.
+
+In the morning, the head of the region, Murat Kumpilov, tells people what happened. An attack on the edge of the city was repelled. Nobody was hurt. Nothing was destroyed.
+
+He doesn't mention the air base at all.
+
+Ukraine's navy tells it differently. One sentence. "Another Su thirty-four to the navy's credit."
+
+So who do you believe?
+
+Look at the pictures. They were studied by a Ukrainian group called AviVector, which follows Russian airfields from space. It says one jet was probably destroyed. One of the walls that protect the parked planes is gone. Another one is damaged.
+
+And there's one more detail. By the time the picture was taken, Russian crews had been cleaning up for more than a day.
+
+Cleaning up what, if nothing was hit?
+
+There's a Russian voice in this too. Astra, an independent Russian outlet, studied the video of the flash. Its analyst thinks an air defense system at the base may have been damaged. The very thing that was supposed to stop the missile.
+
+To be fair, "probably" is not "certainly". Ukraine's General Staff says several jets were hit, and nobody has shown proof of that. AviVector itself says the cleanup makes it hard to judge.
+
+But here's why Ukraine keeps coming back to this base. It's because of what these planes carry.
+
+The Su thirty-four is the jet that drops glide bombs. Take an old Soviet bomb, often half a ton or more. Give it wings and a guidance kit. Now the pilot can let it go from many miles away, and turn home before anybody can shoot at him.
+
+In October alone, one monitoring project counted eight thousand and sixteen of them. That's one every five and a half minutes, day and night, for a month.
+
+Many fall on soldiers. But some fall on Zaporizhzhia, a big city, in places only about twelve miles from the front. In the second week of December, Ukrainian officials counted almost three hundred there. In one week. In one city.
+
+A woman called Kateryna Davydova heard one coming, and she crouched down on the street. Afterwards she wrote why. "I thought it wouldn't hurt as much to fall that way."
+
+That's what one of these planes means to somebody on the ground.
+
+And you can't easily stop the bomb once it's in the air. So Ukraine goes after the plane. While it's parked.
+
+Now, you'd think Russia would hide its best bombers. In October, six of them stood at another base, out in the open, almost wingtip to wingtip. A satellite saw them there. Four days later, the missiles came.
+
+Four jets burned.
+
+So is Russia being CARELESS, or is it running out of places to hide? Subscribe and tell me why. The best answer goes in my next video.
+
+Because now we have to talk about that missile. And about the biggest warship Russia has lost in this war.
+
+It's called Neptune. Ukraine built it to protect its coast. It was made to fly low over the sea and hit warships.
+
+In April twenty twenty-two, two of them flew at the Moskva, the flagship of Russia's Black Sea Fleet. The ship sank.
+
+And do you remember what Moscow said? There was a fire on board. It didn't say that Ukraine had hit it.
+
+Then, almost four years later, something slipped out. In January twenty twenty-six, a military court in Moscow published a statement. It said that two missiles had struck the Moskva, and that twenty of its sailors were killed.
+
+Within a day, that statement was gone from the court's website. But Russian journalists had already saved it.
+
+So here we are again. The same missile. And the same kind of answer.
+
+But the missile has changed. Ukraine gave it more range, and taught it to find targets on land. And since October, it has a new job.
+
+On the fifteenth of October, at Borisoglebsk, Neptunes destroyed four of those bombers. Satellite pictures confirmed that.
+
+Two weeks later, at Marinovka, two more. The wreckage showed up in the pictures the next day.
+
+And before both of them, on the fourth of October, drones burned two jets at Khanskaya. Yes. The same base.
+
+Add it up. In one month, Russia lost seven of these bombers on the ground.
+
+Is that a lot? Ukraine's military intelligence thought Russia had about a hundred and forty. So that's one in twenty. In four weeks.
+
+And how many new ones does Russia get? In December, its aircraft maker handed over the fourth batch of the year. It didn't say how many jets that was. The analysts at Defence twenty-four estimate about eight for the whole of twenty twenty-six. There are higher counts too. Ukrainian intelligence has spoken of twenty-two in twelve months.
+
+But if the low number is right, one bad October cost Russia almost a year of new bombers.
+
+And Russians have noticed.
+
+For years, their air force tried cheap tricks. Crews put car tires on the wings of bombers, to confuse the missiles. At some bases, they painted fake jets on the concrete, so that somebody looking from space would count the wrong planes.
+
+A painted jet doesn't burn. A real one does.
+
+After Borisoglebsk, one Russian military blogger asked a simple question. Where did the billions of rubles go, the ones that were meant for shelters?
+
+Another one wrote that enough has not been done, even now.
+
+Moscow has started to build. New shelters have appeared at Belbek, in Crimea. They appeared at Marinovka too, in the summer. And Marinovka is one of the bases that got hit anyway.
+
+Then there's the shield above them. Ukraine has spent more than a year hunting Russian radars and air defense launchers. Only two days before Khanskaya, its General Staff reported another one hit, near Sochi. Every launcher that burns leaves a hole. And a missile that flies low only needs one.
+
+So now let's go back to Khanskaya. Because the strangest part of this story isn't in the satellite picture. It's in Kumpilov's own messages.
+
+On December twenty-first, he says drones were shot down on the edge of Maykop. On the twenty-third, a missile. On the twenty-sixth, drones again. On the twenty-seventh, another attack. And then the thirtieth.
+
+Five attacks in ten days. By his own count.
+
+And every time, the same ending. No damage. Nobody hurt. And not one word about the base next door.
+
+Why is Ukraine so interested in this place? It isn't even a front-line base. On paper, it's a school. Young Russian pilots learn to fly there.
+
+But bombers and fighters have been parked there as well. Why they were moved so far back, Russia hasn't said. If the idea was safety, two hundred and seventy miles wasn't enough.
+
+So does any of this help the people under the bombs?
+
+Here you have to be careful. In October, after those strikes, Russia dropped eleven percent fewer glide bombs than in September. It was the first drop in months.
+
+It sounds like proof. It isn't. The people who counted them don't say why. A quieter front can do that too.
+
+And look at December. Zelensky speaks of about sixteen hundred bombs in the first week. Fifteen hundred in the next. And almost a thousand in Christmas week, with two days of truce in the middle of it.
+
+So the bombers are still flying. Losing planes hurts Russia. It hasn't stopped it.
+
+And this war isn't only burning on one side of the border. On that same Wednesday, Ukrainian drones hit the Russian town of Lgov. Russian officials say a shop, a police station and a bus stop were hit, and that at least twenty-one people were killed. One of them was a girl of four. Her mother died with her.
+
+That night, the truce began.
+
+For forty-eight hours, nobody is supposed to fire. But nobody has said that you can't move planes.
+
+So if you were a Russian general, what would you do tonight with every bomber that stands in the open?
+
+Watch three things.
+
+First, the next satellite picture of Khanskaya. If the parking spots are empty, Russia has given you its answer, whatever Kumpilov says. Last time, we had to wait almost four years for it.
+
+Second, the number of glide bombs. The truce ends on the night of January first. After the Christmas truce, the attacks were back within hours. If fewer bombs fall this time, for weeks and not for days, then these strikes are working.
+
+And third, the next base. Ukraine now has a missile that has reached three of them in three months. Russia is a very big country. But a bomber still has to land somewhere.
+
+Last time, I asked you if Crimea is cut off, or holding on.
+
+Ed Rogers said it's being squeezed. And he pointed at something we can't see. Nobody outside knows how much was stored there before the bridge fell.
+
+And Charles Parks wrote the answer I liked best. "Crimea is not totally cut off." But the supply problem, he says, has made it much harder for the army there to attack.
+
+So now it's your turn again. Putin's bombers in the open. CARELESS, or NOWHERE LEFT TO HIDE? One of you will be in the next video. This is Northbound.

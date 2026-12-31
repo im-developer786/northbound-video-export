@@ -1,0 +1,91 @@
+NB41 - FOOTAGE FILE
+Script: Ukraine hits Putin's bomber base (Khanskaya, near Maykop, Russia) on 30 December 2026. Russia says nothing was hit, satellite pictures show damage
+Video length: ~11 min.  URGENT: upload is tonight at 10 PM PKT. Please send the MOST IMPORTANT files first, by 7:15 PM
+Drive folder name: NB41 (keep it "Anyone with the link")
+
+RULES
+- REAL FOOTAGE FIRST. The first 4 minutes need a new real clip about every 20 seconds.
+- No logos, burned-in subtitles, ads or watermarks if a clean version exists. Find the original uploader.
+- DIFFERENT shots please, not many cuts of the same place.
+- No AI maps, no AI satellite images, no AI video. AI is ONLY for the PNG list and the thumbnail.
+- Nothing from the TerraFile folders. No repeats from NB35 to NB40.
+- Khanskaya and Maykop: ONLY video really from the date below. If you are not sure, write NOT SURE.
+- Add a small txt: file name -> post link + date. Mark ARCHIVE clips with the year.
+
+----------------------------------------
+SEND THESE 6 FIRST
+----------------------------------------
+r1 (flash video), r2 (satellite pictures), r3 (Borisoglebsk), o1 (Su-34), o2 (glide bombs falling), o3 (Neptune launch)
+
+----------------------------------------
+ORIGINAL-AUDIO CLIPS (the person speaks)
+Clean clip WITH original sound, 1-2 s extra before and after. I add the English subtitle.
+----------------------------------------
+CLIP1  Murat Kumpilov (head of Adygea), 30 Dec 2026 - attack repelled, no damage. If there is only text, send a clean screenshot of his Telegram or MAX post. MOST IMPORTANT
+CLIP2  Volodymyr Zelensky, 15 Oct 2026 - thanks the navy for hitting the Su-34 jets at Borisoglebsk (his official channel)
+CLIP3  Volodymyr Zelensky, 27 Dec 2026 or any December address - the number of glide bombs in one week
+CLIP4  Alexander Khinshtein (governor of Kursk), 30 Dec 2026 - the attack on Lgov
+
+----------------------------------------
+REAL EXACT-MOMENT FOOTAGE (most important)
+----------------------------------------
+r1  Maykop / Khanskaya, night of 30 Dec 2026: orange flash, explosion, sirens, phone video (Exilenova+, Supernova+, Astra) - as many as you can. MOST IMPORTANT, it opens the video
+r2  Satellite pictures of Khanskaya after 30 Dec 2026 (AviVector, published 31 Dec), plus a "before" picture of the same place - LARGEST size you can find. MOST IMPORTANT
+r3  Borisoglebsk air base, 15 Oct 2026: explosion video, and satellite pictures BEFORE (six jets in a row, 11 or 13 Oct) and AFTER - 4 files
+r4  Marinovka air base, 29-30 Oct 2026: fire at night, satellite picture of the two burned jets - 3 files
+r5  Khanskaya, 4 Oct 2026: drone video from Ukraine's Security Service (SBU), satellite picture of the two burned jets - 3 files
+r6  Screenshot of the Ukrainian Navy post, 30 Dec 2026: "Another Su-34 to the Navy's credit" - large and clean
+r7  Pantsir hit near Adler / Sochi, 28 Dec 2026 - 1-2 clips
+r8  Lgov, Kursk region, 30 Dec 2026: damaged shop and police station, rescue work - 3 clips, NO victims
+r9  Zaporizhzhia, December 2026: glide bomb explosion filmed from far away, damaged apartment block, firefighters, people running to cover - 6 clips, NO victims
+r10 Kyiv or the front on 31 Dec 2026: quiet street, soldiers, New Year during the truce - 3 clips
+
+----------------------------------------
+THE WARSHIP MOSKVA
+----------------------------------------
+m1  Cruiser Moskva at sea before 2022 - 3 clips (ARCHIVE)
+m2  Moskva damaged and burning, April 2022 - the known photo and the short video (ARCHIVE 2022)
+m3  Screenshot of the court statement from January 2026 that was deleted (Mediazona, zona.media, 22 Jan 2026) - large and clean
+m4  Military court building in Moscow (2nd Western District Military Court), outside - 1 clip
+
+----------------------------------------
+OTHER B-ROLL (mark ARCHIVE + year)
+----------------------------------------
+o1  Su-34: take-off, landing, in the air, pilots walking to the jet, parked in a row - 8 different clips (Russian Defense Ministry)
+o2  Su-34 dropping glide bombs, wings opening on the bomb, crew fixing the kit on a bomb - 5 clips
+o3  Neptune: launch, truck launcher, missile over the sea, Long Neptune - 5 clips (Ukrainian Navy)
+o4  Car tires on the wings of Russian bombers, and jets painted on the concrete (satellite pictures, Engels, Kirovske, Belaya) - 5 pictures
+o5  New shelters: Belbek, Marinovka, Millerovo or Morozovsk, before and after (RFE/RL, Planet) - 4 pictures
+o6  Handover of new Su-34 jets, 15 Dec 2026 (UAC / Rostec) - 2 clips
+o7  Su-34 factory in Novosibirsk, inside - 2 clips
+o8  Ukrainian drones hitting Russian radars and air defense launchers, 2026 - 4 clips
+o9  Young Russian pilots in training, Krasnodar flight school, L-39 or Yak-130 - 3 clips
+o10 Maykop city, streets and the airfield fence, daytime - 3 clips
+o11 Ukrainian air raid siren, people in a shelter or metro, December 2026 - 3 clips
+o12 Sea of Azov coast, night or winter - 2 clips
+
+----------------------------------------
+AI PNG LIST (for the maps - I do the animation). Folder: NB41/PNG
+----------------------------------------
+BASE PROMPT (change only the part in brackets)
+"Photorealistic [OBJECT], seen exactly from directly above (top-down orthographic view), front pointing up, whole object visible and centred, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no logos, no watermark, ultra sharp, 4:5 portrait, at least 2000 px high."
+
+p1  p1_su34      [Sukhoi Su-34 fighter-bomber, blue-grey, wide flat nose, two tail fins]
+p2  p2_su34burnt [burned-out wreck of a Sukhoi Su-34 on concrete, black ash in the shape of the jet]
+p3  p3_glidebomb [large aerial bomb with a wing kit, wings open, dark green]
+p4  p4_neptune   [Neptune cruise missile, light grey, small wings open]
+p5  p5_cruiser   [large grey guided-missile cruiser warship with missile tubes along both sides]
+p6  p6_drone     [long-range propeller attack drone, light grey, straight wings]
+p7  p7_pantsir   [Pantsir air defense vehicle, dark green]
+p8  p8_shelter   [round-roofed concrete aircraft shelter, grey]
+
+----------------------------------------
+THUMBNAIL (no text inside the image)
+----------------------------------------
+1) Putin on the left, large, serious face, looking to the right. On the right, a row of Russian Su-34 bombers parked in snow at night, one of them on fire, orange light on the concrete. No people near the fire, no letters.
+2) The same row of jets seen from directly above like a satellite photo, one jet burned black, with a red circle around the empty black shape.
+
+UPLOAD: "Altered or synthetic content" = Yes.
+Description line: "Jets, missiles, ships and drones on the maps are AI-made illustrations. Routes are approximate."
+
+NOT FOUND list: write which CLIP and r-numbers had little or no real footage.
