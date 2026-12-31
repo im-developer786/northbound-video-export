@@ -3,7 +3,7 @@ L=[]
 def c(n,s,a,d,cap,crop=None):L.append(dict(name=n,src=s,start=a,dur=d,crop=crop,cap=cap))
 def v(n,s,a,d,cap,y,ar,x=0,w=1):c(n,s,a,d,cap,[x,y,w,w*ar*9/16])
 TR=[0,.13,.87,.87];TL=[.13,.13,.87,.87];MD=' · Russian Defence Ministry'
-v('fl1','r1_01',1.2,5.6,'Near Maykop, night of 30 Dec 2026 · Exilenova+',.10,.5625);v('fl2','r1_01',2.2,5.2,'Near Maykop, night of 30 Dec 2026 · Exilenova+',.22,.5625)
+v('fl1','r1_01',1.2,5.6,'Near Maykop, night of 30 Dec 2026 · Exilenova+ / Supernova+',.10,.5625);v('fl2','r1_01',2.2,5.2,'Near Maykop, night of 30 Dec 2026 · Exilenova+',.22,.5625)
 v('bo1','r3_01',3.2,4.6,'Borisoglebsk, night of 15 Oct 2026 · Supernova+',.20,.548,.05,.9)
 c('ma1','r4_01',0,3.2,'Near Marinovka, 29 Oct 2026 · Exilenova+',[.05,.1,.85,.85]);v('dr1','r5_01',0,3.6,'Drone near Maykop, 4 Oct 2026 · Exilenova+',.08,.5625)
 c('so1','r7_01',.3,6.4,'Near Sochi, night of 28 Dec 2026 · Exilenova+',[.03,.3,.85,.64]);c('so2','r7_01',13,7,'Near Sochi, night of 28 Dec 2026 · Exilenova+',[.03,.3,.85,.64])
@@ -40,7 +40,7 @@ U6='New Su-34 jets, December 2026 · United Aircraft Corporation'
 for n,a,d in(('u1',4.4,4.6),('u2',14.4,4.4),('u3',29,4.6),('u4',34.4,4),('u5',24,4.4)):c(n,'o6_01',a,d,U6,TR)
 FA='Aircraft plant, Novosibirsk, archive 2021 · Profi';c('w1','o7_01',30.4,3.6,FA,[.06,.14,.88,.74]);c('w2','o7_01',52,3.6,FA,[.06,.14,.88,.74]);c('w3','o7_02',4,12,'Su-34 on the assembly line, archive 2023 · Russian Defence Ministry')
 c('ad1','o8_02',25,7.4,'Crimea, July 2026 · Defence Intelligence of Ukraine',[0,.05,.9,.75]);c('ad2','o8_03',13.6,4.4,'Crimea, August 2026 · Defence Intelligence of Ukraine',[.13,.16,.72,.72]);c('ad3','o8_04',46.6,4.4,'Strikes in 2026, video of 28 Dec 2026 · Security Service of Ukraine',[.1,.16,.78,.78]);c('ad4','o8_04',14.4,3.4,'Strikes in 2026, video of 28 Dec 2026 · Security Service of Ukraine',[.1,.16,.78,.78])
-c('ya1','o9_01',94.4,6,'Yak-130 trainer, archive 2025'+MD,[0,.0,1,1]);c('ya2','o9_01',124.4,5,'Yak-130 trainer, archive 2025'+MD)
+c('ya1','o9_01',94.4,6,'Yak-130 trainer, archive 2025'+MD,[.03,.03,.94,.94]);c('ya2','o9_01',124.4,5,'Yak-130 trainer, archive 2025'+MD,[.03,.03,.94,.94])
 c('ya3','o9_02',15.8,4,'Krasnodar flight school, archive 2017 · Telekanal Krasnodar',[.135,.18,.73,.66]);c('ya4','o9_02',21.4,4,'Krasnodar flight school, archive 2017 · Telekanal Krasnodar',[.135,.18,.73,.66])
 MW='Maykop, archive, winter';MK='Maykop, archive'
 c('mk1','o10_02',46,8,MW);c('mk2','o10_02',122,8,MW);c('mk3','o10_02',158,9,MW);c('mk4','o10_02',308,8,MW);c('mk5','o10_01',138,9,MW);c('mk6','o10_03',127,8,MK);c('mk7','o10_03',204,8,MK);c('mk8','o10_03',281,8,MK)

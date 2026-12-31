@@ -408,12 +408,12 @@ def m_fleet(t,d):  # 322.8 = 0 : 140 at 4.8 ; one in twenty 6.0
         im=cached('f0',lambda:A(0));k=eo((t-5.2)/.4)
         if k>0:im=cv2.addWeighted(im,1-k,cached('f7',lambda:A(7)),k,0)
     g=G(vig(im));t>5.4 and [ring(g,W/2-9.5*91+i*91,H*.13,t-5.4-.05*i,RUC,46) for i in range(7)];bigL(g,'ABOUT 140',W/2,H*.52,t-1.6,200,t-5.4 if t>5.4 else None);bigL(g,'1 IN 20',W/2,H*.52,t-5.8,230);return g.out()
-def m_new(t,d):    # 340.6 = 0 : about eight 2.6
-    im=dark();im=np.ascontiguousarray(grid(im,8,4,250,0,t-2.2,None,H*.27,290,320,.09));g=G(vig(im));bigL(g,'2026: ABOUT 8 NEW JETS',W/2,H*.88,t-2.8,110);return g.out()
+def m_new(t,d):    # 342.6 = 0 : about eight .8
+    t+=1.9;im=dark();im=np.ascontiguousarray(grid(im,8,4,250,0,t-2.2,None,H*.27,290,320,.09));g=G(vig(im));bigL(g,'2026: ABOUT 8 NEW JETS',W/2,H*.88,t-2.8,110);return g.out()
 def m_year(t,d):   # 352.3 = 0 : one bad October 2.0 ; almost a year 4.0
     im=np.ascontiguousarray(grid(dark(),7,7,210,7,t-.8,W*.5-3*215,H*.29,215,1,.08));im=np.ascontiguousarray(grid(im,8,8,190,0,t-3.4,W*.5-3.5*190,H*.68,190,1,.06));g=G(vig(im));T0(g.c,'LOST IN OCTOBER',W/2,H*.10,54,'OswaldHL700',(1,.45,.40),fa(t-1.0),'c',2);T0(g.c,'NEW IN A YEAR',W/2,H*.92,54,'OswaldHL700',YL,fa(t-3.6),'c',2);return g.out()
 def m_hole(t,d):   # 418.5 = 0 : leaves a hole 1.4 ; flies low 3.6
-    region('k');c=Cam(*lerp((39.6,44.9,8.9),(39.7,44.85,9.05),t/d));im=night(ground(c),.35);P=[(39.05,45.25),(39.75,45.12),(39.2,44.62),(40.3,44.45)];x,y=c.pt(*P[1]);g0=np.zeros((H,W,3),np.uint8);h=t-.9
+    region('k');c=Cam(*lerp((39.6,44.9,8.9),(39.7,44.85,9.05),t/d));im=night(ground(c),.35);P=[(39.05,45.25),(39.75,45.12),(39.15,44.60),(40.75,44.45)];x,y=c.pt(*P[1]);g0=np.zeros((H,W,3),np.uint8);h=t-.9
     for i,p in enumerate(P):
         X,Y=c.pt(*p);a=1 if i!=1 else 1-eo(h/.5)
         if a>0:cv2.circle(g0,(int(X),int(Y)),250,tuple(int(v*a) for v in(90,190,80)),-1);cv2.circle(g0,(int(X),int(Y)),250,tuple(int(v*a) for v in(190,255,170)),5)
@@ -436,8 +436,8 @@ def m_five(t,d):   # 433.9 = 0 : 21st .1 ; 23rd 5.4 ; 26th 7.6 ; 27th 10.4 ; 30t
     bigL(g,'5 ATTACKS IN 10 DAYS',W/2,H*.16,t-15.0,130);return g.out()
 def m_drop(t,d):   # 487.3 = 0 : 11% 3.6
     region('z');c=Cam(*lerp((35.6,47.7,8.5),(35.6,47.7,8.35),t/d));im=night(ground(c),.5);im=bombs(im,t,int(66-8*eio((t-2.4)/2)),430);g=fin(im);bigL(g,'−11%',W/2,H*.47,t-2.6,300);return g.out()
-def m_weeks(t,d):  # 504.2 = 0 : 1,600 2.6 ; 1,500 6.0 ; almost 1,000 8.0 ; truce 10.6
-    im=dark();g=G(im);q=g.c
+def m_weeks(t,d):  # 506.2 = 0 : 1,600 .6 ; 1,500 4.0 ; almost 1,000 6.0 ; truce 8.6
+    t+=1.95;im=dark();g=G(im);q=g.c
     for i,(n,s,lb,t0) in enumerate(((1600,'1,600','WEEK 1',2.4),(1500,'1,500','WEEK 2',5.8),(1000,'~1,000','CHRISTMAS WEEK',7.8))):
         k=eo((t-t0)/.8);X=W*.5+(i-1)*480;h=620*n/1600*k;y1=H*.80;T0(q,lb,X,y1+58,38,'OswaldHL700',(.8,.84,.9),fa(t-t0),'c',2)
         if k>0:q.rectangle(X-130,y1-h,260,h);q.set_source_rgba(*(RUC if i<2 else (1,.62,.12)),.92);q.fill();T0(q,s,X,y1-h-24,84,'OswaldHL700',(1,1,1),k,'c')

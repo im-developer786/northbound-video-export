@@ -10,7 +10,7 @@
 1,
 0.31640625
 ],
-"cap": "Near Maykop, night of 30 Dec 2026 · Exilenova+"
+"cap": "Near Maykop, night of 30 Dec 2026 · Exilenova+ / Supernova+"
 },
 {
 "name": "fl2",
@@ -1635,10 +1635,10 @@
 "start": 94.4,
 "dur": 6,
 "crop": [
-0,
-0.0,
-1,
-1
+0.03,
+0.03,
+0.94,
+0.94
 ],
 "cap": "Yak-130 trainer, archive 2025 · Russian Defence Ministry"
 },
@@ -1647,7 +1647,12 @@
 "src": "o9_01",
 "start": 124.4,
 "dur": 5,
-"crop": null,
+"crop": [
+0.03,
+0.03,
+0.94,
+0.94
+],
 "cap": "Yak-130 trainer, archive 2025 · Russian Defence Ministry"
 },
 {
