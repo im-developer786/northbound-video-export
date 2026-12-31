@@ -1,0 +1,49 @@
+NORTHBOUND 41 - UPLOAD TEXT
+
+TITLE (two options)
+(1) My judgment: Russia Said Nothing Was Hit — Then The Satellite Photos Arrived
+(2) Data file, recommended: Ukraine Hits Putin's Bomber Base A 6th Time — Russia Denies It, Satellites Don't
+
+THUMBNAIL TEXT (two options, full sentence, centred in the white bar)
+(1) My judgment: RUSSIA SAID NOTHING WAS HIT
+(2) Data file: PUTIN'S BOMBERS CAN'T HIDE
+AI image -> "Altered or synthetic content" = YES
+
+DESCRIPTION
+On December 30, less than a day before the New Year truce, something flashed near the Russian city of Maykop. The head of the region said the attack was repelled and nothing was destroyed. A day later, a satellite picture showed something else at Khanskaya, one of Vladimir Putin's bomber bases: a jet that was probably destroyed, and a protective wall that is gone. By Kyiv's count, it is the sixth strike on that base. And the missile Ukraine says it used was built to sink warships. This video follows that missile from the cruiser Moskva to three Russian air bases, and asks why Russia's best bombers still stand in the open.
+
+What is claimed and what is confirmed: the analysts of AviVector, a Ukrainian group, say one Su-34 was probably destroyed at Khanskaya. They also say the picture was taken more than a day after the strike, when the cleanup had begun. Ukraine's General Staff says several jets were hit; no proof of that has been shown. Murat Kumpilov, the head of Adygea, wrote that there was no destruction. He did not mention the air base. The link to the Neptune missile comes from Ukrainian sources. Damage to an air defense system is an estimate by an analyst at Astra. The number of Su-34 jets Russia has, and how many it builds, are estimates that differ. The fall in glide bombs in October has no proven cause. The deaths in Lgov are reported by Russian officials. Facts are as of the evening of December 31, 2026.
+
+Chapters
+0:00 Russia says nothing was hit
+0:24 The night of December 30
+0:59 "No destruction"
+1:18 What the satellite saw
+2:14 Why this base: the glide bombs
+3:22 Six bombers in the open
+3:47 The missile that sank the Moskva
+4:17 The court statement that disappeared
+4:53 Seven bombers in one month
+5:32 How many new jets?
+6:04 Car tires and painted planes
+6:20 No shelter
+7:05 Five attacks in ten days
+8:01 Does it help the people under the bombs?
+8:44 Lgov
+9:04 What 48 hours can hide
+9:27 Three things to watch
+10:02 Your answers on Crimea
+
+Sources: Defence Blog; Euromaidan Press; Ukrinform; LB.ua; Militarnyi; Kyiv Post; CNN; Israel Hayom; Reuters; Ukrainska Pravda; The Insider; Defence24; The Moscow Times; Mediazona; The War Zone; Business Insider; RFE/RL; AP; Murat Kumpilov (Telegram); Ukrainian Navy; AviVector.
+All links: https://northboundsources.org/ep41/
+
+Footage: Exilenova+; Supernova+; State Emergency Service of Ukraine; Zaporizhzhia City Council; Defence Intelligence of Ukraine; Security Service of Ukraine; Ukrainian Navy; Army TV; 23rd Mechanized Brigade; Russian Ministry of Defence; United Aircraft Corporation; Profi; Telekanal Krasnodar; RussiaTV; Istanbul Maritime & Aviation; AP; na.stiusha1146; Serhii Shupishov. Satellite pictures: Vantor and Airbus DS via AviVector; Airbus DS via Reuters; CyberBoroshno; Maxar; Planet Labs via The War Zone; Google Earth and Planet Labs via RFE/RL. Photo of the Moskva: social media. Maps: Sentinel-2 cloudless by EOX (Copernicus data 2016), Natural Earth.
+Archive footage is labelled on screen. The CCTV video from Zaporizhzhia is from December 15; the weapon is not confirmed. Jets, missiles, ships and drones on the maps are AI-made illustrations. Routes are approximate.
+
+#Ukraine #Russia #Putin #Su34 #Neptune #Khanskaya #Maykop #GlideBombs #Moskva #SatelliteImages #NewYearTruce #WarNews #Northbound
+
+TAGS
+khanskaya air base, su-34, putin bomber base, ukraine strikes russia, neptune missile, maykop explosion, satellite images russia, russian air base strike, glide bombs, cruiser moskva, moskva court statement, borisoglebsk, marinovka, kumpilov, avivector, new year truce ukraine russia, lgov, northbound
+
+PINNED COMMENT
+Putin's bombers in the open: CARELESS or NOWHERE LEFT TO HIDE? Tell me why. The best answer goes in my next video.

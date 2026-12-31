@@ -1,0 +1,15 @@
+TXT="""0 C fl1|2.2 S sat1|10.7 M six|14.7 C n1|16.6 C n3@1.0|18.7 C n7|21.1 C m2|24.2 C ky3|27.0 C ky4|29.8 M az|41.3 C fl2|46.5 M sight|52.4 M dist
+56.3 C mk1|59.6 S kump|66.4 C mk2|69.5 C p3|71.5 S navy|76.4 C d8|78.1 S sat2|88.5 S wall|93.4 C a3|97.0 S clean
+103.5 C mk4|105.8 C fl1@1.6|110.2 M pan|118.2 C d2|121.8 C c6|125.4 C b8|127.2 S fair|130.9 C e2|132.9 C e3|134.1 C e4|136.8 C b5|138.9 C g2|140.8 C g1|142.7 C g3|144.5 C g4|146.8 M glide
+152.7 M count|158.6 C g6|163.9 C fr2|165.6 M zap|172.1 C za1|174.6 C za2|177.4 C zd1|179.0 C zb1|180.5 C cc1|187.75 C cc2|191.0 C ze1|194.6 C f4|196.6 C g5|198.4 C a1
+202.3 C b3|205.4 S bor1|213.4 C bo1|216.2 S bor2|218.0 C c2|220.6 C c5|222.9 C d6|224.8 C d7|227.0 C q1|229.9 C m2@4.5|233.7 C p1|235.7 C n4|238.1 M nep|241.8 M mos|248.4 S ship|252.1 C m5|254.6 C m4
+256.8 C m1|261.0 C ct|264.0 C m6|266.5 S court|272.3 S gone|275.9 C m3|278.9 C q3|281.5 C n5|283.5 C p2|285.9 C p4|288.2 C q2|290.1 C n2|293.0 M bor|299.2 S bor2|301.0 M mar|304.3 S mar|307.2 C dr1|310.1 S kh4|315.4 M same
+317.7 M seven|322.8 M fleet|331.8 C u1|334.1 C u2|336.6 C u3|338.5 C u5|340.6 M new|346.5 C w1|349.0 C w3|352.3 M year|359.3 C b1|361.1 C e6|364.7 S tire|369.0 S paint|376.7 S paint2|378.9 C ma1
+380.3 C a4|382.8 C a2|385.4 C b2|387.6 C a7|389.8 C d1|392.0 C d3|394.4 S mil|396.3 S bel|399.4 S mar2|405.5 C ad3|407.4 C ad1|411.0 C ad2|412.6 C so1|418.5 M hole
+424.7 C sea1|427.4 C mk3|431.3 C mk5|433.9 M five|452.6 C mk6|455.4 C mk7|457.8 C mk8|460.9 C ya2|463.7 C ya1|466.6 C ya3|469.2 C ya4|470.4 C c3|472.4 C c7|473.6 M far
+481.1 C zd2|483.6 C zb2|485.3 C zd4|487.3 M drop|496.0 C h3|498.8 C f5|501.5 C fr1|504.2 M weeks|517.5 C k1|519.9 C f3|522.0 C k3|524.1 M lgov|532.5 C lg1|536.7 C lg3|540.0 C lg4|542.3 C lg2
+544.4 C ky1|546.9 C ky2|550.4 M move|559.4 C d5|561.3 S slot|567.5 C mk3@4|569.8 S ship2|573.6 C k2|576.1 C ky4|577.8 C me1|579.4 C zc1|581.4 C zc2|583.4 C zb3|585.8 C zc3|587.7 C zb4|590.0 M three|596.9 M big
+602.3 M cri|606.7 I com1|612.6 C sea2|615.9 I com2|622.7 C sea1@4|625.0 C m5@3.5|627.1 C a1@2.6|629.1 C c4|631.2 C c1|634.0 C d8"""
+SEC=[(24.3,'THE NIGHT'),(134.2,'THE BOMBS'),(202.4,'OUT IN THE OPEN'),(256.9,'THE DELETED STATEMENT'),(331.9,'THE NEW JETS'),(380.4,'NO SHELTER'),(424.8,'FIVE ATTACKS'),(481.2,'DOES IT WORK?'),(544.5,'48 HOURS')]
+LAB=[(172.6,180.2,'ALMOST 300 BOMBS IN ONE WEEK'),(218.4,222.7,'CARELESS, OR NOWHERE LEFT TO HIDE?'),(451.8,452.5,''),(629.3,633.8,'CARELESS, OR NOWHERE LEFT TO HIDE? COMMENT BELOW')]
+LAB=[x for x in LAB if x[2]]
