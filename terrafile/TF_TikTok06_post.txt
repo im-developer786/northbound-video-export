@@ -1,0 +1,20 @@
+TERRAFILE TIKTOK 06 (war, maps and real footage; no personal story)
+
+CAPTION
+A dead Russian airbase is moving again, one drone hour from a NATO capital. Would you wait for proof?
+
+#russia #nato #estonia #drone #military
+
+Sources: Kyiv Independent, LB.ua, Meduza, UNITED24 Media, Reflect (Estonia), ITV News, Kyiv Post.
+
+FACTS AND HOW THEY ARE KNOWN (checked 2 January 2027)
+- Smuravyevo closed in 2010, storage yard cleared in spring 2026: satellite pictures found by the account Shells and Steel. https://united24media.com/world/russia-is-quietly-expanding-military-infrastructure-near-natos-eastern-border-with-estonia-24922
+- Old runways under repair, under 200 km (125 miles), drone base in less than a month: words of defence minister Martin Herem, 30 December 2026. https://kyivindependent.com/russia-moves-to-restore-world-war-ii-era-airfields-near-estonian-border-minister-says/
+- No public proof of a repaired runway: https://en.reflect.ee/article/minister-russia-restoring-runways-near-estonia-that-could-launch-drones-97bf69
+- Distances measured by us from the runway (58.817 N, 28.011 E): border about 18 miles, Tallinn 123 miles. One hour = 123 miles at about 115 mph (Geran-2 cruising speed).
+- Trenches, concrete teeth: ITV. 600 bunkers by the end of 2027: https://www.kyivpost.com/post/94292
+
+PICTURES
+Our own crops of Copernicus Sentinel-2, 7 September 2025 and 22 October 2026 (tile 35VNF). Real clips: 21_01, 21_02 (Geran-2 from a pickup, 2025), 21_03, ITV trenches, Estonian Defence Forces. No Northbound footage.
+
+AI LABEL: ON if any AI cut-out is used.
