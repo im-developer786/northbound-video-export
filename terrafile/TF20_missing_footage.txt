@@ -1,0 +1,26 @@
+TF20 - STILL MISSING (Terrafile only). Only TF20-part1.zip is in the Drive folder. If part 2 is ready, please upload it. If not, these are needed:
+
+FIRST (without these the video cannot be built)
+1  CLIP1  Alla Aliyeva, school worker from Narva: "I'm very sad, but I'll just have to go there" (AP, 1 Dec 2026)
+2  Friendship Bridge, last day, 30 Nov 2026: queue, people with bags, gates closing at 7 p.m. - at least 6 different clips
+3  Narva castle and Ivangorod fortress: day, night, winter, from the air - at least 6 clips
+4  Narva streets in winter: old people, trolleys, buses, Soviet blocks, woman with a dog - at least 8 clips
+5  Trenches, ditches, concrete teeth, diggers near the border (Estonian and British soldiers) - at least 6 clips, different from ITV
+6  Elena Maksimova and Maria Tikhomirova (VG, Norway): photo or video
+7  Soviet tank in Ivangorod with its gun towards Estonia, and the Narva tank being removed, August 2022
+
+SECOND
+8  CLIP4  Ksenia Agar, 18, about her petition
+9  CLIP5  Martin Herem, defence minister, December 2026
+10 CLIP6  Maria Smorzhevskikh-Smirnova, museum director
+11 Mayor Jaan Toots speaking
+12 Estonian soldiers starting service in Narva, 1 January 2027, container camp (ERR) - NEW
+13 Latvian border with Russia, queue of cars, December 2026
+14 Finland's closed border with Russia
+15 Airport arrivals, Istanbul airport, old woman in a wheelchair (no close face)
+16 Empty hotel or restaurant in Narva, December 2026
+17 Estonian parliament in Tallinn, winter
+18 Narva in ruins, 1944, and the new blocks of the 1950s and 60s (archive)
+19 New Year fireworks over Narva or Ivangorod (write the year)
+
+Add 00_SOURCES.txt: file name, link, channel, date.
