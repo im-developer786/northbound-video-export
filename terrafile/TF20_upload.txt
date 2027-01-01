@@ -1,27 +1,25 @@
-TERRAFILE 20 - UPLOAD TEXT
+TERRAFILE 20 - UPLOAD TEXT (new title and description, 2 January 2027)
 
 TITLE
-(1) MY JUDGMENT:  Russia Threatened Open War… Estonia Locked The Bridge Anyway
-    Thumbnail text: THEY LOCKED THE LAST BRIDGE
-(2) DATA / LESSONS (recommended):  Russia Warned Estonia… They Locked The Bridge And Dug In
+(1) MY JUDGMENT (recommended):  A Mother, A Daughter And The Bridge Estonia Locked Between Them
+    Thumbnail text: HER DAUGHTER LIVES ON THE OTHER SIDE
+(2) DATA / LESSONS:  Estonia Locked The Bridge To Russia While British Soldiers Dig In The Forest
     Thumbnail text: ESTONIA IS DIGGING IN
 
 "Altered or synthetic content" = YES (tank, trenches, runway and other objects on the maps are illustrations)
 
 DESCRIPTION
-Russia warned Estonia of open war. Estonia locked the bridge anyway, and British soldiers are digging trenches in the forest.
+Elena works at a school in Russia. Her daughter Maria lives in Narva, in Estonia, with the grandchildren. Between them there is one bridge, 162 metres long. For years, Elena just walked across.
 
-The bridge is 162 metres long. On one end lives Elena. On the other end lives her daughter Maria, with the grandchildren. For years, they just walked across.
+On November 30, at seven in the evening, Estonia locked it. There are no exceptions, not even for a funeral.
 
-On November 30th, the gates closed. No exceptions. Not for a mother, not for a wife, not even for a funeral.
+A week earlier, Moscow had warned Estonia that it was close to starting an open war. Estonia says Russian agents tried to burn down a drone factory. The Kremlin denies it. And in the forest nearby, British soldiers are digging trenches.
 
-This is the town of Narva: two castles, a tank with its gun pointing across the river, a museum director with a Russian prison sentence, an 18-year-old with a petition, and 65 old people who lost their help.
+This is a film about a small town where almost everybody has somebody on the other side, and where people are afraid of very different things.
 
-And while the gate stays shut, Estonia's defence minister says Russia is repairing old runways less than 200 kilometres away.
+What we could not check: the defence minister says Russia is repairing old runways less than 200 kilometres from the border. We found no independent proof of that. Elena's and Maria's words come from the Norwegian newspaper VG and are translated.
 
-Please note: Estonia blames Russia for the sabotage. The Kremlin denies it. The runways and depots are the minister's words, and the reports we found did not check them independently. Elena's and Maria's words are translated.
-
-That bridge: open or closed? One word is enough. Tell me in the comments.
+If it were your mother over there, would you want that bridge open or closed?
 
 Chapters
 0:00 The warning
@@ -41,7 +39,8 @@ Chapters
 
 Sources
 The warning: https://www.cnbc.com/2026/11/24/russia-estonia-ukraine-war-nato-finland.html
-Elena and Maria (VG, through a report in English): https://www.newsy-today.com/estonia-closes-five-border-crossings-to-russia-separating-families/
+Elena and Maria (VG): https://www.vg.no/nyheter/i/KL3Q4M/mor-og-datter-splittes-av-stengt-grense-mot-russland
+The same story in English: https://www.newsy-today.com/estonia-closes-five-border-crossings-to-russia-separating-families/
 The last day: https://www.rte.ie/news/a-european-perspective/2026/1130/1601136-estonia-russia-border/
 The gates and the selfies (AP): https://www.itv.com/news/2026-11-30/estonia-closes-border-with-russia-as-fears-of-sabotage-grow
 No exceptions, Igor, the petition: https://www.themoscowtimes.com/2026/12/29/russians-in-europe-face-a-long-road-home-for-new-years-a812633
@@ -66,4 +65,4 @@ TAGS
 estonia, russia estonia border, narva, narva bridge, russia warned estonia, estonia closes border, ivangorod, estonia russia war, nato estonia, british troops estonia, baltic defence line, estonia bunkers, kremlin, putin, russia news, terrafile
 
 PINNED COMMENT
-That bridge: open or closed? One word is enough. I read them all.
+If your mother lived on the other side, would you want that bridge open or closed?
