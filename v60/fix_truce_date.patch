@@ -1,0 +1,69 @@
+diff --git a/v60/mkvoice.py b/v60/mkvoice.py
+index c88b5664..7b8cd0c9 100644
+--- a/v60/mkvoice.py
++++ b/v60/mkvoice.py
+@@ -1,6 +1,6 @@
+ import subprocess,json,re,os
+ W='/dev/shm/n/vo/';V='/dev/shm/n/src/'
+-K=[(0,105.62),(V+'zel.mp4',0.0,8.45,'zel'),(109.72,123.82),(V+'ger.mp4',3.68,10.95,'ger'),(123.82,150.62),(V+'zel.mp4',54.82,62.55,'zl2'),(150.62,333.12),(V+'fed.mp4',0.0,10.1,'fed'),(340.38,486.28),(V+'sem.mp4',18.2,25.45,'sem'),(486.28,612.2)]
++K=[(0,105.62),(V+'zel.mp4',0.0,8.45,'zel'),(109.72,123.82),(V+'ger.mp4',3.68,10.95,'ger'),(123.82,150.62),(V+'zel.mp4',54.82,62.55,'zl2'),(150.62,333.12),(V+'fed.mp4',0.0,10.1,'fed'),(340.38,383.75),(386.05,397.30),(399.55,466.72),(468.45,486.28),(V+'sem.mp4',18.2,25.45,'sem'),(486.28,612.2)]
+ def lufs(fn,a,d):
+     o=subprocess.run(['ffmpeg','-nostdin','-ss',str(a),'-t',str(d),'-i',fn,'-vn','-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr
+     return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',o)[-1])
+diff --git a/v60/scenes42.py b/v60/scenes42.py
+index 8117ea8c..19eead85 100644
+--- a/v60/scenes42.py
++++ b/v60/scenes42.py
+@@ -364,7 +364,7 @@ def m_west(t,d):   # 263.8 = 0 : cuts in two 2.3 ; east 5.2 ; west 7.7 ; cross 1
+         if t>7.7:arrow(g,c.pt(*a),c.pt(*b),eio((t-7.7-.25*i)/1.3),(.30,.72,1),24,.95)
+     return g.out()
+ def m_blog(t,d):   # claim: through another city ; +120 miles
+-    region('z');c=Cam(*lerp((35.0,48.15,8.2),(35.0,48.12,8.4),t/d));im=ground(c);P=smooth([(33.9,47.95),(34.3,48.2),(34.75,48.42),(35.05,48.47),(35.35,48.35),(35.42,48.1),(35.25,47.88)]);im=glow(im,c.pts(P),YB,eio((t-.6)/3.0),9);im=name(im,c,'ZAPORIZHZHIA',35.15,47.70,75,1);im=name(im,c,'DNIPRO',35.05,48.60,40,eo((t-1.6)/.35));g=fin(im);bigL(g,'+120 MILES',W*.76,H*.36,t-4.2,140);bot(g,'A RUSSIAN BLOGGER’S CLAIM, NOT CONFIRMED',t-.5);return g.out()
++    region('z');c=Cam(*lerp((34.75,48.12,8.15),(34.75,48.10,8.3),t/d));im=ground(c);P=smooth([(33.39,47.93),(33.9,48.1),(34.3,48.28),(34.75,48.42),(35.05,48.47),(35.35,48.35),(35.42,48.1),(35.25,47.88)]);im=glow(im,c.pts(P),YB,eio((t-.6)/3.0),9);im=name(im,c,'ZAPORIZHZHIA',35.15,47.70,75,1);im=name(im,c,'KRYVYI RIH',33.42,47.74,70,eo((t-.5)/.35));g=fin(im);bigL(g,'+120 MILES',W*.76,H*.36,t-4.2,140);bot(g,'A RUSSIAN BLOGGER’S CLAIM, NOT CONFIRMED',t-.5);return g.out()
+ def dome(g,x,y,r,a,col=(.35,.80,1)):
+     c=g.c
+     for i in range(3):c.new_path();c.arc(x,y,r*(1-.28*i),0,7);c.set_source_rgba(*col,(.10+.05*i)*a);c.fill_preserve();c.set_source_rgba(*col,(.75-.2*i)*a);c.set_line_width(4);c.stroke()
+@@ -385,8 +385,8 @@ def i_conc(t,d):   # 354 = 0 : pour .6 ; harden 3.0
+ def i_cal(t,d):   # 394.9 = 0 : Sunday .3 ; first day after the truce 2.6
+     g=G(dark());c=g.c;T0(c,'DECEMBER',W/2,H*.22,58,'OswaldHL700',(.80,.85,.92),fa(t),'c',4)
+     for i,n in enumerate((24,25,26,27,28,29)):
+-        x=W/2+(i-2.5)*262;y=H*.50;col=(.16,.42,.62) if n in(25,26) else (.14,.52,.27) if n==27 and t>.4 else (.10,.14,.21);a=fa(t-.06*i);c.new_path();c.rectangle(x-118,y-150,236,300);c.set_source_rgba(*col,.95*a);c.fill();T0(c,str(n),x,y+48,150,'OswaldHL700',(1,1,1),a,'c')
+-    T0(c,'TRUCE',W/2-262,H*.50+215,46,'OswaldHL700',BB,fa(t-2.6),'c',2);T0(c,'NO TRAFFIC JAMS',W/2+131,H*.50+215,46,'OswaldHL700',(.55,.95,.65),fa(t-.8),'c',2);return vig(g.out())
++        x=W/2+(i-2.5)*262;y=H*.50;col=(.16,.42,.62) if n in(24,25) else (.14,.52,.27) if n==27 and t>.4 else (.10,.14,.21);a=fa(t-.06*i);c.new_path();c.rectangle(x-118,y-150,236,300);c.set_source_rgba(*col,.95*a);c.fill();T0(c,str(n),x,y+48,150,'OswaldHL700',(1,1,1),a,'c')
++    T0(c,'TRUCE',W/2-524,H*.50+215,46,'OswaldHL700',BB,fa(t-2.6),'c',2);T0(c,'NO TRAFFIC JAMS',W/2+131,H*.50+215,46,'OswaldHL700',(.55,.95,.65),fa(t-.8),'c',2);return vig(g.out())
+ def m_crim(t,d):   # 425.2 = 0 : road for cars 4.2 ; on top of the railway 7.0
+     region('c');c=Cam(*lerp((36.68,45.255,9.9),(36.56,45.275,10.9),eio(t/6)));im=ground(c);q=c.pts(BRs);im=glow(im,q,(225,225,230),1,7,.8);im=name(im,c,'CRIMEAN BRIDGE',36.60,45.17,20,eo((t-.5)/.35)) if 1 else im;im=glow(im,q,(90,230,120),eio((t-4.2)/2.2),14,.95) if t>4.2 else im;g=fin(im);bot(g,'CARS ON THE RAILWAY TRACK, DECEMBER 25',t-5.4);return g.out()
+ def i_two(t,d):   # 441.6 = 0 : two bridges 1.2 ; same idea 2.5 ; cranes 7.2
+@@ -409,7 +409,7 @@ def s_post(t,d):   # 21.1 = 0 : technical reasons 1.9
+     im,_=card('r12_01.png',(590,0,1500,512),t,d,1180,.38);g=G(im);capP(g,'Zaporizhzhia regional administration, 30 Dec 2026 · Telegram');bigL(g,'“TECHNICAL REASONS”',W/2,H*.86,t-1.9,110);return g.out()
+ def date(t,a,b,t1,col=YL):g=G(dark());bigL(g,a,W/2,H*.42,t,230);T0(g.c,b,W/2,H*.68,84,'OswaldHL700',col,fa(t-t1),'c',3);return vig(g.out())
+ def i_w1(t,d):return date(t,'JANUARY 1','TRAFFIC AFTER 11:00 PM?',2.6)
+-def i_w2(t,d):return date(t,'JANUARY 6','THIRD TRUCE',2.0)
++def i_w2(t,d):return date(t,'JANUARY 6','THIRD TRUCE, 00:01 MOSCOW TIME',2.0)
+ def m_w3(t,d):   # 570.2 = 0 : Cherkasy shut 1.9 ; more of the load 3.6 ; goes down 6.0
+     region('z');c=Cam(*lerp((33.0,49.15,7.75),(33.3,49.1,8.15),eio(t/d)));im=ground(c);im=glow(im,c.pts(RIV),(235,170,70),1,8,.7);im=name(im,c,'KREMENCHUK',34.02,48.84,115,eo((t-.2)/.35));im=name(im,c,'CHERKASY',31.95,49.27,92,eo((t-1.9)/.35));g=fin(im);p=c.pt(32.06,49.55);cross(g,p[0],p[1],t-2.2,34);k=c.pt(33.42,49.065);ring(g,k[0],k[1],t-.4,YL,36)
+     for i,(a,b) in enumerate((((32.55,49.72),(33.30,49.20)),((32.50,48.80),(33.28,49.0)))):arrow(g,c.pt(*a),c.pt(*b),eio((t-3.6-.3*i)/1.2),(.30,.72,1),20,.95)
+diff --git a/v60/tl42.py b/v60/tl42.py
+index b74f7863..c4cf1fa5 100644
+--- a/v60/tl42.py
++++ b/v60/tl42.py
+@@ -2,8 +2,8 @@ TXT="""0 C ba5@.3|2.5 I close|7.6 C ba1@1.7|10.4 C pa1|12.6 I clk|16.9 C pd1|19.
+ 49.5 M city|56.3 M front|63.9 S halves|71.0 S three|81.5 C pa3|84.1 C ta2|87.2 M det|92.2 C ce1|94.4 S count|103.6 C ze1|105.55 X zel|109.72 C ge1|115.6 C ge2|118.4 C ca2|121.2 C cb2|123.75 X ger|123.83 C mi1|126.4 C tr1|129.1 C ch1|131.3 C cc1|133.7 C pc1
+ 138.0 I crew|147.1 C pe2|150.55 X zl2|150.63 C pe3|153.6 C pg1|156.6 C sb2|160.0 C cr1|164.4 C cr2|168.2 C cr3|172.1 C ca3|175.5 C cd1|178.2 C ja1|183.0 I jet|188.9 I hole|195.7 C cb1|197.7 C cf2|200.4 C cc2|203.0 I loop|207.0 C ba2|210.6 C dc2
+ 212.7 M north|216.1 C ck1|220.7 C ck2|224.1 M det2|232.5 C kr1|236.5 C kr4|238.5 C kr2|241.4 C ki3|244.8 C ki1|247.9 C ki2|250.9 C ka1|252.6 M kan|257.9 M six|263.8 M west|277.7 M blog|286.6 C dc3|289.3 C ca4|292.0 C tr2|295.3 C tr3|299.0 C dd1|302.0 C ad1@.4|304.7 M ad
+-312.5 C ad2|314.6 C ja2|316.5 C pg2|319.2 C dd2|322.2 C pd1@1|325.0 C ba4|327.2 C fe1|333.05 X fed|340.4 I 144|350.1 C ch2|354.0 I conc|359.5 C pa4|362.1 C ua4|364.6 C pa2|367.2 C pb2|370.7 C ci1|375.1 C ci2|380.0 C ba5|384.0 C bo3|387.8 C sa2|390.2 C ta1|393.2 C pb1@1
+-394.9 I cal|402.8 C bb2|407.6 C da1|411.2 C sa5|415.4 C ua1|418.9 C ua3|422.9 C cr4|425.2 M crim|434.3 C sb1|437.5 C cr1@1|441.6 I two|448.9 C ch4|451.3 C na2|455.2 C ua5|458.1 S adm|464.2 C pg1|466.9 C ca2|468.8 C ua2|473.4 C ua3@1|477.8 C da2|480.5 C cd3|483.3 C sa1|486.2 X sem
++312.5 C ad2|314.6 C ja2|316.5 C pg2|319.2 C dd2|322.2 C pd1@1|325.0 C ba4|327.2 C fe1|333.05 X fed|340.4 I 144|350.1 C ch2|354.0 I conc|359.5 C pa4|362.1 C ua4|364.6 C pa2|367.2 C pb2|370.7 C ci1|375.1 C ci2|380.0 C ba5|386.05 C bo3|388.6 C sa2|391.2 C ta1|393.4 C pb1@1
++394.9 I cal|402.8 C bb2|407.6 C da1|411.2 C sa5|415.4 C ua1|418.9 C ua3|422.9 C cr4|425.2 M crim|434.3 C sb1|437.5 C cr1@1|441.6 I two|448.9 C ch4|451.3 C na2|455.2 C ua5|458.1 S adm|464.2 C pg1|468.8 C ua2|473.4 C ua3@1|477.8 C da2|480.5 C cd3|483.3 C sa1|486.2 X sem
+ 486.4 C ua4|489.6 C bo2|493.0 C bo1|495.2 C mi4|499.0 C mi2|502.0 C bd1|504.1 C bc4|507.3 S cut|514.6 I fill|522.0 C pa1|526.4 C pc2@1|528.3 C ba3|532.2 C na1@1|534.8 S old|540.0 S pho|543.9 C bo3|547.5 C pc1@1|551.0 C ba2@1|553.1 I w1|559.9 I w2|565.4 C pa4
+ 570.2 M w3|581.2 C su1|584.1 C ic1|587.0 I com|593.7 C ua1@1|596.7 C ca1|600.3 C ba1@1.8|603.9 C cr2@1|606.4 C pc3@.5|609.3 C ba3@1"""
+ SEC=[(44.8,'ONE CITY, THREE CROSSINGS'),(133.7,'THE LAST BRIDGE'),(172.1,'DAMAGED, NOT DESTROYED'),(216.1,'UP THE RIVER'),(322.2,'THE 48 HOURS'),(380.0,'LAST TIME'),(422.9,'RUSSIA’S BRIDGE'),(451.3,'HOW QUIET WAS IT?'),(551.0,'WHAT TO WATCH')]
+diff --git a/v60/voice_map.json b/v60/voice_map.json
+index 6e0d3576..292790a6 100644
+--- a/v60/voice_map.json
++++ b/v60/voice_map.json
+@@ -1 +1 @@
+-{"seg": [[0, 105.62, 0], [109.72, 123.82, 114.43], [123.82, 150.62, 136.16], [150.62, 333.12, 171.05], [340.38, 486.28, 364.01], [486.28, 612.2, 517.52]], "clips": {"zel": [105.8, 114.25, -9.0, 0.0], "ger": [128.71, 135.98, 3.7, 3.68], "zl2": [163.14, 170.87, -6.6, 54.82], "fed": [353.73, 363.83, -8.2, 0.0], "sem": [510.09, 517.34, -6.1, 18.2]}, "end": 643.44}
+\ No newline at end of file
++{"seg": [[0, 105.62, 0], [109.72, 123.82, 114.43], [123.82, 150.62, 136.16], [150.62, 333.12, 171.05], [340.38, 383.75, 364.01], [386.05, 397.3, 407.38], [399.55, 466.72, 418.63], [468.45, 486.28, 485.8], [486.28, 612.2, 511.24]], "clips": {"zel": [105.8, 114.25, -9.0, 0.0], "ger": [128.71, 135.98, 3.7, 3.68], "zl2": [163.14, 170.87, -6.6, 54.82], "fed": [353.73, 363.83, -8.2, 0.0], "sem": [503.81, 511.06, -6.1, 18.2]}, "end": 637.1600000000001}
+\ No newline at end of file

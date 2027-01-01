@@ -1,8 +1,7 @@
 NORTHBOUND 42 - UPLOAD TEXT
 
-TITLE (two options)
-(1) My judgment (recommended): Putin Is Cutting A City In Half — Then Ukraine Shuts Its Own Bridge
-(2) Data / lessons: Russia Hits 6 Bridges In 12 Days — Then Ukraine Shuts Its Own For 48 Hours
+TITLE (chosen by the owner, 2 January 2027)
+Putin Is Trying To Cut This City In Half And Only One Bridge Is Left
 
 THUMBNAIL TEXT (two options, full sentence, centred in the white bar)
 (1) My judgment: WHY DID UKRAINE CLOSE IT?
