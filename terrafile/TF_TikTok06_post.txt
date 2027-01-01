@@ -5,7 +5,11 @@ A dead Russian airbase is moving again, one drone hour from a NATO capital. Woul
 
 #russia #nato #estonia #drone #military
 
-Sources: Kyiv Independent, LB.ua, Meduza, UNITED24 Media, Reflect (Estonia), ITV News, Kyiv Post.
+Sources: Kyiv Independent, UNITED24 Media, Reflect, ITV News, Kyiv Post.
+Footage: ITV News, TV3 Estonia, Lampa Znaniy, Government of Estonia, Tallinn walk 2022 (archive).
+Satellite: Copernicus Sentinel-2, September 2025 and October 2026. Maps: Sentinel-2 cloudless by EOX, Natural Earth. Drones and the satellite on the maps are illustrations.
+
+AI LABEL: ON
 
 FACTS AND HOW THEY ARE KNOWN (checked 2 January 2027)
 - Smuravyevo closed in 2010, storage yard cleared in spring 2026: satellite pictures found by the account Shells and Steel. https://united24media.com/world/russia-is-quietly-expanding-military-infrastructure-near-natos-eastern-border-with-estonia-24922
@@ -17,4 +21,3 @@ FACTS AND HOW THEY ARE KNOWN (checked 2 January 2027)
 PICTURES
 Our own crops of Copernicus Sentinel-2, 7 September 2025 and 22 October 2026 (tile 35VNF). Real clips: 21_01, 21_02 (Geran-2 from a pickup, 2025), 21_03, ITV trenches, Estonian Defence Forces. No Northbound footage.
 
-AI LABEL: ON if any AI cut-out is used.
