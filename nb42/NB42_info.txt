@@ -17,7 +17,7 @@ RECHECK BEFORE THE RENDER AND AGAIN BEFORE UPLOAD
 - New comments under NB41 that answer CARELESS or NOWHERE LEFT TO HIDE. If a better one appears, it replaces KDM.
 
 HOW THIS SCRIPT FOLLOWS THE LOCKED NB40 STYLE
-- Opens with a person and a scene. Main question at about 0:15. First official's name only after 2 minutes.
+- NEWS pattern, not the Terrafile pattern: opens with the event, the hour and the place. No person's family story anywhere. Main question at about 0:18. First official's name at about 1:50.
 - One question for the whole video: why close a bridge when nobody is shooting? The likely answer comes at about 6:00, the full one at about 9:00.
 - One place: Zaporizhzhia. The other cities get about 40 seconds.
 - Minute 2:45: surprising fact (repair crew hit again), one-line question, next hook. "Subscribe" is spoken only at the end. Small Subscribe button on screen at 2:45.
@@ -28,7 +28,7 @@ WHAT IS PROVEN AND WHAT IS OUR READING
 - Our reading, said as such in the script: the closure is for repairs. No Ukrainian official has confirmed it.
 
 PRONUNCIATION - test these in ElevenLabs first
-Zaporizhzhia, Dnipro, Zelensky, Cherkasy, Kremenchuk, Hanna Shkulipa, Ivan Fedorov, IntelliNews
+Zaporizhzhia, Dnipro, Zelensky, Gerasimov, Cherkasy, Kremenchuk, Kaniv, Kinzhal, Ivan Fedorov, IntelliNews
 (The bridge's own name, Preobrazhensky, is not in the voice-over. It goes on the map.)
 
 VIEWER NAMED IN THIS VIDEO (real screenshot needed)
@@ -37,15 +37,17 @@ VIEWER NAMED IN THIS VIDEO (real screenshot needed)
 SOURCES
 Bridge closed for 48 hours: https://zp.gov.ua/news/414959-mist-preobrazenskogo-timcasovo-perekrito ; https://www.inform.zp.ua/uk/2026/12/31/413410_mist-preobrazhenskogo-v-zaporizhzhi-perekryly-do-1-sichnya
 Russian channel, "like last time": https://newsagentdata.com/news/a/1566978512-most-preobrazhenskogo-v-zaporozhe-peremirie-soblyudaet
-Three crossings, the woman on the bridge, Hanna Shkulipa, 700,000 people, distance to the front: https://meduza.io/en/feature/2026/12/22/as-russia-intensifies-attacks-on-zaporizhzhia-knocking-out-bridges-across-the-dnipro-the-city-prepares-to-function-as-two-separate-halves
-20 minutes, 4 to 5 hours: https://www.euronews.com/2026/12/23/what-is-happening-in-zaporizhzhia-the-southern-ukrainian-city-russia-wants-to-cut-in-two
-Walking over the dam, the man with cancer, "fine since Sunday", secret plan, helicopters and boats: https://en.lb.ua/news/2026/12/30/56878_everyone_tries_home_7_8pm_life.html
+Three crossings, 700,000 people, distance to the front: https://meduza.io/en/feature/2026/12/22/as-russia-intensifies-attacks-on-zaporizhzhia-knocking-out-bridges-across-the-dnipro-the-city-prepares-to-function-as-two-separate-halves
+20 minutes, 4 to 5 hours, more than 5,000 strikes in one week: https://www.euronews.com/2026/12/23/what-is-happening-in-zaporizhzhia-the-southern-ukrainian-city-russia-wants-to-cut-in-two
+"Fine since Sunday", buses and the dam, secret plan, helicopters and boats: https://en.lb.ua/news/2026/12/30/56878_everyone_tries_home_7_8pm_life.html
 Repair crew hit, "two Zaporizhzhias": https://newsukraine.rbc.ua/news/zelenskyy-reveals-russia-s-plan-to-cut-zaporizhzhia-1797951056.html
 Fedorov, a jet drone every 20 minutes: https://www.inform.zp.ua/uk/2026/12/20/411988_problema-z-mostamy-u-zaporizhzhi-zagostryuyetsya-fedorov-rozpoviv-shho-bude-z-transportom
 Cannot destroy, only keep closed: https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-22-2026
-Six bridges in 12 days, Kremenchuk: https://euromaidanpress.com/2026/12/23/russia-attacks-at-least-six-bridges-over-dnipro-river-in-12-days-one-strike-halts-traffic-for-hours-in-central-city-of-kremenchuk/
+Six bridges in 12 days, Kremenchuk, Gerasimov's report to Putin (seven bridges): https://euromaidanpress.com/2026/12/23/russia-attacks-at-least-six-bridges-over-dnipro-river-in-12-days-one-strike-halts-traffic-for-hours-in-central-city-of-kremenchuk/
 Cherkasy, 248 km, analyst on supplies and air defense: https://www.intellinews.com/battle-for-the-bridges-russia-hammers-dnipro-crossings-slows-ukraines-logisitics/
-Kremenchuk targeted again on 30 December: https://www.osw.waw.pl/en/publikacje/analyses/2026-12-30/christmas-ceasefire-day-1771-war
+Kremenchuk and Kaniv on 30 December, Kinzhal for the first time in six months: https://www.osw.waw.pl/en/publikacje/analyses/2026-12-30/christmas-ceasefire-day-1771-war
+Blogger's claim, supplies through another city (nearly 200 km more): https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-21-2026
+Two ways around Cherkasy: https://thepage.ua/ua/news/cherkasy-damba-perekryta-ataka-1-grudnia-2026/amp
 Russia's reason for hitting bridges: https://www.arabnews.com/world/russia-says-bridge-span-collapses-after-strikes-near-ukraines-cherkasy-3014779
 Crimean Bridge opened to cars at Christmas: https://kyivindependent.com/russia-reopens-then-closes-crimean-bridge-to-car-traffic-within-hours/
 31 December in Zaporizhzhia, 46,000 without power, drones at the administration building: https://www.inform.zp.ua/uk/2026/12/31/413538_pidsumky-31-grudnya-v-zaporizhzhi
