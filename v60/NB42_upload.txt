@@ -1,0 +1,41 @@
+NORTHBOUND 42 - UPLOAD TEXT
+
+TITLE (two options)
+(1) My judgment (recommended): Putin Is Cutting A City In Half — Then Ukraine Shuts Its Own Bridge
+(2) Data / lessons: Russia Hits 6 Bridges In 12 Days — Then Ukraine Shuts Its Own For 48 Hours
+
+THUMBNAIL TEXT (two options, full sentence, centred in the white bar)
+(1) My judgment: WHY DID UKRAINE CLOSE IT?
+(2) Data / lessons: PUTIN IS CUTTING A CITY IN HALF
+AI images in the video -> "Altered or synthetic content" = YES
+
+DESCRIPTION
+On December 30, one minute before the New Year truce, Ukraine closed its own main bridge in Zaporizhzhia, a city of about 700,000 people. It was closed for exactly as long as the truce: 48 hours. The official reason was two words: "technical reasons". Russia has been hitting the crossings in this city for weeks, and by December 22, two of the three no longer worked. So why close the last one on the quietest night of the year? This video follows the bridges over the Dnipro: the repair crew that was hit while it was working, the cheap jet drones that don't destroy a bridge but keep it broken, the detour of 154 miles at Cherkasy, and what Russia did with its own bridge in Crimea during the Christmas truce.
+
+What is claimed and what is confirmed: the closing of the bridge and its times come from the Zaporizhzhia regional administration. That the 48 hours were used for repairs is our reading; no Ukrainian official has confirmed it. The strike on the repair crew is the account of Volodymyr Zelensky. Valery Gerasimov's numbers are Russian claims. The longer supply route is the claim of a Russian military blogger and is not confirmed. Each side says the other broke the truce. We could not check those claims ourselves. Facts are as of January 1, 2027.
+
+Chapters
+0:00 Ukraine closes its own bridge
+0:44 One city, three crossings
+2:26 The last bridge, and the crew that was hit
+3:12 Damaged, not destroyed
+3:56 Up the river: Cherkasy, Kremenchuk, Kaniv
+5:42 What 48 hours are good for
+6:43 What happened after the last truce
+7:26 Russia did the same in Crimea
+7:54 How quiet was the truce?
+9:42 Three things to watch
+
+Sources: Zaporizhzhia Regional Administration; Inform.zp.ua; Meduza; Euronews; LB.ua; RBC-Ukraine; Institute for the Study of War / Critical Threats; Euromaidan Press; IntelliNews; OSW; The Page; Arab News; Kyiv Independent.
+All links: https://northboundsources.org/ep42/
+
+Footage: Office of the President of Ukraine; kremlin.ru; Ivan Fedorov; Suspilne Zaporizhzhia; Ukrainian Witness; Security Service of Ukraine; State Border Guard Service of Ukraine; State Emergency Service of Ukraine; National Police of Ukraine; Ministry of Defence of Ukraine (Breeze); Russian Ministry of Defence; Kakha Mogeladze; 1newszp; Telegraf; narineryzhak; mitroxa.kam; agroraymoto.zp; Dmytro Gordon; Zmist; Cherkasy and Zaporizhzhia eyewitness videos via Telegram; Flying Over; VEL City Bike; Road Service of the Zaporizhzhia Region. Photos: Inform.zp.ua; archive photo of the destroyed bridge, 1946. Satellite: Copernicus Sentinel-2, 6 December 2026. Maps: Sentinel-2 cloudless by EOX (Copernicus data 2016), Natural Earth.
+Archive footage is labelled on screen. The bridge, crane, truck, barrier and drone images in the illustrations are AI-made. Routes and the front line are approximate.
+
+#Ukraine #Russia #Zaporizhzhia #Dnipro #Putin #Zelensky #Kremenchuk #Cherkasy #CrimeanBridge #NewYearTruce #WarNews #Northbound
+
+TAGS
+zaporizhzhia bridge, zaporizhzhia, preobrazhensky bridge, ukraine bridge closed, russia strikes bridges, dnipro bridges, new year truce ukraine russia, kremenchuk bridge, cherkasy bridge, zelensky, gerasimov, putin, jet drone ukraine, geran jet drone, crimean bridge, kinzhal missile, ukraine war news, northbound
+
+PINNED COMMENT
+Who runs out of bridges first: UKRAINE, or RUSSIA? Tell me why. The best answer goes in my next video.

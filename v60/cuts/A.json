@@ -1,0 +1,1402 @@
+[
+{
+"name": "pa1",
+"src": "r2_02",
+"start": 0,
+"dur": 5,
+"crop": [
+0,
+0.2,
+1,
+0.31640625
+],
+"cap": "Preobrazhensky Bridge, Zaporizhzhia, 29 Dec 2026 · Kakha Mogeladze"
+},
+{
+"name": "pa2",
+"src": "r2_02",
+"start": 5.4,
+"dur": 5,
+"crop": [
+0,
+0.16,
+1,
+0.31640625
+],
+"cap": "Preobrazhensky Bridge, Zaporizhzhia, 29 Dec 2026 · Kakha Mogeladze"
+},
+{
+"name": "pa3",
+"src": "r2_02",
+"start": 22,
+"dur": 4.6,
+"crop": [
+0,
+0.18,
+1,
+0.31640625
+],
+"cap": "Preobrazhensky Bridge, Zaporizhzhia, 29 Dec 2026 · Kakha Mogeladze"
+},
+{
+"name": "pa4",
+"src": "r2_02",
+"start": 30.5,
+"dur": 5,
+"crop": [
+0,
+0.15,
+1,
+0.31640625
+],
+"cap": "Preobrazhensky Bridge, Zaporizhzhia, 29 Dec 2026 · Kakha Mogeladze"
+},
+{
+"name": "pb1",
+"src": "r2_01",
+"start": 0.2,
+"dur": 4,
+"crop": [
+0,
+0.16,
+1,
+0.31640625
+],
+"cap": "Preobrazhensky Bridge, Zaporizhzhia, 29 Dec 2026 · 1newszp"
+},
+{
+"name": "pb2",
+"src": "r2_01",
+"start": 4.2,
+"dur": 3.6,
+"crop": [
+0,
+0.22,
+1,
+0.31640625
+],
+"cap": "Preobrazhensky Bridge, Zaporizhzhia, 29 Dec 2026 · 1newszp"
+},
+{
+"name": "pc1",
+"src": "r4_02",
+"start": 0,
+"dur": 5,
+"crop": [
+0.05,
+0.16,
+0.9,
+0.28476562499999997
+],
+"cap": "Repair work, Preobrazhensky Bridge, Zaporizhzhia · Telegraf"
+},
+{
+"name": "pc2",
+"src": "r4_02",
+"start": 10.5,
+"dur": 5,
+"crop": [
+0.05,
+0.2,
+0.9,
+0.28476562499999997
+],
+"cap": "Repair work, Preobrazhensky Bridge, Zaporizhzhia · Telegraf"
+},
+{
+"name": "pc3",
+"src": "r4_02",
+"start": 16.5,
+"dur": 5,
+"crop": [
+0.05,
+0.16,
+0.9,
+0.28476562499999997
+],
+"cap": "Repair work, Preobrazhensky Bridge, Zaporizhzhia · Telegraf"
+},
+{
+"name": "pc4",
+"src": "r4_02",
+"start": 23,
+"dur": 4.6,
+"crop": [
+0,
+0.16,
+1,
+0.31640625
+],
+"cap": "Repair work, Preobrazhensky Bridge, Zaporizhzhia · Telegraf"
+},
+{
+"name": "pd1",
+"src": "r4_04",
+"start": 0.2,
+"dur": 4.6,
+"crop": [
+0,
+0.2,
+1,
+0.31640625
+],
+"cap": "Preobrazhensky Bridge, Zaporizhzhia · posted 31 Dec 2026"
+},
+{
+"name": "pd2",
+"src": "r4_04",
+"start": 5,
+"dur": 4.4,
+"crop": [
+0,
+0.3,
+1,
+0.31640625
+],
+"cap": "Preobrazhensky Bridge, Zaporizhzhia · posted 31 Dec 2026"
+},
+{
+"name": "pe1",
+"src": "r1_15",
+"start": 5,
+"dur": 5,
+"crop": [
+0.22,
+0,
+0.56,
+0.56
+],
+"cap": "Preobrazhensky Bridge, Zaporizhzhia, 15 Dec 2026 · dashcam"
+},
+{
+"name": "pe2",
+"src": "r1_15",
+"start": 15.5,
+"dur": 5,
+"crop": [
+0.22,
+0,
+0.56,
+0.56
+],
+"cap": "Preobrazhensky Bridge, Zaporizhzhia, 15 Dec 2026 · dashcam"
+},
+{
+"name": "pe3",
+"src": "r1_15",
+"start": 22.5,
+"dur": 5,
+"crop": [
+0.22,
+0,
+0.56,
+0.56
+],
+"cap": "Preobrazhensky Bridge, Zaporizhzhia, 15 Dec 2026 · dashcam"
+},
+{
+"name": "pg1",
+"src": "r2_05",
+"start": 0,
+"dur": 3.2,
+"crop": null,
+"cap": "Strike on a bridge in Zaporizhzhia, December 2026 · Russian Defence Ministry"
+},
+{
+"name": "pg2",
+"src": "r2_05",
+"start": 5,
+"dur": 3,
+"crop": null,
+"cap": "Strike on a bridge in Zaporizhzhia, December 2026 · Russian Defence Ministry"
+},
+{
+"name": "pg3",
+"src": "r2_05",
+"start": 9,
+"dur": 3.4,
+"crop": null,
+"cap": "Over Zaporizhzhia, December 2026 · Russian Defence Ministry"
+},
+{
+"name": "ph1",
+"src": "r1_14",
+"start": 27.3,
+"dur": 5,
+"crop": [
+0.04,
+0.13,
+0.84,
+0.84
+],
+"cap": "Zaporizhzhia, December 2026 · dashcam"
+},
+{
+"name": "ph2",
+"src": "r1_14",
+"start": 33,
+"dur": 5,
+"crop": [
+0.04,
+0.13,
+0.84,
+0.84
+],
+"cap": "Zaporizhzhia, December 2026 · dashcam"
+},
+{
+"name": "ca1",
+"src": "r6_11",
+"start": 0.5,
+"dur": 4,
+"crop": [
+0.1,
+0,
+0.72,
+0.72
+],
+"cap": "Cable-stayed bridge, Zaporizhzhia, 17 Dec 2026 · via Telegram"
+},
+{
+"name": "ca2",
+"src": "r6_11",
+"start": 10.5,
+"dur": 5,
+"crop": [
+0,
+0,
+0.74,
+0.74
+],
+"cap": "Cable-stayed bridge, Zaporizhzhia, 17 Dec 2026 · via Telegram"
+},
+{
+"name": "ca3",
+"src": "r6_11",
+"start": 16.5,
+"dur": 5,
+"crop": [
+0.2,
+0,
+0.78,
+0.78
+],
+"cap": "Cable-stayed bridge, Zaporizhzhia, 17 Dec 2026 · via Telegram"
+},
+{
+"name": "ca4",
+"src": "r6_11",
+"start": 22,
+"dur": 5,
+"crop": [
+0.05,
+0,
+0.74,
+0.74
+],
+"cap": "Cable-stayed bridge, Zaporizhzhia, 17 Dec 2026 · via Telegram"
+},
+{
+"name": "cb1",
+"src": "r6_12",
+"start": 0.8,
+"dur": 4.4,
+"crop": null,
+"cap": "Zaporizhzhia, 21 Dec 2026 · via Telegram"
+},
+{
+"name": "cb2",
+"src": "r6_12",
+"start": 5.2,
+"dur": 4.4,
+"crop": null,
+"cap": "Zaporizhzhia, 21 Dec 2026 · via Telegram"
+},
+{
+"name": "cc1",
+"src": "r2_13",
+"start": 1,
+"dur": 3.6,
+"crop": [
+0,
+0.22,
+1,
+0.31640625
+],
+"cap": "Zaporizhzhia, 18 Dec 2026 · narineryzhak"
+},
+{
+"name": "cc2",
+"src": "r2_13",
+"start": 6,
+"dur": 4.6,
+"crop": [
+0,
+0.24,
+1,
+0.31640625
+],
+"cap": "Zaporizhzhia, 18 Dec 2026 · narineryzhak"
+},
+{
+"name": "cc3",
+"src": "r2_13",
+"start": 16,
+"dur": 4.4,
+"crop": [
+0,
+0.26,
+1,
+0.31640625
+],
+"cap": "Zaporizhzhia, 18 Dec 2026 · narineryzhak"
+},
+{
+"name": "cd1",
+"src": "r2_14",
+"start": 0,
+"dur": 4.4,
+"crop": [
+0,
+0.3,
+1,
+0.31640625
+],
+"cap": "Zaporizhzhia, 12 Dec 2026 · mitroxa.kam"
+},
+{
+"name": "cd2",
+"src": "r2_14",
+"start": 7,
+"dur": 4.2,
+"crop": [
+0,
+0.34,
+1,
+0.31640625
+],
+"cap": "Zaporizhzhia, 12 Dec 2026 · mitroxa.kam"
+},
+{
+"name": "cd3",
+"src": "r2_14",
+"start": 12,
+"dur": 4.6,
+"crop": [
+0,
+0.26,
+1,
+0.31640625
+],
+"cap": "Zaporizhzhia, 12 Dec 2026 · mitroxa.kam"
+},
+{
+"name": "ce1",
+"src": "r5_01",
+"start": 0,
+"dur": 3.6,
+"crop": [
+0,
+0.4,
+1,
+0.31640625
+],
+"cap": "Zaporizhzhia, December 2026 · eyewitness video"
+},
+{
+"name": "ce2",
+"src": "r5_01",
+"start": 4,
+"dur": 3.6,
+"crop": [
+0,
+0.36,
+1,
+0.31640625
+],
+"cap": "Zaporizhzhia, December 2026 · eyewitness video"
+},
+{
+"name": "cf1",
+"src": "r5_02",
+"start": 3.6,
+"dur": 5,
+"crop": [
+0,
+0.3,
+1,
+0.31640625
+],
+"cap": "Dam road, Zaporizhzhia, 15 Dec 2026 · eyewitness video"
+},
+{
+"name": "cf2",
+"src": "r5_02",
+"start": 9.5,
+"dur": 5,
+"crop": [
+0,
+0.34,
+1,
+0.31640625
+],
+"cap": "Dam road, Zaporizhzhia, 15 Dec 2026 · eyewitness video"
+},
+{
+"name": "cg1",
+"src": "r6_01",
+"start": 4.5,
+"dur": 5,
+"crop": [
+0,
+0.3,
+1,
+0.31640625
+],
+"cap": "Cable-stayed bridge, Zaporizhzhia, December 2026 · dashcam"
+},
+{
+"name": "cg2",
+"src": "r6_01",
+"start": 14.5,
+"dur": 5,
+"crop": [
+0,
+0.34,
+1,
+0.31640625
+],
+"cap": "Cable-stayed bridge, Zaporizhzhia, December 2026 · dashcam"
+},
+{
+"name": "ch1",
+"src": "r4_01",
+"start": 0,
+"dur": 5,
+"crop": [
+0,
+0.2,
+1,
+0.31640625
+],
+"cap": "Cable-stayed bridge, Zaporizhzhia, 17 Dec 2026 · via Telegram"
+},
+{
+"name": "ch2",
+"src": "r4_01",
+"start": 29,
+"dur": 5,
+"crop": [
+0,
+0.14,
+1,
+0.31640625
+],
+"cap": "Cable-stayed bridge, Zaporizhzhia, 17 Dec 2026 · via Telegram"
+},
+{
+"name": "ch3",
+"src": "r4_01",
+"start": 37,
+"dur": 5,
+"crop": [
+0,
+0.18,
+1,
+0.31640625
+],
+"cap": "Cable-stayed bridge, Zaporizhzhia, 17 Dec 2026 · via Telegram"
+},
+{
+"name": "ch4",
+"src": "r4_01",
+"start": 9,
+"dur": 5,
+"crop": [
+0,
+0.2,
+1,
+0.31640625
+],
+"cap": "Cable-stayed bridge, Zaporizhzhia, 17 Dec 2026 · via Telegram"
+},
+{
+"name": "ci1",
+"src": "r4_03",
+"start": 7.5,
+"dur": 5,
+"crop": [
+0,
+0.1,
+0.86,
+0.5
+],
+"cap": "Zaporizhzhia, 13 Dec 2026 · via Telegram"
+},
+{
+"name": "ci2",
+"src": "r4_03",
+"start": 19,
+"dur": 5,
+"crop": [
+0,
+0.1,
+0.86,
+0.5
+],
+"cap": "Zaporizhzhia, 13 Dec 2026 · via Telegram"
+},
+{
+"name": "da1",
+"src": "r5_11",
+"start": 2.5,
+"dur": 5,
+"crop": [
+0,
+0.34,
+1,
+0.31640625
+],
+"cap": "Dam crossing, Zaporizhzhia, 21 Dec 2026 · Dmytro Gordon"
+},
+{
+"name": "da2",
+"src": "r5_11",
+"start": 19,
+"dur": 5,
+"crop": [
+0,
+0.28,
+1,
+0.31640625
+],
+"cap": "Dam crossing, Zaporizhzhia, 21 Dec 2026 · Dmytro Gordon"
+},
+{
+"name": "da3",
+"src": "r5_11",
+"start": 47,
+"dur": 5,
+"crop": [
+0,
+0.36,
+1,
+0.31640625
+],
+"cap": "Dam crossing, Zaporizhzhia, 21 Dec 2026 · Dmytro Gordon"
+},
+{
+"name": "db1",
+"src": "r5_12",
+"start": 1,
+"dur": 4.6,
+"crop": [
+0,
+0.4,
+1,
+0.31640625
+],
+"cap": "Dam crossing, Zaporizhzhia, 21 Dec 2026 · via Telegram"
+},
+{
+"name": "db2",
+"src": "r5_12",
+"start": 16,
+"dur": 4,
+"crop": [
+0,
+0.42,
+1,
+0.31640625
+],
+"cap": "Dam crossing, Zaporizhzhia, 21 Dec 2026 · via Telegram"
+},
+{
+"name": "dc2",
+"src": "r7_02",
+"start": 65,
+"dur": 5,
+"crop": [
+0,
+0.38,
+1,
+0.31640625
+],
+"cap": "Zaporizhzhia, 21 Dec 2026 · eyewitness video"
+},
+{
+"name": "dc3",
+"src": "r7_02",
+"start": 74.5,
+"dur": 5,
+"crop": [
+0,
+0.34,
+1,
+0.31640625
+],
+"cap": "Zaporizhzhia, 21 Dec 2026 · eyewitness video"
+},
+{
+"name": "dd1",
+"src": "r1_16",
+"start": 10.5,
+"dur": 4.5,
+"crop": [
+0.08,
+0.14,
+0.84,
+0.84
+],
+"cap": "Near the dam, Zaporizhzhia, December 2026 · dashcam"
+},
+{
+"name": "dd2",
+"src": "r1_16",
+"start": 25,
+"dur": 5,
+"crop": [
+0.06,
+0.14,
+0.62,
+0.62
+],
+"cap": "Near the dam, Zaporizhzhia, December 2026 · dashcam"
+},
+{
+"name": "ta1",
+"src": "r2_15",
+"start": 1.5,
+"dur": 5,
+"crop": [
+0,
+0.3,
+1,
+0.28125
+],
+"cap": "Traffic in Zaporizhzhia, December 2026 · agroraymoto.zp"
+},
+{
+"name": "ta2",
+"src": "r2_15",
+"start": 16,
+"dur": 5,
+"crop": [
+0,
+0.32,
+1,
+0.28125
+],
+"cap": "Traffic in Zaporizhzhia, December 2026 · agroraymoto.zp"
+},
+{
+"name": "sa1",
+"src": "r7_12",
+"start": 4,
+"dur": 3.6,
+"crop": [
+0.06,
+0.12,
+0.74,
+0.66
+],
+"cap": "Zaporizhzhia, December 2026 · Suspilne Zaporizhzhia"
+},
+{
+"name": "sa2",
+"src": "r7_12",
+"start": 29.2,
+"dur": 4,
+"crop": [
+0.06,
+0.12,
+0.74,
+0.66
+],
+"cap": "Zaporizhzhia, December 2026 · Suspilne Zaporizhzhia"
+},
+{
+"name": "sa3",
+"src": "r7_12",
+"start": 77.6,
+"dur": 4,
+"crop": [
+0,
+0.1,
+0.78,
+0.7
+],
+"cap": "Zaporizhzhia, December 2026 · Suspilne Zaporizhzhia"
+},
+{
+"name": "sa4",
+"src": "r7_03",
+"start": 111,
+"dur": 3.5,
+"crop": [
+0.14,
+0.02,
+0.74,
+0.74
+],
+"cap": "Zaporizhzhia, December 2026 · Suspilne Zaporizhzhia"
+},
+{
+"name": "sa5",
+"src": "r7_03",
+"start": 210.5,
+"dur": 4.5,
+"crop": [
+0.14,
+0.02,
+0.74,
+0.74
+],
+"cap": "Zaporizhzhia, December 2026 · Suspilne Zaporizhzhia"
+},
+{
+"name": "sa6",
+"src": "CLIP2_01",
+"start": 18.6,
+"dur": 3.2,
+"crop": [
+0.16,
+0.1,
+0.68,
+0.68
+],
+"cap": "Zaporizhzhia, December 2026 · Suspilne Zaporizhzhia"
+},
+{
+"name": "ua1",
+"src": "r1_11",
+"start": 808,
+"dur": 5,
+"crop": [
+0,
+0.14,
+0.86,
+0.86
+],
+"cap": "Zaporizhzhia, December 2026 · Ukrainian Witness"
+},
+{
+"name": "ua2",
+"src": "r1_11",
+"start": 1708,
+"dur": 5,
+"crop": [
+0,
+0.14,
+0.86,
+0.86
+],
+"cap": "Zaporizhzhia, December 2026 · Ukrainian Witness"
+},
+{
+"name": "ua3",
+"src": "r1_11",
+"start": 2188,
+"dur": 5,
+"crop": [
+0,
+0.14,
+0.86,
+0.86
+],
+"cap": "Zaporizhzhia, December 2026 · Ukrainian Witness"
+},
+{
+"name": "ua4",
+"src": "r1_11",
+"start": 988,
+"dur": 5,
+"crop": [
+0,
+0.14,
+0.86,
+0.86
+],
+"cap": "Zaporizhzhia, December 2026 · Ukrainian Witness"
+},
+{
+"name": "ua5",
+"src": "r1_11",
+"start": 1348,
+"dur": 5,
+"crop": [
+0,
+0.14,
+0.86,
+0.86
+],
+"cap": "Zaporizhzhia, December 2026 · Ukrainian Witness"
+},
+{
+"name": "na1",
+"src": "r10_01",
+"start": 0,
+"dur": 5,
+"crop": [
+0,
+0.44,
+1,
+0.31640625
+],
+"cap": "Zaporizhzhia, 31 Dec 2026 · eyewitness video"
+},
+{
+"name": "na2",
+"src": "r10_01",
+"start": 5,
+"dur": 4,
+"crop": [
+0,
+0.4,
+1,
+0.31640625
+],
+"cap": "Zaporizhzhia, 31 Dec 2026 · eyewitness video"
+},
+{
+"name": "na3",
+"src": "r10_03",
+"start": 11.3,
+"dur": 4,
+"crop": [
+0,
+0.4,
+1,
+0.31640625
+],
+"cap": "Zaporizhzhia, December 2026 · eyewitness video"
+},
+{
+"name": "fe1",
+"src": "r10_04",
+"start": 8,
+"dur": 7,
+"crop": [
+0.06,
+0,
+0.84,
+0.8
+],
+"cap": "Ivan Fedorov, 31 Dec 2026 · Zaporizhzhia region"
+},
+{
+"name": "ze1",
+"src": "CLIP1_01",
+"start": 9.5,
+"dur": 5,
+"crop": [
+0,
+0.1,
+1,
+0.31640625
+],
+"cap": "Volodymyr Zelensky, 22 Dec 2026"
+},
+{
+"name": "ge1",
+"src": "CLIP4_01",
+"start": 8,
+"dur": 8,
+"crop": null,
+"cap": "Valery Gerasimov, 9 Dec 2026 · Kremlin"
+},
+{
+"name": "ge2",
+"src": "CLIP4_01",
+"start": 41.9,
+"dur": 6,
+"crop": null,
+"cap": "Gerasimov and Putin, 9 Dec 2026 · Kremlin"
+},
+{
+"name": "sb1",
+"src": "c2_01",
+"start": 1,
+"dur": 5,
+"crop": [
+0,
+0.16,
+0.84,
+0.84
+],
+"cap": "Crimean Bridge, November 2026 · Security Service of Ukraine"
+},
+{
+"name": "sb2",
+"src": "c2_01",
+"start": 10,
+"dur": 5,
+"crop": [
+0.05,
+0.14,
+0.84,
+0.84
+],
+"cap": "Crimean Bridge, November 2026 · Security Service of Ukraine"
+},
+{
+"name": "cr1",
+"src": "c1_03",
+"start": 14,
+"dur": 5,
+"crop": [
+0,
+0.28,
+1,
+0.31640625
+],
+"cap": "Crimean Bridge, 27 Dec 2026 · dashcam"
+},
+{
+"name": "cr2",
+"src": "c1_03",
+"start": 28,
+"dur": 5,
+"crop": [
+0,
+0.26,
+1,
+0.31640625
+],
+"cap": "Crimean Bridge, 27 Dec 2026 · dashcam"
+},
+{
+"name": "cr3",
+"src": "c1_03",
+"start": 40,
+"dur": 5,
+"crop": [
+0,
+0.28,
+1,
+0.31640625
+],
+"cap": "Crimean Bridge, 27 Dec 2026 · dashcam"
+},
+{
+"name": "cr4",
+"src": "c1_03",
+"start": 2,
+"dur": 5,
+"crop": [
+0,
+0.3,
+1,
+0.31640625
+],
+"cap": "Crimean Bridge, 27 Dec 2026 · dashcam"
+},
+{
+"name": "ck1",
+"src": "r8_01",
+"start": 0.5,
+"dur": 5,
+"crop": [
+0.04,
+0.28,
+0.82,
+0.46
+],
+"cap": "Cherkasy, 1 Dec 2026 · via Telegram"
+},
+{
+"name": "ck2",
+"src": "r8_01",
+"start": 8,
+"dur": 5,
+"crop": [
+0.04,
+0.28,
+0.82,
+0.46
+],
+"cap": "Cherkasy, 1 Dec 2026 · via Telegram"
+},
+{
+"name": "kr1",
+"src": "r9_02",
+"start": 26,
+"dur": 5,
+"crop": [
+0,
+0.28,
+1,
+0.31640625
+],
+"cap": "Kremenchuk, 22 Dec 2026 · via Telegram"
+},
+{
+"name": "kr2",
+"src": "r9_02",
+"start": 42,
+"dur": 5,
+"crop": [
+0,
+0.24,
+1,
+0.31640625
+],
+"cap": "Kremenchuk, 22 Dec 2026 · via Telegram"
+},
+{
+"name": "kr4",
+"src": "r9_03",
+"start": 22.4,
+"dur": 3.6,
+"crop": [
+0,
+0.16,
+1,
+0.31640625
+],
+"cap": "Kremenchuk, 22 Dec 2026 · Zmist"
+},
+{
+"name": "ka1",
+"src": "r9b_02",
+"start": 12,
+"dur": 5,
+"crop": null,
+"cap": "Kaniv power plant, 2020 (archive)"
+},
+{
+"name": "ki1",
+"src": "b3_02",
+"start": 8.1,
+"dur": 4.3,
+"crop": null,
+"cap": "MiG-31 with a Kinzhal, 2018 · Russian Defence Ministry (archive)"
+},
+{
+"name": "ki2",
+"src": "b3_01",
+"start": 33.6,
+"dur": 5,
+"crop": null,
+"cap": "Kinzhal launch, 2018 · Russian Defence Ministry (archive)"
+},
+{
+"name": "ki3",
+"src": "b3_01",
+"start": 26,
+"dur": 4,
+"crop": null,
+"cap": "MiG-31 with a Kinzhal, 2018 · Russian Defence Ministry (archive)"
+},
+{
+"name": "ja1",
+"src": "r11_04",
+"start": 3,
+"dur": 5,
+"crop": null,
+"cap": "Jet drone over Ukraine, September 2025 (archive)"
+},
+{
+"name": "ja2",
+"src": "r11_04",
+"start": 43,
+"dur": 5,
+"crop": null,
+"cap": "Jet drone over Ukraine, September 2025 (archive)"
+},
+{
+"name": "ba1",
+"src": "b1_16",
+"start": 37,
+"dur": 5,
+"crop": null,
+"cap": "Preobrazhensky Bridge, Zaporizhzhia (archive)"
+},
+{
+"name": "ba2",
+"src": "b1_16",
+"start": 53,
+"dur": 5,
+"crop": null,
+"cap": "Preobrazhensky Bridge, Zaporizhzhia (archive)"
+},
+{
+"name": "ba3",
+"src": "b1_16",
+"start": 69,
+"dur": 5,
+"crop": null,
+"cap": "Preobrazhensky Bridge, Zaporizhzhia (archive)"
+},
+{
+"name": "ba4",
+"src": "b1_11",
+"start": 73,
+"dur": 5,
+"crop": [
+0,
+0.02,
+1,
+0.96
+],
+"cap": "Preobrazhensky Bridge, Zaporizhzhia (archive)"
+},
+{
+"name": "ba5",
+"src": "b1_11",
+"start": 223,
+"dur": 5,
+"crop": [
+0,
+0.02,
+1,
+0.96
+],
+"cap": "Preobrazhensky Bridge, Zaporizhzhia (archive)"
+},
+{
+"name": "bb1",
+"src": "b6_13",
+"start": 3,
+"dur": 5,
+"crop": null,
+"cap": "Zaporizhzhia, 2022 (archive)"
+},
+{
+"name": "bb2",
+"src": "b6_13",
+"start": 64,
+"dur": 5,
+"crop": null,
+"cap": "Zaporizhzhia, 2022 (archive)"
+},
+{
+"name": "bb3",
+"src": "b6_13",
+"start": 90,
+"dur": 5,
+"crop": null,
+"cap": "Zaporizhzhia, 2022 (archive)"
+},
+{
+"name": "bb4",
+"src": "b6_13",
+"start": 74,
+"dur": 5,
+"crop": null,
+"cap": "Zaporizhzhia, 2022 (archive)"
+},
+{
+"name": "bc1",
+"src": "b1_14",
+"start": 18,
+"dur": 5,
+"crop": null,
+"cap": "The dam in Zaporizhzhia, 2019 (archive)"
+},
+{
+"name": "bc2",
+"src": "b1_14",
+"start": 57,
+"dur": 5,
+"crop": null,
+"cap": "The dam in Zaporizhzhia, 2019 (archive)"
+},
+{
+"name": "bc3",
+"src": "b1_12",
+"start": 100,
+"dur": 5,
+"crop": null,
+"cap": "Zaporizhzhia (archive)"
+},
+{
+"name": "bc4",
+"src": "b1_13",
+"start": 44,
+"dur": 5,
+"crop": null,
+"cap": "New bridge under construction, Zaporizhzhia (archive)"
+},
+{
+"name": "bd1",
+"src": "b6_14",
+"start": 12.5,
+"dur": 4,
+"crop": [
+0,
+0.12,
+0.84,
+0.84
+],
+"cap": "New bridge under construction, Zaporizhzhia, 2021 (archive)"
+},
+{
+"name": "bd2",
+"src": "b6_14",
+"start": 48,
+"dur": 4,
+"crop": [
+0,
+0.12,
+0.84,
+0.84
+],
+"cap": "Zaporizhzhia, 2021 (archive)"
+},
+{
+"name": "mi1",
+"src": "b6_01",
+"start": 75,
+"dur": 4,
+"crop": [
+0.1,
+0.06,
+0.86,
+0.86
+],
+"cap": "Army crossing on the Dnipro, 2017 (archive)"
+},
+{
+"name": "mi2",
+"src": "b6_01",
+"start": 41,
+"dur": 4,
+"crop": [
+0.1,
+0.06,
+0.86,
+0.86
+],
+"cap": "Army crossing on the Dnipro, 2017 (archive)"
+},
+{
+"name": "mi3",
+"src": "b6_02",
+"start": 132,
+"dur": 5,
+"crop": [
+0.1,
+0.06,
+0.86,
+0.86
+],
+"cap": "Army crossing on the Dnipro, 2016 (archive)"
+},
+{
+"name": "mi4",
+"src": "b6_02",
+"start": 160,
+"dur": 5,
+"crop": [
+0.1,
+0.06,
+0.86,
+0.86
+],
+"cap": "Army crossing on the Dnipro, 2016 (archive)"
+},
+{
+"name": "tr1",
+"src": "b6_03",
+"start": 20,
+"dur": 5,
+"crop": null,
+"cap": "Railway bridge over the Dnipro, Kyiv, 2020 (archive)"
+},
+{
+"name": "tr2",
+"src": "b6_12",
+"start": 93,
+"dur": 4,
+"crop": null,
+"cap": "Freight train, Ukraine (archive)"
+},
+{
+"name": "tr3",
+"src": "b6_12",
+"start": 155,
+"dur": 4,
+"crop": null,
+"cap": "Freight train, Ukraine (archive)"
+},
+{
+"name": "ad1",
+"src": "b5_01",
+"start": 35,
+"dur": 4,
+"crop": null,
+"cap": "Air defense team · State Border Guard Service of Ukraine"
+},
+{
+"name": "ad2",
+"src": "b5_01",
+"start": 130,
+"dur": 4,
+"crop": null,
+"cap": "Air defense team · State Border Guard Service of Ukraine"
+},
+{
+"name": "bo1",
+"src": "b4_02",
+"start": 47.5,
+"dur": 5,
+"crop": [
+0.1,
+0.12,
+0.86,
+0.86
+],
+"cap": "Rescue boat on the Dnipro, 2025 · State Emergency Service (archive)"
+},
+{
+"name": "bo2",
+"src": "b4_02",
+"start": 3,
+"dur": 5,
+"crop": [
+0.1,
+0.12,
+0.86,
+0.86
+],
+"cap": "Rescue boat on the Dnipro, 2025 · State Emergency Service (archive)"
+},
+{
+"name": "su1",
+"src": "su34_d8",
+"start": 0,
+"dur": 5.4,
+"crop": null,
+"cap": "Su-34, 2020 · Russian Defence Ministry (archive)"
+},
+{
+"name": "ic1",
+"src": "b8_01",
+"start": 8,
+"dur": 5,
+"crop": null,
+"cap": "The Dnipro in winter, Kyiv, 2023 (archive)"
+},
+{
+"name": "ic2",
+"src": "b8_02",
+"start": 28,
+"dur": 5,
+"crop": null,
+"cap": "The Dnipro in winter, Kyiv, 2021 (archive)"
+},
+{
+"name": "bo3",
+"src": "b2_15",
+"start": 51,
+"dur": 5,
+"crop": [
+0,
+0.05,
+0.86,
+0.86
+],
+"cap": "Zaporizhzhia, 24 Dec 2026 · National Police of Ukraine"
+}
+]

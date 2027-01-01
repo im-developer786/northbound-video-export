@@ -1,0 +1,10 @@
+TXT="""0 C ba5@.3|2.5 I close|7.6 C ba1@1.7|10.4 C pa1|12.6 I clk|16.9 C pd1|19.1 C pc3|21.1 S post|25.1 I tm|33.1 C na1|35.2 I tm2|40.6 C pb1|42.9 C pc2|44.8 C bb1|47.3 C sa4
+49.5 M city|56.3 M front|63.9 S halves|71.0 S three|81.5 C pa3|84.1 C ta2|87.2 M det|92.2 C ce1|94.4 S count|103.6 C ze1|105.55 X zel|109.72 C ge1|115.6 C ge2|118.4 C ca2|121.2 C cb2|123.75 X ger|123.83 C mi1|126.4 C tr1|129.1 C ch1|131.3 C cc1|133.7 C pc1
+138.0 I crew|147.1 C pe2|150.55 X zl2|150.63 C pe3|153.6 C pg1|156.6 C sb2|160.0 C cr1|164.4 C cr2|168.2 C cr3|172.1 C ca3|175.5 C cd1|178.2 C ja1|183.0 I jet|188.9 I hole|195.7 C cb1|197.7 C cf2|200.4 C cc2|203.0 I loop|207.0 C ba2|210.6 C dc2
+212.7 M north|216.1 C ck1|220.7 C ck2|224.1 M det2|232.5 C kr1|236.5 C kr4|238.5 C kr2|241.4 C ki3|244.8 C ki1|247.9 C ki2|250.9 C ka1|252.6 M kan|257.9 M six|263.8 M west|277.7 M blog|286.6 C dc3|289.3 C ca4|292.0 C tr2|295.3 C tr3|299.0 C dd1|302.0 C ad1@.4|304.7 M ad
+312.5 C ad2|314.6 C ja2|316.5 C pg2|319.2 C dd2|322.2 C pd1@1|325.0 C ba4|327.2 C fe1|333.05 X fed|340.4 I 144|350.1 C ch2|354.0 I conc|359.5 C pa4|362.1 C ua4|364.6 C pa2|367.2 C pb2|370.7 C ci1|375.1 C ci2|380.0 C ba5|384.0 C bo3|387.8 C sa2|390.2 C ta1|393.2 C pb1@1
+394.9 I cal|402.8 C bb2|407.6 C da1|411.2 C sa5|415.4 C ua1|418.9 C ua3|422.9 C cr4|425.2 M crim|434.3 C sb1|437.5 C cr1@1|441.6 I two|448.9 C ch4|451.3 C na2|455.2 C ua5|458.1 S adm|464.2 C pg1|466.9 C ca2|468.8 C ua2|473.4 C ua3@1|477.8 C da2|480.5 C cd3|483.3 C sa1|486.2 X sem
+486.4 C ua4|489.6 C bo2|493.0 C bo1|495.2 C mi4|499.0 C mi2|502.0 C bd1|504.1 C bc4|507.3 S cut|514.6 I fill|522.0 C pa1|526.4 C pc2@1|528.3 C ba3|532.2 C na1@1|534.8 S old|540.0 S pho|543.9 C bo3|547.5 C pc1@1|551.0 C ba2@1|553.1 I w1|559.9 I w2|565.4 C pa4
+570.2 M w3|581.2 C su1|584.1 C ic1|587.0 I com|593.7 C ua1@1|596.7 C ca1|600.3 C ba1@1.8|603.9 C cr2@1|606.4 C pc3@.5|609.3 C ba3@1"""
+SEC=[(44.8,'ONE CITY, THREE CROSSINGS'),(133.7,'THE LAST BRIDGE'),(172.1,'DAMAGED, NOT DESTROYED'),(216.1,'UP THE RIVER'),(322.2,'THE 48 HOURS'),(380.0,'LAST TIME'),(422.9,'RUSSIA’S BRIDGE'),(451.3,'HOW QUIET WAS IT?'),(551.0,'WHAT TO WATCH')]
+LAB=[]
