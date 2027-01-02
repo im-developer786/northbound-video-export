@@ -15,8 +15,11 @@ HOW THIS SCRIPT DIFFERS FROM NB40, NB41, NB42
 - New structure: one piece of footage, followed like a drive, clue by clue.
 - New question form: "Would you drive across?" (not "X, or Y?"). Near 3:10, without the word subscribe.
 - New ending: one thing to wait for, not "Now watch three things". No "The best answer goes in my next video".
-- Not repeated from NB35 or NB40: the five ways in, Putin's words on fuel, the 3 miles an hour figure, Henichesk.
-- Kept: main question in the first 20 seconds, no official's name before about 4:45, one place, strongest loop answered in the middle, the full answer near the end.
+- Not repeated from NB35 or NB40: the five ways in, Putin's words on fuel, the 3 miles an hour figure, Henichesk, Khusnullin's statement, the number of drones and missiles.
+- OUR OWN WORK (the evidence for an appeal): (1) the yard at Kerch in the Sentinel-2 archive: the arch on the shore on 27 August 2017, 08:30 UTC, and the empty yard on 3 and 8 December 2026; (2) the weight of 20 cars against one loaded freight car; (3) the bow and string explanation drawn on the real arch.
+- Facts that were already in older NB videos, kept short because the story needs them: more than 20 hits (NB35), trains with three cars (NB35), long trains stop in Russia until 12 January (NB40), one lane in turns (NB35, NB40).
+- Word check, 5 words in a row: under 1% shared with NB30, NB35, NB40, NB41 and NB42.
+- Kept: main question in the first 20 seconds, no official's name before about 6:45, one place, strongest loop answered in the middle, the full answer near the end.
 
 WHAT IS PROVEN AND WHAT IS OUR READING
 - Our reading, said as such in the script: the cars are on the arch because they are light.
@@ -28,24 +31,27 @@ RECHECK BEFORE THE RENDER AND AGAIN BEFORE UPLOAD
 - LOOK AT THE VIDEO ITSELF: black arch, torn beams, workers beside the cars. The script was written from four written descriptions of it.
 - Is the arch still standing? Any new strike? If it falls, the opening and the ending change.
 - Is 12 January still the date for the long trains?
-- Brovdi, Khusnullin: any newer statement?
+- Brovdi: any newer statement?
+- A newer clear Sentinel-2 picture of the yard (36.476 E, 45.3275 N)? If an arch is being built there, the script changes.
 
 PRONUNCIATION - test these in ElevenLabs first
-Kerch, Khusnullin, MacKenzie, Cowi, Brovdi, Azov, Crimean
+Kerch, MacKenzie, Cowi, Brovdi, Azov, Crimean
 
 SOURCES
 1 January video: https://newsukraine.rbc.ua/news/traffic-resumes-but-damage-remains-what-crimea-1798824557.html ; https://www.beloud.com/news/155090088 ; https://newsagentdata.com/news/a/1585158973-tak-seychas-vyglyadit-arka-zheleznodorozhnogo-proleta ; https://www.unian.net/war/krymskiy-most-kak-most-vyglyadit-posle-ukrainskih-atak-13609164.html
 20 December strike, more than 20 hits, junction of arch and deck: https://charter97.org/ru/news/2027/1/1/710744 ; https://theinnovationattorney.substack.com/p/kerch-bridge-strikes-of-december
-200 drones and missiles (Aksyonov), broken crossbeams on both sides: https://english.nv.ua/nation/satellite-images-reveal-new-structural-damage-to-crimean-bridge-after-latest-attack-50669942.html
+Broken crossbeams on both sides: https://english.nv.ua/nation/satellite-images-reveal-new-structural-damage-to-crimean-bridge-after-latest-attack-50669942.html
 How a tied arch works: https://practical.engineering/blog/2021/6/9/what-really-happened-at-the-hernando-de-soto-bridge ; https://steelconstruction.info/sectors/bridges/tied-arch-bridges/
 Engineer Oleh Dorfler (18 November): https://www.unian.net/war/krymskiy-most-inzhener-obyasnil-pochemu-zheleznodorozhnaya-chast-vyderzhala-udary-13562832.html
 No independent engineering conclusion: https://www.svoboda.org/a/razdelennye-berega-sotsseti-ob-udarah-po-krymskomu-mostu-i-zaporozhjyu/33926388.html
 "Suicide travelers", groups of 20, MacKenzie (Cowi), 300 km: https://www.rferl.org/a/russia-crimea-road-bridge-new-photos/33929290.html
-Detour, truck limit, Khusnullin: https://euromaidanpress.com/2026/12/29/russia-calls-its-bridge-to-crimea-fully-operational-but-cars-cross-it-on-a-stretch-of-converted-rail-track-and-the-road-arch-is-still-missing/
+Detour and truck limit: https://euromaidanpress.com/2026/12/29/russia-calls-its-bridge-to-crimea-fully-operational-but-cars-cross-it-on-a-stretch-of-converted-rail-track-and-the-road-arch-is-still-missing/
 Three-car trains, ISW: https://charter97.org/en/news/2026/12/23/709896
 12 freight pairs a day: https://en.wikipedia.org/wiki/Bagerovo%E2%80%93Vyshestebliyevskaya_railway
 Freight car weights: https://www.searates.com/ru/reference/open/
 58 and 50 days: https://vanguardeast.com/crimean-bridge-repair/
+Satellite pictures: Copernicus Sentinel-2, S2B_36TYR_20170827, S2C_36TYR_20261203, S2B_36TYR_20261208 (yard at 36.476 E, 45.3275 N)
+Arch moved out on the evening of 27 August 2017: https://interfax.com/newsroom/top-stories/26993/
 Arch installed August 2017: https://en.portnews.ru/news/244729 ; https://en.portnews.ru/news/244667 ; https://en.portnews.ru/news/244604
 Ministry's drawing: https://meduza.io/news/2026/11/25/mintrans-rf-opublikoval-instruktsiyu-kak-teper-popast-v-krym-most-na-poluostrov-na-ney-izobrazhen-s-odnoy-arkoy-a-ne-s-dvumya
 Brovdi, 29 December: https://euromaidanpress.com/2026/12/29/ukrainian-drone-forces-commander-madiar-vs-russias-bridge-to-occupied-crimea-one-arch-already-down-second-soon-to-follow/
