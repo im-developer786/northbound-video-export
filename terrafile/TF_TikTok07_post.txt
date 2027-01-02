@@ -11,3 +11,15 @@ FACTS (checked 2 January 2027, about 10:45 UTC)
 - More than a dozen cities: https://kvia.com/news/abc-7-alert-center/2027/01/01/iran-live-updates-us-hits-iran-with-missile-aerial-and-drone-strikes-trump-says/
 - At least 37 dead by Iranian media (CNN), supreme leader targeted: https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110
 CHECK AGAIN before the final render: supreme leader, number of dead.
+
+FINAL CHECK (2 January 2027, 15:52 PKT): Khamenei's death still not confirmed by Iran; Israel confirms it struck him in Mashhad. Deaths in Iran: at least 42 to 49 reported. Cities on the map: Tehran, Karaj, Mashhad, Isfahan, Qom, Tabriz, Khorramabad, Hamadan, Ahvaz, Qazvin, Ilam, Marivan, Bandar Abbas, Shiraz, Kermanshah (all reported by Iranian or international media).
+Missile and drone lines on the maps are illustrations, not real routes.
+
+CAPTION
+The Mother of All Bombs just hit one tiny island. What do you drop next, after a bomb like that?
+
+#iran #usa #moab #military #breakingnews
+
+Footage: U.S. Central Command / DVIDS (use does not imply endorsement). Satellite: Copernicus Sentinel-2, 1 January 2027. Maps: EOX, Natural Earth. Bomb drawing, drones and missile lines are illustrations.
+
+AI LABEL: ON
